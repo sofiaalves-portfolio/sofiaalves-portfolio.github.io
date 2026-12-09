@@ -3,305 +3,1116 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Sofia Alves — Business Intelligence, Data Analytics and Business Management Portfolio">
 
     <title>Sofia Alves | Professional Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <script defer src="script.js"></script>
+
 </head>
 
 <body>
 
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">Sofia Alves</a>
+    <a class="skip" href="#main">Skip to content</a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <nav class="shell">
+
+            <a class="brand" href="#home">
+                <span class="monogram">SA</span>
+                Sofia Alves<span class="dot">.</span>
+            </a>
+
+            <button id="menu"
+                    aria-expanded="false"
+                    aria-controls="navlinks">
+                Menu
+            </button>
+
+            <div id="navlinks">
+
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Toolkit</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <button id="theme"
+                    aria-label="Toggle colour theme">
+                ◐
+            </button>
+
         </nav>
+
     </header>
 
-    <main>
+    <main id="main" class="shell">
 
-        <!-- HOME -->
+        <!-- 01. HOME -->
 
         <section id="home" class="hero">
 
-            <div class="hero-content">
+            <div>
 
-                <span class="subtitle">PROFESSIONAL PORTFOLIO</span>
+                <div class="eyebrow">
 
-                <h1>Sofia Alves</h1>
+                    <span class="status"></span>
 
-                <h2>Data Analytics & Business Intelligence</h2>
+                    PROFESSIONAL PORTFOLIO / PORTUGAL
 
-                <p>
-                    Combining business knowledge, analytical thinking
-                    and data visualisation to transform information
-                    into meaningful business insights.
+                </div>
+
+                <h1>
+                    Business thinking.<br>
+                    <em>Data-driven insights.</em>
+                </h1>
+
+                <p class="lead">
+
+                    I'm Sofia Alves, combining a background
+                    in business and administrative management
+                    with data analytics, business intelligence
+                    and process improvement.
+
                 </p>
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn primary">
-                        Explore My Projects
+                <div class="actions">
+
+                    <a class="btn primary" href="#projects">
+                        Explore my work ↗
                     </a>
 
-                    <a href="#about" class="btn secondary">
-                        About Me
+                    <a class="btn" href="#about">
+                        Discover my profile
                     </a>
+
+                </div>
+
+            </div>
+
+            <aside class="hero-panel">
+
+                <div class="eyebrow">
+                    ANALYTICAL FOCUS
+                </div>
+
+                <div class="focus">
+
+                    <span>01</span>
+
+                    <strong>
+                        Understand the business
+                    </strong>
+
+                </div>
+
+                <div class="focus">
+
+                    <span>02</span>
+
+                    <strong>
+                        Transform the data
+                    </strong>
+
+                </div>
+
+                <div class="focus">
+
+                    <span>03</span>
+
+                    <strong>
+                        Communicate the insight
+                    </strong>
+
+                </div>
+
+                <div class="mini-chart" aria-hidden="true">
+
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+
+                </div>
+
+                <small>
+                    Illustrative design · not project data
+                </small>
+
+            </aside>
+
+        </section>
+
+        <!-- PORTFOLIO OVERVIEW -->
+
+        <div class="stats">
+
+            <div>
+                <strong>03</strong>
+                <span>Featured projects</span>
+            </div>
+
+            <div>
+                <strong>02</strong>
+                <span>Dashboard platforms</span>
+            </div>
+
+            <div>
+                <strong>03</strong>
+                <span>Analysis domains</span>
+            </div>
+
+            <div>
+                <strong>BI</strong>
+                <span>Business-oriented approach</span>
+            </div>
+
+        </div>
+
+        <!-- 02. FEATURED PROJECTS -->
+
+        <section id="projects">
+
+            <div class="sectionhead">
+
+                <div>
+
+                    <span class="eyebrow">
+                        01 / SELECTED WORK
+                    </span>
+
+                    <h2>
+                        Explore my projects<span class="dot">.</span>
+                    </h2>
+
+                </div>
+
+                <p>
+
+                    From business questions to analytical outputs,
+                    across procurement, healthcare and operations.
+
+                </p>
+
+            </div>
+
+            <!-- PROJECT FILTERS -->
+
+            <div class="filters" aria-label="Filter projects">
+
+                <button data-filter="all"
+                        aria-pressed="true">
+                    All projects
+                </button>
+
+                <button data-filter="powerbi"
+                        aria-pressed="false">
+                    Power BI
+                </button>
+
+                <button data-filter="excel"
+                        aria-pressed="false">
+                    Excel
+                </button>
+
+            </div>
+
+            <div class="projectgrid">
+
+                <!-- PROJECT 1: PROCUREMENT -->
+
+                <article class="project" data-tech="powerbi">
+
+                    <div class="visual procurement">
+
+                        <span>01 / PROCUREMENT</span>
+
+                        <svg viewBox="0 0 300 110"
+                             aria-hidden="true">
+
+                            <path
+                                d="M0 100H300 M0 65H300 M0 30H300"
+                                stroke="currentColor"
+                                opacity=".15"/>
+
+                            <g fill="currentColor">
+
+                                <rect x="20" y="50"
+                                      width="28" height="50" rx="4"/>
+
+                                <rect x="68" y="32"
+                                      width="28" height="68" rx="4"/>
+
+                                <rect x="116" y="61"
+                                      width="28" height="39" rx="4"/>
+
+                                <rect x="164" y="19"
+                                      width="28" height="81" rx="4"/>
+
+                                <rect x="212" y="39"
+                                      width="28" height="61" rx="4"/>
+
+                                <rect x="260" y="10"
+                                      width="28" height="90" rx="4"/>
+
+                            </g>
+
+                        </svg>
+
+                        <small>
+                            Illustration · dashboard preview pending
+                        </small>
+
+                    </div>
+
+                    <div class="projectbody">
+
+                        <div class="tags">
+
+                            <span>Power BI</span>
+                            <span>DAX</span>
+                            <span>Procurement</span>
+
+                        </div>
+
+                        <h3>
+                            Procurement Performance Analysis
+                        </h3>
+
+                        <p>
+
+                            Explore purchasing expenditure,
+                            supplier performance and purchasing trends.
+
+                        </p>
+
+                        <button class="open"
+                                data-project="procurement">
+
+                            View case study ↗
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 2: HEALTHCARE -->
+
+                <article class="project" data-tech="powerbi">
+
+                    <div class="visual health">
+
+                        <span>02 / HEALTHCARE</span>
+
+                        <svg viewBox="0 0 300 110"
+                             aria-hidden="true">
+
+                            <g fill="none"
+                               stroke="currentColor"
+                               stroke-width="12">
+
+                                <circle cx="70" cy="55" r="37"
+                                        opacity=".25"/>
+
+                                <circle cx="70" cy="55" r="37"
+                                        stroke-dasharray="95 233"
+                                        transform="rotate(-90 70 55)"/>
+
+                            </g>
+
+                            <path
+                                d="M140 85L170 50 200 65 230 25 280 42"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="5"
+                                stroke-linecap="round"/>
+
+                        </svg>
+
+                        <small>
+                            Illustration · dashboard preview pending
+                        </small>
+
+                    </div>
+
+                    <div class="projectbody">
+
+                        <div class="tags">
+
+                            <span>Power BI</span>
+                            <span>DAX</span>
+                            <span>Healthcare</span>
+
+                        </div>
+
+                        <h3>
+                            Diabetes Risk Factor Analysis
+                        </h3>
+
+                        <p>
+
+                            Explore diabetes prevalence across
+                            glucose, age and BMI groups.
+
+                        </p>
+
+                        <button class="open"
+                                data-project="diabetes">
+
+                            View case study ↗
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 3: TECHNICAL SERVICE -->
+
+                <article class="project" data-tech="excel">
+
+                    <div class="visual operations">
+
+                        <span>03 / OPERATIONS</span>
+
+                        <svg viewBox="0 0 300 110"
+                             aria-hidden="true">
+
+                            <g fill="currentColor">
+
+                                <rect x="0" y="8"
+                                      width="270" height="16" rx="4"/>
+
+                                <rect x="0" y="34"
+                                      width="205" height="16" rx="4"
+                                      opacity=".8"/>
+
+                                <rect x="0" y="60"
+                                      width="150" height="16" rx="4"
+                                      opacity=".6"/>
+
+                                <rect x="0" y="86"
+                                      width="95" height="16" rx="4"
+                                      opacity=".4"/>
+
+                            </g>
+
+                        </svg>
+
+                        <small>
+                            Illustration · dashboard preview pending
+                        </small>
+
+                    </div>
+
+                    <div class="projectbody">
+
+                        <div class="tags">
+
+                            <span>Excel</span>
+                            <span>Pivot Tables</span>
+                            <span>Operations</span>
+
+                        </div>
+
+                        <h3>
+                            Technical Service Performance Analysis
+                        </h3>
+
+                        <p>
+
+                            Analyse technical assistance demand
+                            by customer and operational branch.
+
+                        </p>
+
+                        <button class="open"
+                                data-project="service">
+
+                            View case study ↗
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- 03. ABOUT ME -->
+
+        <section id="about">
+
+            <div class="sectionhead">
+
+                <div>
+
+                    <span class="eyebrow">
+                        02 / PROFESSIONAL PROFILE
+                    </span>
+
+                    <h2>
+                        Beyond the numbers<span class="dot">.</span>
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <div class="aboutgrid">
+
+                <article class="panel">
+
+                    <h3>About me</h3>
+
+                    <p>
+
+                        A professional with an academic background
+                        in Administrative Assistance and Business
+                        and Marketing, with experience in administrative,
+                        financial and commercial activities.
+
+                    </p>
+
+                    <p>
+
+                        I enjoy understanding how organisations operate,
+                        taking on new challenges and identifying ways
+                        to make processes more efficient.
+
+                        My academic and professional journey has
+                        developed my analytical thinking, organisation,
+                        adaptability and ability to work across
+                        departments.
+
+                    </p>
+
+                    <p>
+
+                        I aim to connect business knowledge with
+                        analytical tools to support decision-making
+                        and continuous improvement.
+
+                    </p>
+
+                </article>
+
+                <article class="panel accent">
+
+                    <span class="eyebrow">
+                        BUSINESS CAPABILITIES
+                    </span>
+
+                    <h3>Business-oriented thinking</h3>
+
+                    <div class="tags">
+
+                        <span>Management support</span>
+                        <span>Process organisation</span>
+                        <span>Information management</span>
+                        <span>Business communication</span>
+                        <span>Problem-solving</span>
+                        <span>Teamwork</span>
+                        <span>Prioritisation</span>
+
+                    </div>
+
+                    <!-- LANGUAGES -->
+
+                    <h3>Languages</h3>
+
+                    <dl class="languages">
+
+                        <div>
+
+                            <dt>Portuguese</dt>
+
+                            <dd>
+                                Native or bilingual proficiency
+                            </dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>Spanish</dt>
+
+                            <dd>
+                                Native or bilingual proficiency
+                            </dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>English</dt>
+
+                            <dd>
+                                Professional working proficiency
+                            </dd>
+
+                        </div>
+
+                    </dl>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- 04. PROFESSIONAL EXPERIENCE -->
+
+        <section id="experience">
+
+            <div class="sectionhead">
+
+                <div>
+
+                    <span class="eyebrow">
+                        03 / CAREER JOURNEY
+                    </span>
+
+                    <h2>
+
+                        Professional experience<span class="dot">.</span>
+
+                    </h2>
+
+                </div>
+
+                <p>
+
+                    Experience across administrative,
+                    commercial and operational contexts.
+
+                </p>
+
+            </div>
+
+            <div class="careergrid">
+
+                <!-- CHILLTEK -->
+
+                <article class="panel accent">
+
+                    <span class="eyebrow">
+                        OCT 2025 – OCT 2026
+                    </span>
+
+                    <h3>Administrative Assistant</h3>
+
+                    <p>
+
+                        <strong>
+                            CHILLTEK – Cold Engineering Lda.
+                        </strong>
+
+                    </p>
+
+                    <p>Vila Nova de Gaia, Portugal</p>
+
+                    <p>
+
+                        Administrative support, business operations
+                        and communication across organisational
+                        processes.
+
+                    </p>
+
+                    <div class="tags">
+
+                        <span>Administration</span>
+                        <span>Process support</span>
+                        <span>Customer communication</span>
+
+                    </div>
+
+                </article>
+
+                <!-- SACEMA -->
+
+                <article class="panel">
+
+                    <span class="eyebrow">
+                        OCT 2023 – MAR 2024
+                    </span>
+
+                    <h3>
+                        Marketing and Purchasing Assistant
+                    </h3>
+
+                    <p>
+                        <strong>Sacema</strong>
+                    </p>
+
+                    <p>Gijón, Asturias, Spain</p>
+
+                    <p>
+
+                        Professional experience in marketing
+                        and purchasing, connecting commercial
+                        activities with business operations.
+
+                    </p>
+
+                    <div class="tags">
+
+                        <span>Marketing</span>
+                        <span>Purchasing</span>
+                        <span>Commercial operations</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- 05. TECHNICAL TOOLKIT -->
+
+        <section id="skills">
+
+            <div class="sectionhead">
+
+                <div>
+
+                    <span class="eyebrow">
+                        04 / TECHNICAL TOOLKIT
+                    </span>
+
+                    <h2>
+                        Tools & capabilities<span class="dot">.</span>
+                    </h2>
+
+                </div>
+
+                <p>
+
+                    Technical skills connected to practical
+                    business applications.
+
+                </p>
+
+            </div>
+
+            <div class="toolgrid">
+
+                <!-- BUSINESS INTELLIGENCE -->
+
+                <article class="panel">
+
+                    <span class="toolicon">BI</span>
+
+                    <h3>Business Intelligence</h3>
+
+                    <div class="tags">
+
+                        <span>Power BI</span>
+                        <span>DAX</span>
+                        <span>Data modelling</span>
+                        <span>KPI reporting</span>
+
+                    </div>
+
+                    <p>
+
+                        Dashboard development and performance
+                        monitoring.
+
+                    </p>
+
+                </article>
+
+                <!-- DATA ANALYSIS -->
+
+                <article class="panel">
+
+                    <span class="toolicon">XL</span>
+
+                    <h3>Data Analysis</h3>
+
+                    <div class="tags">
+
+                        <span>Excel</span>
+                        <span>SQL</span>
+                        <span>Power Query</span>
+                        <span>Pivot Tables</span>
+
+                    </div>
+
+                    <p>
+
+                        Data preparation, exploration and reporting.
+
+                    </p>
+
+                </article>
+
+                <!-- ENTERPRISE SYSTEMS -->
+
+                <article class="panel">
+
+                    <span class="toolicon">ERP</span>
+
+                    <h3>Business Systems</h3>
+
+                    <div class="tags">
+
+                        <span>Sage</span>
+                        <span>Cegid Primavera</span>
+
+                    </div>
+
+                    <p>
+
+                        Administrative and financial process support.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+            <!-- ANALYTICAL METHODOLOGY -->
+
+            <div class="method panel">
+
+                <span class="eyebrow">
+                    ANALYTICAL APPROACH
+                </span>
+
+                <h3>From data to decision</h3>
+
+                <div class="steps">
+
+                    <div>
+
+                        <b>01</b>
+
+                        Define objectives
+
+                    </div>
+
+                    <div>
+
+                        <b>02</b>
+
+                        Prepare data
+
+                    </div>
+
+                    <div>
+
+                        <b>03</b>
+
+                        Analyse & model
+
+                    </div>
+
+                    <div>
+
+                        <b>04</b>
+
+                        Visualise
+
+                    </div>
+
+                    <div>
+
+                        <b>05</b>
+
+                        Communicate
+
+                    </div>
+
                 </div>
 
             </div>
 
         </section>
 
-        <!-- ABOUT ME -->
+        <!-- 06. EDUCATION -->
 
-        <section id="about" class="section">
+        <section id="education">
 
-            <span class="subtitle">PROFESSIONAL PROFILE</span>
+            <div class="sectionhead">
 
-            <h2>About Me</h2>
+                <div>
 
-            <p>
-                A professional with an academic background in
-                Administrative Assistance and Business and Marketing,
-                with experience in administrative, financial
-                and commercial activities.
-            </p>
+                    <span class="eyebrow">
+                        05 / EDUCATION & LEARNING
+                    </span>
 
-            <p>
-                My interest in data analytics and business intelligence
-                reflects my motivation to understand business
-                performance, identify improvement opportunities
-                and support informed decision-making.
-            </p>
+                    <h2>
 
-            <p>
-                I aim to combine business knowledge with analytical
-                and technical skills to contribute to organisational
-                efficiency and continuous improvement.
-            </p>
+                        Academic background<span class="dot">.</span>
 
-        </section>
+                    </h2>
 
-        <!-- TECHNICAL SKILLS -->
+                </div>
 
-        <section id="skills" class="section">
+                <p>
 
-            <span class="subtitle">TECHNICAL COMPETENCIES</span>
+                    Connecting business education with management
+                    support and analytical thinking.
 
-            <h2>Skills & Technologies</h2>
-
-            <div class="skills-grid">
-
-                <article class="skill-card">
-                    <h3>Business Intelligence</h3>
-
-                    <ul>
-                        <li>Microsoft Power BI</li>
-                        <li>Dashboard Development</li>
-                        <li>Data Visualisation</li>
-                        <li>KPI Reporting</li>
-                    </ul>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Data Analysis</h3>
-
-                    <ul>
-                        <li>Microsoft Excel</li>
-                        <li>SQL</li>
-                        <li>Power Query</li>
-                        <li>DAX</li>
-                        <li>Data Modeling</li>
-                    </ul>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Business Management</h3>
-
-                    <ul>
-                        <li>Business Analysis</li>
-                        <li>Financial Analysis</li>
-                        <li>Process Improvement</li>
-                        <li>Performance Monitoring</li>
-                    </ul>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Enterprise Systems</h3>
-
-                    <ul>
-                        <li>Sage</li>
-                        <li>Cegid Primavera</li>
-                    </ul>
-                </article>
+                </p>
 
             </div>
 
-        </section>
+            <div class="educationgrid">
 
-        <!-- PROJECTS -->
+                <!-- MASTER'S DEGREE -->
 
-        <section id="projects" class="section">
+                <article class="panel academic">
 
-            <span class="subtitle">SELECTED WORK</span>
+                    <span class="eyebrow">
+                        SEP 2024 – JUL 2026
+                    </span>
 
-            <h2>Data Analytics Projects</h2>
-
-            <p>
-                A collection of projects demonstrating the application
-                of analytical tools to different business contexts.
-            </p>
-
-            <div class="projects-grid">
-
-                <article class="project-card">
-
-                    <span class="category">PROCUREMENT ANALYTICS</span>
-
-                    <h3>Procurement Performance Analysis</h3>
+                    <h3>
+                        Master's Degree in Administrative Assistance
+                    </h3>
 
                     <p>
-                        Analysis of procurement expenditure,
-                        supplier performance, purchasing trends
-                        and operational efficiency.
+
+                        <strong>
+
+                            Instituto Superior de Contabilidade
+                            e Administração do Porto (ISCAP)
+
+                        </strong>
+
                     </p>
 
-                    <div class="tags">
-                        <span>Power BI</span>
-                        <span>DAX</span>
-                        <span>Power Query</span>
-                    </div>
+                    <p>
 
-                    <details>
-                        <summary>Explore Project</summary>
-                        <p>
-                            Procurement expenditure analysis,
-                            supplier evaluation and purchasing
-                            performance monitoring.
-                        </p>
-                    </details>
+                        Management, Administration and Decision Support
+
+                    </p>
+
+                    <h4>Areas of study</h4>
+
+                    <div class="tags">
+
+                        <span>Management support</span>
+
+                        <span>Information management</span>
+
+                        <span>Process management</span>
+
+                        <span>Customer relations</span>
+
+                        <span>Business communication</span>
+
+                        <span>Information systems</span>
+
+                        <span>Decision support</span>
+
+                    </div>
 
                 </article>
 
-                <article class="project-card">
+                <!-- BACHELOR'S DEGREE -->
 
-                    <span class="category">HEALTHCARE ANALYTICS</span>
+                <article class="panel academic">
 
-                    <h3>Diabetes Risk Factor Analysis</h3>
+                    <span class="eyebrow">
+                        SEP 2020 – JUL 2024
+                    </span>
 
-                    <p>
-                        Exploratory analysis of diabetes prevalence
-                        and associated health indicators, including
-                        age, glucose levels and body mass index.
-                    </p>
+                    <h3>
 
-                    <div class="tags">
-                        <span>Power BI</span>
-                        <span>DAX</span>
-                        <span>Data Analysis</span>
-                    </div>
+                        Bachelor's Degree in Commerce and Marketing
 
-                    <details>
-                        <summary>Explore Project</summary>
-                        <p>
-                            Analysis of health indicators and their
-                            association with diabetes prevalence.
-                        </p>
-                    </details>
-
-                </article>
-
-                <article class="project-card">
-
-                    <span class="category">OPERATIONS ANALYTICS</span>
-
-                    <h3>Technical Service Performance Analysis</h3>
+                    </h3>
 
                     <p>
-                        Analysis of technical assistance requests,
-                        customer demand and operational performance
-                        across different branches.
+
+                        <strong>Universidad de Oviedo</strong>
+
                     </p>
 
+                    <p>Commerce and Marketing</p>
+
+                    <h4>Areas of study</h4>
+
                     <div class="tags">
-                        <span>Excel</span>
-                        <span>Pivot Tables</span>
-                        <span>Dashboards</span>
+
+                        <span>International trade</span>
+
+                        <span>Marketing</span>
+
+                        <span>Logistics</span>
+
+                        <span>Consumer behaviour</span>
+
+                        <span>Market research</span>
+
+                        <span>Data analysis</span>
+
+                        <span>E-commerce</span>
+
                     </div>
 
-                    <details>
-                        <summary>Explore Project</summary>
-                        <p>
-                            Customer demand analysis and monitoring
-                            of technical assistance requests.
-                        </p>
-                    </details>
+                    <!-- ACADEMIC DISTINCTION -->
+
+                    <div class="award">
+
+                        <span class="eyebrow">
+                            ACADEMIC DISTINCTION
+                        </span>
+
+                        <strong>
+                            Honours in Logistics
+                        </strong>
+
+                        <small>
+                            Matrícula de Honra em Logística
+                        </small>
+
+                    </div>
 
                 </article>
 
             </div>
 
-        </section>
+            <!-- PROFESSIONAL DEVELOPMENT -->
 
-        <!-- EDUCATION -->
+            <div class="panel method">
 
-        <section id="education" class="section">
+                <span class="eyebrow">
+                    CONTINUOUS LEARNING
+                </span>
 
-            <span class="subtitle">ACADEMIC BACKGROUND</span>
+                <h3>Professional development</h3>
 
-            <h2>Education & Certifications</h2>
+                <p>
 
-            <article class="education-card">
+                    Business intelligence, data modelling,
+                    SQL and analytical reporting.
 
-                <h3>Master's Degree in Administrative Assistance</h3>
+                </p>
 
-                <p>Universidade Católica Portuguesa</p>
-
-            </article>
-
-            <article class="education-card">
-
-                <h3>Bachelor's Degree in Business and Marketing</h3>
-
-            </article>
+            </div>
 
         </section>
 
-        <!-- CONTACT -->
+        <!-- 07. CONTACT -->
 
-        <section id="contact" class="section">
+        <section id="contact" class="contact">
 
-            <span class="subtitle">GET IN TOUCH</span>
+            <span class="eyebrow">
+                06 / CONNECT
+            </span>
 
-            <h2>Let's Connect</h2>
+            <h2>
+                Let's turn data into value.
+            </h2>
 
             <p>
-                Open to professional opportunities in Data Analytics,
-                Business Intelligence and Business Management.
+
+                Open to opportunities in business intelligence,
+                data analytics and business management.
+
             </p>
 
-            <p>Based in Porto, Portugal.</p>
+            <a class="btn"
+               href="https://www.linkedin.com/in/sofia-alves-32172a298/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Connect on LinkedIn ↗
+
+            </a>
+
+            <a class="btn" href="#projects">
+
+                Explore selected work ↗
+
+            </a>
+
+            <small>
+
+                Based in Vila Nova de Gaia, Portugal.
+
+            </small>
 
         </section>
 
     </main>
 
-    <footer>
-        <p>© 2026 Sofia Alves | Professional Portfolio</p>
-        <p>Data Analytics · Business Intelligence · Business Management</p>
+    <!-- FOOTER -->
+
+    <footer class="shell">
+
+        <span>
+
+            © <span id="year">2026</span> Sofia Alves
+
+        </span>
+
+        <span>
+
+            Business · Analytics · Intelligence
+
+        </span>
+
+        <a href="#home">
+
+            Back to top ↑
+
+        </a>
+
     </footer>
 
-    <script src="script.js"></script>
+    <!-- INTERACTIVE PROJECT CASE STUDIES -->
+
+    <dialog id="case">
+
+        <div class="dialogtop">
+
+            <span class="eyebrow">
+                PROJECT CASE STUDY
+            </span>
+
+            <button id="close"
+                    aria-label="Close case study">
+
+                ×
+
+            </button>
+
+        </div>
+
+        <div id="casebody"></div>
+
+    </dialog>
 
 </body>
 
