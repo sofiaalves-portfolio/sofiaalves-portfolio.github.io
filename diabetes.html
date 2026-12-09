@@ -1,12 +1,371 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Diabetes Risk & Patient Profile Analysis | Sofia Alves</title><style>
-:root{color-scheme:light;--bg:#f1f5f9;--paper:#fff;--ink:#0f172a;--muted:#52647a;--line:#dce4ee;--accent:#2563eb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Segoe UI',Arial,sans-serif}a{color:var(--accent)}header,main,footer{max-width:1180px;margin:auto;padding:20px 24px}header{display:flex;justify-content:space-between;align-items:center;gap:12px}header a{text-decoration:none;font-weight:650}.hero{background:#142744;color:white;border-radius:22px;padding:clamp(24px,5vw,55px)}.hero p{color:#dbeafe;max-width:760px}h1{font-size:clamp(32px,5vw,52px);line-height:1.12;margin:12px 0}h2{font-size:27px;line-height:1.25}h3{line-height:1.3}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:700;color:#93c5fd}.tags{display:flex;gap:8px;flex-wrap:wrap}.tags span{background:#ffffff20;padding:5px 12px;border-radius:6px;font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:20px 0}.card,section{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;margin:20px 0}.grid .card{margin:0}.metric{display:block;color:var(--accent);font-size:34px;font-weight:750;line-height:1.2}.muted,figcaption{color:var(--muted);font-size:14px}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}button,.button{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);padding:9px 14px;text-decoration:none;display:inline-block}button[aria-pressed=true],.button.primary{background:var(--accent);color:white;border-color:var(--accent)}button:focus-visible,a:focus-visible{outline:3px solid #0d9488;outline-offset:3px}figure{margin:0}figure img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:10px}figcaption{margin-top:12px}.finding{border-left:4px solid #0d9488;padding-left:16px}.bar{height:12px;background:#dbeafe;border-radius:10px;overflow:hidden}.bar span{display:block;height:100%;background:#2563eb}.row{display:flex;justify-content:space-between;gap:12px;margin:12px 0 4px}.actions{display:flex;flex-wrap:wrap;gap:10px}footer{color:var(--muted);font-size:13px} @media(max-width:600px){header,main,footer{padding:14px}section,.card{padding:16px}}
-</style></head><body><header><a href="index.html#projects">← All projects</a><strong>Sofia Alves / Portfolio</strong></header><main><div class="hero"><div class="eyebrow">CASE STUDY / HEALTHCARE ANALYTICS</div><h1>Diabetes Risk &amp; Patient Profile Analysis</h1><p>An exploratory Power BI project examining diabetes prevalence, patient characteristics, associated health indicators and the reliability of the underlying data.</p><div class="tags"><span>Power BI</span><span>DAX</span><span>Data Quality</span><span>Advanced Analytics</span></div></div>
-<div class="grid"><div class="card"><span class="metric">768</span>Patient records</div><div class="card"><span class="metric">34.90%</span>Diabetes prevalence · 268 cases</div><div class="card"><span class="metric">6</span>Report pages</div><div class="card"><span class="metric">48.70%</span>Potentially imputed insulin observations</div></div>
-<section><h2>Explore the report</h2><p class="muted">Select a page to explore the original report export. These are static dashboard previews, not live Power BI filters.</p><div class="tabs" id="tabs" aria-label="Report pages"></div><figure><a id="full" href="assets/diabetes/diabetes-overview.png" target="_blank" rel="noopener"><img id="dashboard" src="assets/diabetes/diabetes-overview.png" alt="Diabetes Overview dashboard"></a><figcaption id="caption">Overview of diabetes prevalence and patient characteristics. Select the image to enlarge it.</figcaption></figure><p class="actions"><a class="button primary" href="assets/diabetes/Diabetes_Report.pdf" target="_blank" rel="noopener">View full report (PDF) ↗</a><a class="button" href="assets/diabetes/Diabetes_Report.pdf" download>Download PDF ↓</a></p></section>
-<section><h2>Project objectives &amp; analytical approach</h2><div class="grid"><div class="card"><h3>Explore patient outcomes</h3><p>Compare prevalence across age, glucose, BMI and pregnancy groups using grouped indicators and interactive report slicers.</p></div><div class="card"><h3>Evaluate data quality</h3><p>Check duplicates, missing values and concentrations of insulin observations associated with the outcome.</p></div><div class="card"><h3>Explore associations</h3><p>Use Key Influencers and Decomposition Tree visuals to examine patterns and segment-level differences.</p></div></div></section>
-<section><h2>Key findings</h2><div class="grid"><div><h3>Diabetes rate by glucose group</h3><div class="row"><span>Below 100</span><strong>7.29%</strong></div><div class="bar"><span style="width:7.29%"></span></div><div class="row"><span>100–125</span><strong>27.44%</strong></div><div class="bar"><span style="width:27.44%"></span></div><div class="row"><span>126–199</span><strong>59.53%</strong></div><div class="bar"><span style="width:59.53%"></span></div></div><div><h3>Observed patient patterns</h3><p class="finding"><strong>59.65%</strong> — highest observed prevalence among age groups (50–59).</p><p class="finding"><strong>75.41%</strong> — observed prevalence in the glucose 126–199 and BMI 35–39.9 subgroup.</p><p class="finding"><strong>35.40</strong> — average BMI among patients with diabetes.</p></div></div><p class="muted">Source: original report, pages 1 and 3. Percentages describe the analysed sample, not population-level risk or causal effects.</p></section>
-<section><div class="eyebrow" style="color:#0d9488">DATA QUALITY / CRITICAL FINDING</div><h2>Investigating potential target leakage</h2><p>The data quality dashboard reports zero duplicates and zero missing values under its checks. However, 374 insulin observations (48.70%) are concentrated at two values that align with diabetes outcome groups.</p><div class="grid"><div class="card"><span class="metric">102.5</span>236 observations · all classified as no diabetes</div><div class="card"><span class="metric">169.5</span>138 observations · all classified as diabetes</div></div><p>This pattern suggests possible outcome-based imputation, which could introduce target leakage in predictive modelling. The original preprocessing history is not verified. Before building a predictive model, investigate the source data and imputation procedure and assess whether insulin should be excluded or reprocessed without using the target.</p><p class="muted">Source: original report, page 5.</p></section>
-<section><h2>Limitations &amp; next steps</h2><p>This is an exploratory report, not a diagnostic or predictive model. Dataset provenance, original preprocessing steps and DAX formulas have not been independently verified in this case study. Subgroup percentages may be sensitive to small sample sizes. The advanced analytics visuals identify associations, not causal relationships.</p></section></main><footer>© Sofia Alves · Data Analytics &amp; Business Intelligence <a href="index.html#projects">Return to portfolio</a></footer><script>
-const pages=[['Diabetes Overview','diabetes-overview','Overview of diabetes prevalence and patient characteristics.'],['Risk Factors Analysis','risk-factors','Comparison of key characteristics between diabetes and non-diabetes cases.'],['Glucose & BMI Analysis','glucose-bmi','Explore how glucose and BMI relate to diabetes outcomes.'],['Patient Profile','patient-profile','Age and pregnancy characteristics across diabetes outcomes.'],['Data Quality Assessment','data-quality','Completeness, duplicates and potentially imputed insulin values.'],['Diabetes Outcome Drivers','outcome-drivers','Explore factors associated with diabetes outcomes.']];const tabs=document.querySelector('#tabs');pages.forEach(([title,name,desc],i)=>{const b=document.createElement('button');b.type='button';b.textContent=title;b.setAttribute('aria-pressed',String(i===0));b.addEventListener('click',()=>{tabs.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const src='assets/diabetes/'+name+'.png';document.querySelector('#dashboard').src=src;document.querySelector('#dashboard').alt=title+' dashboard';document.querySelector('#full').href=src;document.querySelector('#caption').textContent=desc+' Select the image to enlarge it.'});tabs.append(b)});
-</script></body></html>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title data-en="Diabetes Risk &amp; Patient Profile Analysis | Sofia Alves" data-pt="Análise do Risco de Diabetes e do Perfil dos Utentes | Sofia Alves">
+   Diabetes Risk &amp; Patient Profile Analysis | Sofia Alves
+  </title>
+<style>
+   :root{color-scheme:light;--bg:#f1f5f9;--paper:#fff;--ink:#0f172a;--muted:#52647a;--line:#dce4ee;--accent:#2563eb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Segoe UI',Arial,sans-serif}a{color:var(--accent)}header,main,footer{max-width:1180px;margin:auto;padding:20px 24px}header{display:flex;justify-content:space-between;align-items:center;gap:12px}header a{text-decoration:none;font-weight:650}.hero{background:#142744;color:white;border-radius:22px;padding:clamp(24px,5vw,55px)}.hero p{color:#dbeafe;max-width:760px}h1{font-size:clamp(32px,5vw,52px);line-height:1.12;margin:12px 0}h2{font-size:27px;line-height:1.25}h3{line-height:1.3}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:700;color:#93c5fd}.tags{display:flex;gap:8px;flex-wrap:wrap}.tags span{background:#ffffff20;padding:5px 12px;border-radius:6px;font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:20px 0}.card,section{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;margin:20px 0}.grid .card{margin:0}.metric{display:block;color:var(--accent);font-size:34px;font-weight:750;line-height:1.2}.muted,figcaption{color:var(--muted);font-size:14px}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}button,.button{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);padding:9px 14px;text-decoration:none;display:inline-block}button[aria-pressed=true],.button.primary{background:var(--accent);color:white;border-color:var(--accent)}button:focus-visible,a:focus-visible{outline:3px solid #0d9488;outline-offset:3px}figure{margin:0}figure img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:10px}figcaption{margin-top:12px}.finding{border-left:4px solid #0d9488;padding-left:16px}.bar{height:12px;background:#dbeafe;border-radius:10px;overflow:hidden}.bar span{display:block;height:100%;background:#2563eb}.row{display:flex;justify-content:space-between;gap:12px;margin:12px 0 4px}.actions{display:flex;flex-wrap:wrap;gap:10px}footer{color:var(--muted);font-size:13px} @media(max-width:600px){header,main,footer{padding:14px}section,.card{padding:16px}}
+  
+body.dark{color-scheme:dark;--bg:#0b1220;--paper:#131e30;--ink:#e7edf7;--muted:#a9b8cb;--line:#2b3b51;--accent:#8bb4ff}body.dark button,body.dark .button{background:var(--paper);color:var(--ink)}body.dark button[aria-pressed=true],body.dark .button.primary{background:#2563eb;color:#fff}.language-controls{display:flex;gap:4px}.language-controls button{padding:5px 10px;font-size:12px}header{flex-wrap:wrap}body.dark .bar{background:#283c56}</style>
+<script defer="" src="script.js">
+</script>
+</head>
+<body>
+<header>
+<a href="index.html#projects">
+<span data-en="← All projects" data-pt="← Todos os projetos">
+     ← All projects
+    </span>
+</a>
+<strong>
+<span data-en="Sofia Alves / Portfolio" data-pt="Sofia Alves / Portefólio">
+     Sofia Alves / Portfolio
+    </span>
+</strong>
+<div aria-label="Language" class="language-controls" role="group">
+<button aria-pressed="false" data-lang="pt" type="button">
+     PT
+    </button>
+<button aria-pressed="true" data-lang="en" type="button">
+     EN
+    </button>
+</div>
+<button aria-label="Toggle colour theme" id="theme" type="button">
+    ◐
+   </button>
+</header>
+<main>
+<div class="hero">
+<div class="eyebrow">
+<span data-en="CASE STUDY / HEALTHCARE ANALYTICS" data-pt="ESTUDO DE CASO / ANÁLISE DE DADOS NA SAÚDE">
+      CASE STUDY / HEALTHCARE ANALYTICS
+     </span>
+</div>
+<h1>
+<span data-en="Diabetes Risk &amp; Patient Profile Analysis" data-pt="Análise do Risco de Diabetes e do Perfil dos Utentes">
+      Diabetes Risk &amp; Patient Profile Analysis
+     </span>
+</h1>
+<p>
+<span data-en="An exploratory Power BI project examining diabetes prevalence, patient characteristics, associated health indicators and the reliability of the underlying data." data-pt="Projeto exploratório em Power BI sobre a prevalência da diabetes, as características dos utentes, os indicadores de saúde associados e a fiabilidade dos dados.">
+      An exploratory Power BI project examining diabetes prevalence, patient characteristics, associated health indicators and the reliability of the underlying data.
+     </span>
+</p>
+<div class="tags">
+<span>
+      Power BI
+     </span>
+<span>
+      DAX
+     </span>
+<span>
+<span data-en="Data Quality" data-pt="Qualidade dos dados">
+       Data Quality
+      </span>
+</span>
+<span>
+<span data-en="Advanced Analytics" data-pt="Análise avançada">
+       Advanced Analytics
+      </span>
+</span>
+</div>
+</div>
+<div class="grid">
+<div class="card">
+<span class="metric">
+      768
+     </span>
+<span data-en="Patient records" data-pt="Registos de utentes">
+      Patient records
+     </span>
+</div>
+<div class="card">
+<span class="metric">
+<span data-en="34.90%" data-pt="34,90%">
+       34.90%
+      </span>
+</span>
+<span data-en="Diabetes prevalence · 268 cases" data-pt="Prevalência de diabetes · 268 casos">
+      Diabetes prevalence · 268 cases
+     </span>
+</div>
+<div class="card">
+<span class="metric">
+      6
+     </span>
+<span data-en="Report pages" data-pt="Páginas do relatório">
+      Report pages
+     </span>
+</div>
+<div class="card">
+<span class="metric">
+<span data-en="48.70%" data-pt="48,70%">
+       48.70%
+      </span>
+</span>
+<span data-en="Potentially imputed insulin observations" data-pt="Observações de insulina potencialmente imputadas">
+      Potentially imputed insulin observations
+     </span>
+</div>
+</div>
+<section>
+<h2>
+<span data-en="Explore the report" data-pt="Explorar o relatório">
+      Explore the report
+     </span>
+</h2>
+<p class="muted">
+<span data-en="Select a page to explore the original report export. These are static dashboard previews, not live Power BI filters." data-pt="Seleciona uma página para consultar o relatório original exportado. As imagens são estáticas e não permitem utilizar os filtros do Power BI.">
+      Select a page to explore the original report export. These are static dashboard previews, not live Power BI filters.
+     </span>
+</p>
+<div aria-label="Report pages" class="tabs" id="tabs">
+</div>
+<figure>
+<a href="assets/diabetes/diabetes-overview.png" id="full" rel="noopener" target="_blank">
+<img alt="Diabetes Overview dashboard" id="dashboard" src="assets/diabetes/diabetes-overview.png"/>
+</a>
+<figcaption id="caption">
+<span data-en="Overview of diabetes prevalence and patient characteristics. Select the image to enlarge it." data-pt="Visão geral da prevalência da diabetes e das características dos utentes. Seleciona a imagem para a ampliar.">
+       Overview of diabetes prevalence and patient characteristics. Select the image to enlarge it.
+      </span>
+</figcaption>
+</figure>
+<p class="actions">
+<a class="button primary" href="assets/diabetes/Diabetes_Report.pdf" rel="noopener" target="_blank">
+<span data-en="View full report (PDF) ↗" data-pt="Consultar relatório completo (PDF) ↗">
+       View full report (PDF) ↗
+      </span>
+</a>
+<a class="button" download="" href="assets/diabetes/Diabetes_Report.pdf">
+<span data-en="Download PDF ↓" data-pt="Descarregar PDF ↓">
+       Download PDF ↓
+      </span>
+</a>
+</p>
+</section>
+<section>
+<h2>
+<span data-en="Project objectives &amp; analytical approach" data-pt="Objetivos do projeto e metodologia analítica">
+      Project objectives &amp; analytical approach
+     </span>
+</h2>
+<div class="grid">
+<div class="card">
+<h3>
+<span data-en="Explore patient outcomes" data-pt="Explorar os resultados dos utentes">
+        Explore patient outcomes
+       </span>
+</h3>
+<p>
+<span data-en="Compare prevalence across age, glucose, BMI and pregnancy groups using grouped indicators and interactive report slicers." data-pt="Comparar a prevalência entre grupos de idade, glicose, IMC e número de gravidezes, recorrendo a indicadores agrupados e segmentações interativas no relatório original.">
+        Compare prevalence across age, glucose, BMI and pregnancy groups using grouped indicators and interactive report slicers.
+       </span>
+</p>
+</div>
+<div class="card">
+<h3>
+<span data-en="Evaluate data quality" data-pt="Avaliar a qualidade dos dados">
+        Evaluate data quality
+       </span>
+</h3>
+<p>
+<span data-en="Check duplicates, missing values and concentrations of insulin observations associated with the outcome." data-pt="Verificar duplicados, valores em falta e concentrações de observações de insulina associadas ao resultado.">
+        Check duplicates, missing values and concentrations of insulin observations associated with the outcome.
+       </span>
+</p>
+</div>
+<div class="card">
+<h3>
+<span data-en="Explore associations" data-pt="Explorar associações">
+        Explore associations
+       </span>
+</h3>
+<p>
+<span data-en="Use Key Influencers and Decomposition Tree visuals to examine patterns and segment-level differences." data-pt="Utilizar os elementos visuais Key Influencers e Decomposition Tree para explorar padrões e diferenças entre segmentos.">
+        Use Key Influencers and Decomposition Tree visuals to examine patterns and segment-level differences.
+       </span>
+</p>
+</div>
+</div>
+</section>
+<section>
+<h2>
+<span data-en="Key findings" data-pt="Principais resultados">
+      Key findings
+     </span>
+</h2>
+<div class="grid">
+<div>
+<h3>
+<span data-en="Diabetes rate by glucose group" data-pt="Taxa de diabetes por grupo de glicose">
+        Diabetes rate by glucose group
+       </span>
+</h3>
+<div class="row">
+<span>
+<span data-en="Below 100" data-pt="Inferior a 100">
+         Below 100
+        </span>
+</span>
+<strong>
+<span data-en="7.29%" data-pt="7,29%">
+         7.29%
+        </span>
+</strong>
+</div>
+<div class="bar">
+<span style="width:7.29%">
+</span>
+</div>
+<div class="row">
+<span>
+        100–125
+       </span>
+<strong>
+<span data-en="27.44%" data-pt="27,44%">
+         27.44%
+        </span>
+</strong>
+</div>
+<div class="bar">
+<span style="width:27.44%">
+</span>
+</div>
+<div class="row">
+<span>
+        126–199
+       </span>
+<strong>
+<span data-en="59.53%" data-pt="59,53%">
+         59.53%
+        </span>
+</strong>
+</div>
+<div class="bar">
+<span style="width:59.53%">
+</span>
+</div>
+</div>
+<div>
+<h3>
+<span data-en="Observed patient patterns" data-pt="Padrões observados nos utentes">
+        Observed patient patterns
+       </span>
+</h3>
+<p class="finding">
+<strong>
+<span data-en="59.65%" data-pt="59,65%">
+         59.65%
+        </span>
+</strong>
+<span data-en="— highest observed prevalence among age groups (50–59)." data-pt="— maior prevalência observada entre os grupos etários (50–59 anos).">
+        — highest observed prevalence among age groups (50–59).
+       </span>
+</p>
+<p class="finding">
+<strong>
+<span data-en="75.41%" data-pt="75,41%">
+         75.41%
+        </span>
+</strong>
+<span data-en="— observed prevalence in the glucose 126–199 and BMI 35–39.9 subgroup." data-pt="— prevalência observada no subgrupo de glicose 126–199 e IMC 35–39,9.">
+        — observed prevalence in the glucose 126–199 and BMI 35–39.9 subgroup.
+       </span>
+</p>
+<p class="finding">
+<strong>
+<span data-en="35.40" data-pt="35,40">
+         35.40
+        </span>
+</strong>
+<span data-en="— average BMI among patients with diabetes." data-pt="— IMC médio dos utentes com diabetes.">
+        — average BMI among patients with diabetes.
+       </span>
+</p>
+</div>
+</div>
+<p class="muted">
+<span data-en="Source: original report, pages 1 and 3. Percentages describe the analysed sample, not population-level risk or causal effects." data-pt="Fonte: relatório original, páginas 1 e 3. As percentagens descrevem a amostra analisada, não o risco na população nem efeitos causais.">
+      Source: original report, pages 1 and 3. Percentages describe the analysed sample, not population-level risk or causal effects.
+     </span>
+</p>
+</section>
+<section>
+<div class="eyebrow" style="color:#0d9488">
+<span data-en="DATA QUALITY / CRITICAL FINDING" data-pt="QUALIDADE DOS DADOS / RESULTADO CRÍTICO">
+      DATA QUALITY / CRITICAL FINDING
+     </span>
+</div>
+<h2>
+<span data-en="Investigating potential target leakage" data-pt="Investigação de possível fuga de informação da variável-alvo">
+      Investigating potential target leakage
+     </span>
+</h2>
+<p>
+<span data-en="The data quality dashboard reports zero duplicates and zero missing values under its checks. However, 374 insulin observations (48.70%) are concentrated at two values that align with diabetes outcome groups." data-pt="O dashboard de qualidade dos dados indica zero duplicados e zero valores em falta nas verificações realizadas. Contudo, 374 observações de insulina (48,70%) concentram-se em dois valores associados aos grupos de resultado da diabetes.">
+      The data quality dashboard reports zero duplicates and zero missing values under its checks. However, 374 insulin observations (48.70%) are concentrated at two values that align with diabetes outcome groups.
+     </span>
+</p>
+<div class="grid">
+<div class="card">
+<span class="metric">
+<span data-en="102.5" data-pt="102,5">
+        102.5
+       </span>
+</span>
+<span data-en="236 observations · all classified as no diabetes" data-pt="236 observações · todas classificadas como sem diabetes">
+       236 observations · all classified as no diabetes
+      </span>
+</div>
+<div class="card">
+<span class="metric">
+<span data-en="169.5" data-pt="169,5">
+        169.5
+       </span>
+</span>
+<span data-en="138 observations · all classified as diabetes" data-pt="138 observações · todas classificadas como com diabetes">
+       138 observations · all classified as diabetes
+      </span>
+</div>
+</div>
+<p>
+<span data-en="This pattern suggests possible outcome-based imputation, which could introduce target leakage in predictive modelling. The original preprocessing history is not verified. Before building a predictive model, investigate the source data and imputation procedure and assess whether insulin should be excluded or reprocessed without using the target." data-pt="Este padrão sugere uma possível imputação baseada no resultado, que poderia introduzir fuga de informação da variável-alvo (target leakage) na modelação preditiva. O histórico do pré-processamento original não foi confirmado. Antes de desenvolver um modelo preditivo, importa investigar a origem dos dados e a imputação e avaliar se a insulina deve ser excluída ou novamente processada sem recorrer à variável-alvo.">
+      This pattern suggests possible outcome-based imputation, which could introduce target leakage in predictive modelling. The original preprocessing history is not verified. Before building a predictive model, investigate the source data and imputation procedure and assess whether insulin should be excluded or reprocessed without using the target.
+     </span>
+</p>
+<p class="muted">
+<span data-en="Source: original report, page 5." data-pt="Fonte: relatório original, página 5.">
+      Source: original report, page 5.
+     </span>
+</p>
+</section>
+<section>
+<h2>
+<span data-en="Limitations &amp; next steps" data-pt="Limitações e próximos passos">
+      Limitations &amp; next steps
+     </span>
+</h2>
+<p>
+<span data-en="This is an exploratory report, not a diagnostic or predictive model. Dataset provenance, original preprocessing steps and DAX formulas have not been independently verified in this case study. Subgroup percentages may be sensitive to small sample sizes. The advanced analytics visuals identify associations, not causal relationships." data-pt="Este é um relatório exploratório, não um modelo de diagnóstico ou de previsão. A proveniência dos dados, o pré-processamento original e as fórmulas DAX não foram verificados de forma independente neste estudo. As percentagens dos subgrupos podem ser sensíveis à dimensão reduzida das amostras. Os elementos de análise avançada identificam associações, não relações de causalidade.">
+      This is an exploratory report, not a diagnostic or predictive model. Dataset provenance, original preprocessing steps and DAX formulas have not been independently verified in this case study. Subgroup percentages may be sensitive to small sample sizes. The advanced analytics visuals identify associations, not causal relationships.
+     </span>
+</p>
+</section>
+</main>
+<footer>
+<span data-en="© Sofia Alves · Data Analytics &amp; Business Intelligence" data-pt="© Sofia Alves · Análise de Dados e Business Intelligence">
+    © Sofia Alves · Data Analytics &amp; Business Intelligence
+   </span>
+<a href="index.html#projects">
+<span data-en="Return to portfolio" data-pt="Regressar ao portefólio">
+     Return to portfolio
+    </span>
+</a>
+</footer>
+</body>
+</html>
