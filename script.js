@@ -1,179 +1,419 @@
 
-// ========================================
 // SOFIA ALVES — PROFESSIONAL PORTFOLIO
-// ========================================
 
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", () => {
 
-    // 1. PROJECT FILTERING
+    // 1. LIGHT AND DARK MODE
 
-    const projectsSection = document.querySelector("#projects");
-    const projectsGrid = document.querySelector(".projects-grid");
-    const projectCards = document.querySelectorAll(".project-card");
+    const themeButton = document.querySelector("#theme");
 
-    if (projectsSection && projectsGrid && projectCards.length) {
+    let savedTheme = "light";
 
-        const technologies = ["All", "Power BI", "Excel", "SQL"];
+    try {
+        savedTheme = localStorage.getItem("portfolio-theme")
+            || "light";
+    } catch (error) {}
 
-        const filterContainer = document.createElement("div");
+    function setTheme(theme) {
 
-        filterContainer.style.cssText = `
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 25px;
-            margin-bottom: 20px;
-        `;
+        document.documentElement.dataset.theme = theme;
 
-        technologies.forEach(function (technology) {
+        themeButton.textContent =
+            theme === "dark" ? "☀" : "☾";
 
-            const button = document.createElement("button");
+        themeButton.setAttribute(
+            "aria-label",
+            theme === "dark"
+                ? "Switch to light mode"
+                : "Switch to dark mode"
+        );
 
-            button.textContent = technology;
-            button.type = "button";
-            button.dataset.filter = technology;
-            button.setAttribute(
-                "aria-pressed",
-                String(technology === "All")
+        try {
+            localStorage.setItem("portfolio-theme", theme);
+        } catch (error) {}
+
+    }
+
+    setTheme(savedTheme);
+
+    themeButton.addEventListener("click", () => {
+
+        const currentTheme =
+            document.documentElement.dataset.theme;
+
+        setTheme(
+            currentTheme === "dark" ? "light" : "dark"
+        );
+
+    });
+
+
+    // 2. MOBILE NAVIGATION
+
+    const menuButton = document.querySelector("#menu");
+    const navlinks = document.querySelector("#navlinks");
+
+    menuButton.addEventListener("click", () => {
+
+        const isOpen = navlinks.classList.toggle("open");
+
+        menuButton.setAttribute(
+            "aria-expanded",
+            String(isOpen)
+        );
+
+    });
+
+    navlinks.querySelectorAll("a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            navlinks.classList.remove("open");
+
+            menuButton.setAttribute(
+                "aria-expanded",
+                "false"
             );
-
-            button.style.cssText = `
-                padding: 9px 20px;
-                border: 1px solid #DCE4EC;
-                border-radius: 6px;
-                background: #FFFFFF;
-                color: #14283F;
-                font-size: 13px;
-                font-weight: 600;
-                cursor: pointer;
-                transition: all 0.3s ease;
-            `;
-
-            if (technology === "All") {
-                button.style.background = "#14283F";
-                button.style.color = "#FFFFFF";
-            }
-
-            filterContainer.appendChild(button);
 
         });
 
-        projectsSection.insertBefore(
-            filterContainer,
-            projectsGrid
-        );
+    });
 
-        const emptyMessage = document.createElement("p");
 
-        emptyMessage.textContent =
-            "No projects available in this category yet.";
+    // 3. PROJECT FILTERING
 
-        emptyMessage.setAttribute("role", "status");
-        emptyMessage.style.cssText = `
-            display: none;
-            color: #64748B;
-            padding: 20px 0;
-        `;
+    const filters = document.querySelectorAll(
+        ".filters button"
+    );
 
-        projectsGrid.after(emptyMessage);
+    const projects = document.querySelectorAll(".project");
 
-        const filterButtons =
-            filterContainer.querySelectorAll("button");
+    filters.forEach(button => {
 
-        filterButtons.forEach(function (button) {
+        button.addEventListener("click", () => {
 
-            button.addEventListener("click", function () {
+            const selected = button.dataset.filter;
 
-                const selected = button.dataset.filter;
+            filters.forEach(item => {
 
-                filterButtons.forEach(function (item) {
+                item.setAttribute(
+                    "aria-pressed",
+                    String(item === button)
+                );
 
-                    item.style.background = "#FFFFFF";
-                    item.style.color = "#14283F";
-                    item.setAttribute("aria-pressed", "false");
+            });
 
-                });
+            projects.forEach(project => {
 
-                button.style.background = "#14283F";
-                button.style.color = "#FFFFFF";
-                button.setAttribute("aria-pressed", "true");
-
-                let visibleProjects = 0;
-
-                projectCards.forEach(function (card) {
-
-                    const tags = Array.from(
-                        card.querySelectorAll(".tags span")
-                    ).map(function (tag) {
-                        return tag.textContent.trim();
-                    });
-
-                    if (
-                        selected === "All" ||
-                        tags.includes(selected)
-                    ) {
-
-                        card.style.display = "flex";
-                        visibleProjects++;
-
-                    } else {
-
-                        card.style.display = "none";
-
-                    }
-
-                });
-
-                emptyMessage.style.display =
-                    visibleProjects === 0 ? "block" : "none";
+                project.hidden = !(
+                    selected === "all" ||
+                    project.dataset.tech === selected
+                );
 
             });
 
         });
 
+    });
+
+
+    // 4. PROJECT CASE STUDIES
+
+    const caseStudies = {
+
+        procurement: {
+
+            title: "Procurement Performance Analysis",
+
+            category: "PROCUREMENT ANALYTICS",
+
+            tools: ["Power BI", "DAX", "Power Query"],
+
+            overview:
+                "A business intelligence project focused on " +
+                "understanding purchasing expenditure, supplier " +
+                "performance and procurement efficiency.",
+
+            objectives: [
+
+                "Monitor procurement expenditure.",
+
+                "Identify purchasing trends over time.",
+
+                "Compare supplier performance.",
+
+                "Support procurement-related decision-making."
+
+            ],
+
+            approach: [
+
+                "Prepare and organise procurement data.",
+
+                "Develop relevant performance indicators.",
+
+                "Create analytical dashboards in Power BI.",
+
+                "Explore purchasing and supplier patterns."
+
+            ],
+
+            indicators: [
+
+                "Total Spend",
+
+                "Purchase Order Volume",
+
+                "Supplier Performance",
+
+                "Expenditure Trends"
+
+            ]
+
+        },
+
+        diabetes: {
+
+            title: "Diabetes Risk Factor Analysis",
+
+            category: "HEALTHCARE ANALYTICS",
+
+            tools: ["Power BI", "DAX", "Data Analysis"],
+
+            overview:
+                "An exploratory data analysis project examining " +
+                "the association between diabetes prevalence " +
+                "and selected health indicators.",
+
+            objectives: [
+
+                "Explore diabetes prevalence.",
+
+                "Compare demographic and health-related groups.",
+
+                "Analyse glucose and BMI distributions.",
+
+                "Identify patterns within the dataset."
+
+            ],
+
+            approach: [
+
+                "Organise and prepare healthcare data.",
+
+                "Create analytical categories and DAX measures.",
+
+                "Develop interactive visualisations.",
+
+                "Explore relationships using a decomposition tree."
+
+            ],
+
+            indicators: [
+
+                "Diabetes Rate",
+
+                "Glucose Groups",
+
+                "BMI Groups",
+
+                "Age Groups"
+
+            ]
+
+        },
+
+        service: {
+
+            title: "Technical Service Performance Analysis",
+
+            category: "OPERATIONS ANALYTICS",
+
+            tools: ["Excel", "Pivot Tables", "Dashboards"],
+
+            overview:
+                "An operational analysis project focused on " +
+                "technical assistance requests and customer demand.",
+
+            objectives: [
+
+                "Identify customers with the most assistance requests.",
+
+                "Compare demand across operational branches.",
+
+                "Monitor assistance volumes.",
+
+                "Support operational planning."
+
+            ],
+
+            approach: [
+
+                "Prepare and organise assistance records.",
+
+                "Create pivot tables and performance indicators.",
+
+                "Develop an interactive Excel dashboard.",
+
+                "Analyse customer and branch-level demand."
+
+            ],
+
+            indicators: [
+
+                "Total Assistance Requests",
+
+                "Number of Customers",
+
+                "Requests by Branch",
+
+                "Customer Demand"
+
+            ]
+
+        }
+
+    };
+
+
+    // 5. CASE STUDY WINDOW
+
+    const dialog = document.querySelector("#case");
+    const casebody = document.querySelector("#casebody");
+    const closeButton = document.querySelector("#close");
+
+    function createList(items) {
+
+        return "<ul>" +
+            items.map(item => "<li>" + item + "</li>").join("") +
+            "</ul>";
+
     }
 
+    document.querySelectorAll("[data-project]").forEach(button => {
 
-    // 2. ACTIVE NAVIGATION
+        button.addEventListener("click", () => {
 
-    const sections = document.querySelectorAll("main section[id]");
-    const navigationLinks = document.querySelectorAll(".nav-links a");
+            const project = caseStudies[button.dataset.project];
+
+            if (!project) return;
+
+            casebody.innerHTML = `
+
+                <span class="eyebrow">
+                    ${project.category}
+                </span>
+
+                <h2>${project.title}</h2>
+
+                <div class="tags">
+                    ${project.tools.map(tool =>
+                        `<span>${tool}</span>`
+                    ).join("")}
+                </div>
+
+                <h3>Project Overview</h3>
+
+                <p>${project.overview}</p>
+
+                <h3>Business Objectives</h3>
+
+                ${createList(project.objectives)}
+
+                <h3>Analytical Approach</h3>
+
+                ${createList(project.approach)}
+
+                <h3>Key Indicators</h3>
+
+                ${createList(project.indicators)}
+
+                <div class="case-note">
+
+                    Original dashboard, detailed methodology
+                    and verified analytical findings will be
+                    added to the project documentation.
+
+                </div>
+
+            `;
+
+            dialog.showModal();
+
+        });
+
+    });
+
+    dialog.setAttribute(
+        "aria-label",
+        "Project case study"
+    );
+
+    closeButton.addEventListener("click", () => {
+
+        dialog.close();
+
+    });
+
+    dialog.addEventListener("click", event => {
+
+        if (event.target === dialog) {
+
+            const rect = dialog.getBoundingClientRect();
+
+            const outside =
+                event.clientX < rect.left ||
+                event.clientX > rect.right ||
+                event.clientY < rect.top ||
+                event.clientY > rect.bottom;
+
+            if (outside) dialog.close();
+
+        }
+
+    });
+
+
+    // 6. ACTIVE NAVIGATION
+
+    const sections = document.querySelectorAll(
+        "main section[id]"
+    );
+
+    const navigationLinks = document.querySelectorAll(
+        "#navlinks a"
+    );
 
     function updateNavigation() {
 
-        let currentSection = "home";
+        let activeSection = "home";
 
-        const header = document.querySelector("header");
+        const offset =
+            document.querySelector("header").offsetHeight + 40;
 
-        const offset = header
-            ? header.offsetHeight + 40
-            : 140;
+        sections.forEach(section => {
 
-        sections.forEach(function (section) {
+            if (section.getBoundingClientRect().top <= offset) {
 
-            const sectionTop =
-                section.getBoundingClientRect().top;
-
-            if (sectionTop <= offset) {
-
-                currentSection =
-                    section.getAttribute("id");
+                activeSection = section.id;
 
             }
 
         });
 
-        navigationLinks.forEach(function (link) {
+        if (
+            window.scrollY + window.innerHeight >=
+            document.documentElement.scrollHeight - 10
+        ) {
+            activeSection = "contact";
+        }
+
+        navigationLinks.forEach(link => {
 
             const active =
-                link.getAttribute("href") ===
-                "#" + currentSection;
+                link.getAttribute("href") === "#" + activeSection;
 
-            link.style.color =
-                active ? "#356B92" : "";
-
-            link.style.fontWeight =
-                active ? "700" : "500";
+            link.classList.toggle("active", active);
 
             if (active) {
 
@@ -189,173 +429,67 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-
-    // 3. BACK TO TOP BUTTON
-
-    const backToTop = document.createElement("button");
-
-    backToTop.innerHTML = "&#8593;";
-    backToTop.type = "button";
-
-    backToTop.setAttribute(
-        "aria-label",
-        "Back to top"
+    window.addEventListener(
+        "scroll",
+        updateNavigation,
+        { passive: true }
     );
 
-    backToTop.title = "Back to top";
+    updateNavigation();
 
-    backToTop.style.cssText = `
-        position: fixed;
-        bottom: 30px;
-        right: 30px;
-        width: 48px;
-        height: 48px;
-        border: none;
-        border-radius: 50%;
-        background: #14283F;
-        color: #FFFFFF;
-        font-size: 24px;
-        cursor: pointer;
-        display: none;
-        z-index: 999;
-        box-shadow: 0 5px 20px rgba(20,40,63,0.2);
-    `;
 
-    document.body.appendChild(backToTop);
+    // 7. SUBTLE ENTRANCE ANIMATIONS
 
     const reducedMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)"
     ).matches;
 
-    backToTop.addEventListener("click", function () {
+    if ("IntersectionObserver" in window && !reducedMotion) {
 
-        window.scrollTo({
-            top: 0,
-            behavior: reducedMotion ? "instant" : "smooth"
-        });
+        const observer = new IntersectionObserver(entries => {
 
-    });
+            entries.forEach(entry => {
 
+                if (entry.isIntersecting) {
 
-    // 4. PROJECT EXPANSION
+                    entry.target.animate(
 
-    const projectDetails =
-        document.querySelectorAll(".project-card details");
-
-    projectDetails.forEach(function (detail) {
-
-        detail.addEventListener("toggle", function () {
-
-            if (detail.open) {
-
-                projectDetails.forEach(function (otherDetail) {
-
-                    if (otherDetail !== detail) {
-
-                        otherDetail.open = false;
-
-                    }
-
-                });
-
-            }
-
-        });
-
-    });
-
-
-    // 5. SCROLL ANIMATIONS
-
-    const animatedElements = document.querySelectorAll(
-        ".skill-card, .project-card, .education-card"
-    );
-
-    if (
-        "IntersectionObserver" in window &&
-        !reducedMotion
-    ) {
-
-        const observer = new IntersectionObserver(
-
-            function (entries) {
-
-                entries.forEach(function (entry) {
-
-                    if (entry.isIntersecting) {
-
-                        entry.target.animate(
-                            [
-                                {
-                                    opacity: 0,
-                                    translate: "0 15px"
-                                },
-                                {
-                                    opacity: 1,
-                                    translate: "0 0"
-                                }
-                            ],
+                        [
                             {
-                                duration: 450,
-                                easing: "ease-out"
+                                opacity: 0,
+                                translate: "0 12px"
+                            },
+                            {
+                                opacity: 1,
+                                translate: "0 0"
                             }
-                        );
+                        ],
 
-                        observer.unobserve(entry.target);
+                        {
+                            duration: 400,
+                            easing: "ease-out"
+                        }
 
-                    }
+                    );
 
-                });
+                    observer.unobserve(entry.target);
 
-            },
+                }
 
-            {
-                threshold: 0.1
-            }
+            });
 
-        );
+        }, { threshold: 0.1 });
 
-        animatedElements.forEach(function (element) {
-
-            observer.observe(element);
-
-        });
-
-    }
-
-
-    // 6. DYNAMIC FOOTER
-
-    const footer = document.querySelector("footer p");
-
-    if (footer) {
-
-        const currentYear = new Date().getFullYear();
-
-        footer.textContent =
-            "© " + currentYear +
-            " Sofia Alves | Professional Portfolio";
+        document.querySelectorAll(
+            ".panel, .project, .stats > div"
+        ).forEach(element => observer.observe(element));
 
     }
 
 
-    // 7. SCROLL EVENT
+    // 8. DYNAMIC FOOTER
 
-    function handleScroll() {
-
-        updateNavigation();
-
-        backToTop.style.display =
-            window.scrollY > 400 ? "block" : "none";
-
-    }
-
-    window.addEventListener(
-        "scroll",
-        handleScroll,
-        { passive: true }
-    );
-
-    handleScroll();
+    document.querySelector("#year").textContent =
+        new Date().getFullYear();
 
 });
