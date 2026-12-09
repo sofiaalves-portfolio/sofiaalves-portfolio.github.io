@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Sofia Alves — business intelligence and data analytics portfolio" name="description"/>
+<title data-en="Sofia Alves | Analytics Portfolio" data-pt="Sofia Alves | Portefólio de Análise de Dados">
+   Sofia Alves | Analytics Portfolio
+  </title>
+<style>
+:root{color-scheme:light;--bg:#f8fafc;--paper:#fff;--ink:#0f172a;--muted:#526177;--line:#dce4ef;--blue:#2563eb;--teal:#0d9488;--soft:#eff6ff;--shadow:0 12px 35px #0f172a09}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif}body.dark{color-scheme:dark;--bg:#0b1220;--paper:#131e30;--ink:#e7edf7;--muted:#a9b8cb;--line:#2b3b51;--blue:#8bb4ff;--teal:#5eead4;--soft:#1b2b45;--shadow:none}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}.shell{max-width:1220px;margin:auto;padding-inline:32px}.skip{position:absolute;left:8px;top:-100px;background:var(--paper);z-index:99}.skip:focus{top:8px}header{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;gap:25px;min-height:72px}.brand{font-weight:750;display:flex;align-items:center;gap:9px;white-space:nowrap}.monogram{display:grid;place-items:center;background:#2563eb;color:#fff;width:35px;height:35px;border-radius:10px;font-size:13px}.dot{color:var(--blue)}#navlinks{margin-left:auto;display:flex;gap:24px;font-size:13px;color:var(--muted)}#navlinks a:hover,#navlinks a[aria-current]{color:var(--blue)}#theme,#menu,#close{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:5px 12px}#menu{display:none}.hero{padding:75px 0 35px;display:grid;grid-template-columns:1.55fr 1fr;gap:50px;align-items:center}.eyebrow{font-size:11px;letter-spacing:1.7px;font-weight:750;color:var(--blue)}.status{display:inline-block;width:8px;height:8px;background:var(--teal);border-radius:50%;margin-right:6px}h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.3vw,75px);letter-spacing:-.06em;line-height:1.07;margin:20px 0}h1 em{font-style:normal;color:var(--blue)}.lead{max-width:620px;font-size:18px;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}.btn{display:inline-block;padding:11px 20px;border:1px solid var(--line);border-radius:9px;font-weight:650;font-size:14px;background:var(--paper)}.primary{background:#2563eb;color:white;border-color:#2563eb}.hero-panel{background:#0f172a;color:#fff;padding:30px;border-radius:20px;box-shadow:var(--shadow)}.hero-panel .eyebrow{color:#93c5fd}.focus{display:flex;gap:15px;align-items:center;padding:14px 0;border-bottom:1px solid #334155}.focus span{font-size:12px;color:#5eead4}.mini-chart{height:74px;display:flex;align-items:end;gap:9px;margin:20px 0 6px}.mini-chart i{flex:1;background:#60a5fa;border-radius:4px 4px 0 0;height:35%}.mini-chart i:nth-child(2n){height:65%;background:#2dd4bf}.mini-chart i:nth-child(3n){height:85%}.mini-chart i:last-child{height:100%}.hero-panel small{color:#aab8cf;font-size:10px}.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--paper);border:1px solid var(--line);border-radius:14px;margin:8px 0 55px}.stats div{padding:20px 24px;border-right:1px solid var(--line)}.stats div:last-child{border:0}.stats strong{font-size:30px;color:var(--blue);display:block;line-height:1.3}.stats span{font-size:13px;color:var(--muted)}section:not(.hero){margin:0 0 65px}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:24px}.sectionhead>p{max-width:370px;color:var(--muted);font-size:14px}h2{font-size:clamp(27px,3vw,41px);letter-spacing:-.045em;line-height:1.2;margin-top:8px}h3{font-size:20px;line-height:1.3;margin:10px 0}p{color:var(--muted)}.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.filters button{border:1px solid var(--line);border-radius:30px;background:var(--paper);padding:7px 17px;font-size:13px}.filters button[aria-pressed=true]{background:#2563eb;color:#fff;border-color:#2563eb}.projectgrid,.toolgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.project,.panel{background:var(--paper);border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:var(--shadow)}.project{display:flex;flex-direction:column;transition:transform .2s}.project:hover{transform:translateY(-4px)}.project[hidden]{display:none}.visual{padding:18px 22px 10px;display:flex;flex-direction:column;gap:10px;color:#93c5fd;background:#162b4c}.visual.health{background:#123a3b;color:#5eead4}.visual.operations{background:#30325b;color:#c4b5fd}.visual>span{font-size:10px;letter-spacing:1.4px;font-weight:bold}.visual svg{width:100%;height:100px}.visual small{font-size:10px;color:#e2e8f0}.projectbody{padding:22px;display:flex;flex:1;flex-direction:column}.projectbody p{font-size:14px;margin-bottom:20px}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}.tags span{font-size:11px;font-weight:650;padding:4px 9px;border-radius:5px;background:var(--soft);color:var(--blue)}.open{border:0;border-top:1px solid var(--line);background:none;color:var(--blue);text-align:left;padding:14px 0 0;margin-top:auto;font-size:14px;font-weight:700}.aboutgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}.panel{padding:25px}.panel p+p{margin-top:12px}.panel p{font-size:14px}.accent{border-top:4px solid var(--teal)}.muted,small{color:var(--muted)}.toolicon{display:inline-grid;place-items:center;min-width:40px;height:40px;background:var(--soft);color:var(--blue);border-radius:10px;font-size:13px;font-weight:800}.method{margin-top:18px}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px}.steps div{background:var(--soft);padding:14px;border-radius:8px;font-size:13px}.steps b{display:block;color:var(--blue);margin-bottom:5px}.timeline article{border-left:2px solid var(--blue);padding:0 0 22px 18px}.timeline article:last-child{padding-bottom:0}.contact{background:#0f172a;color:white;border-radius:20px;padding:40px;text-align:center}.contact .eyebrow{color:#93c5fd}.contact p,.contact small{color:#cbd5e1}.contact p{margin:15px 0 20px}.contact .btn{color:#0f172a;background:white}.contact small{display:block;margin-top:14px}footer{display:flex;justify-content:space-between;gap:12px;padding-block:20px!important;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}dialog{width:min(720px,calc(100% - 30px));max-height:85vh;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);padding:26px;box-shadow:0 24px 80px #0005}dialog::backdrop{background:#0f172a99}.dialogtop{display:flex;justify-content:space-between;align-items:center}#casebody h3{margin-top:24px}#casebody p{margin:8px 0}#casebody ul{color:var(--muted)}@media(max-width:850px){.hero,.aboutgrid{grid-template-columns:1fr;gap:20px}.hero{padding-top:40px}.projectgrid,.toolgrid{grid-template-columns:repeat(2,minmax(0,1fr))}#menu{display:block;margin-left:auto}#navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--paper);padding:20px;flex-wrap:wrap;border-bottom:1px solid var(--line)}#navlinks.open{display:flex}.steps{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.shell{padding-inline:18px}.projectgrid,.toolgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}.sectionhead{display:block}.sectionhead p{margin-top:10px}.steps{grid-template-columns:repeat(2,1fr)}footer{flex-wrap:wrap}.contact{padding:28px 20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.careergrid,.educationgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.academic{border-top:4px solid var(--blue)}.academic h4{margin:18px 0 8px;font-size:13px}.award{display:grid;gap:4px;background:var(--soft);border-radius:10px;padding:15px;margin-top:18px}.languages{margin:0}.languages div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}.languages dt{font-weight:650}.languages dd{margin:0;text-align:right;color:var(--muted)}.contact .btn{margin:4px}.careergrid .tags{margin-top:14px}@media(max-width:700px){.careergrid,.educationgrid{grid-template-columns:1fr}}@media(min-width:851px) and (max-width:1050px){#navlinks{gap:10px;font-size:12px}}
+.language-controls{display:inline-flex;gap:3px;flex-shrink:0;border:1px solid var(--line);border-radius:8px;padding:3px}.language-controls button{border:0;background:transparent;padding:5px 9px;border-radius:5px;font-size:12px;font-weight:700}.language-controls button[aria-pressed=true]{background:#2563eb;color:#fff}nav{gap:12px}#navlinks{gap:14px}.project .open{display:block;text-align:left}.visual a{display:block}.visual svg{max-height:none}.projectgrid{margin-bottom:20px}@media(max-width:1050px){#menu{display:block}#navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:20px;flex-wrap:wrap;border-bottom:1px solid var(--line)}#navlinks.open{display:flex}}@media(max-width:500px){nav.shell{padding-inline:12px;gap:6px}.brand{font-size:13px}.monogram{width:26px;height:26px}#menu,#theme{padding:5px 7px}.language-controls button{padding:4px 6px}}
+
+
+/* Revised section layout */
+.sectionhead{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:10px;margin-bottom:24px;text-align:left}.sectionhead>p{max-width:850px;margin:0;font-size:15px;line-height:1.6}.aboutgrid,.careergrid,.educationgrid{align-items:start}.profile-copy p{font-size:15px;line-height:1.8}.panel{min-width:0}.institution{font-weight:700;color:var(--ink);margin:8px 0 12px}.responsibilities{padding-left:19px;margin:16px 0;color:var(--muted);font-size:14px;line-height:1.65}.responsibilities li{padding-left:3px;margin-bottom:10px}.revised-tools{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.revised-tools .panel{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.revised-tools h3{margin:0}.revised-tools .tags{margin-top:auto;padding-top:10px}.thesis{border-left:3px solid var(--teal);gap:10px}.thesis strong{line-height:1.45}.grade{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--muted)}.grade strong{font-size:27px;color:var(--teal)}.academic .tags{margin-top:16px}.languages{margin-top:8px}#about .accent h3:not(:first-child){margin-top:24px}.projectgrid{margin-bottom:0}section:not(.hero){margin-bottom:48px}@media(max-width:700px){.revised-tools{grid-template-columns:1fr}.sectionhead>p{font-size:14px}}
+
+/* Academic cards: balanced layout */
+#education .educationgrid{align-items:stretch} #education .academic{display:flex;flex-direction:column} #education .academic>.award{margin-top:auto} #education .academic>.tags{margin-bottom:20px} #education .academic p{text-align:left;overflow-wrap:break-word}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">
+<span data-en="Skip to content" data-pt="Saltar para o conteúdo">
+    Skip to content
+   </span>
+</a>
+<header>
+<nav class="shell">
+<a class="brand" href="#home">
+<span class="monogram">
+      SA
+     </span>
+     Sofia Alves
+     <span class="dot">
+      .
+     </span>
+</a>
+<button aria-controls="navlinks" aria-expanded="false" id="menu">
+<span data-en="Menu" data-pt="Menu">
+      Menu
+     </span>
+</button>
+<div id="navlinks">
+<a href="#home">
+<span data-en="Home" data-pt="Início">
+       Home
+      </span>
+</a>
+<a href="#projects">
+<span data-en="Projects" data-pt="Projetos">
+       Projects
+      </span>
+</a>
+<a href="#about">
+<span data-en="About" data-pt="Sobre mim">
+       About
+      </span>
+</a>
+<a href="#experience">
+<span data-en="Experience" data-pt="Experiência">
+       Experience
+      </span>
+</a>
+<a href="#skills">
+<span data-en="Toolkit" data-pt="Competências">
+       Toolkit
+      </span>
+</a>
+<a href="#education">
+<span data-en="Education" data-pt="Formação">
+       Education
+      </span>
+</a>
+<a href="#contact">
+<span data-en="Contact" data-pt="Contactos">
+       Contact
+      </span>
+</a>
+</div>
+<div aria-label="Language" class="language-controls" role="group">
+<button aria-pressed="false" data-lang="pt" type="button">
+      PT
+     </button>
+<button aria-pressed="true" data-lang="en" type="button">
+      EN
+     </button>
+</div>
+<button aria-label="Toggle colour theme" id="theme">
+     ◐
+    </button>
+</nav>
+</header>
+<main class="shell" id="main">
+<section class="hero" id="home">
+<div>
+<div class="eyebrow">
+<span class="status">
+</span>
+<span data-en="PROFESSIONAL PORTFOLIO / PORTUGAL" data-pt="PORTEFÓLIO PROFISSIONAL / PORTUGAL">
+       PROFESSIONAL PORTFOLIO / PORTUGAL
+      </span>
+</div>
+<h1>
+<span data-en="Business thinking." data-pt="Visão empresarial.">
+       Business thinking.
+      </span>
+<br/>
+<em>
+<span data-en="Data-driven insights." data-pt="Decisões orientadas por dados.">
+        Data-driven insights.
+       </span>
+</em>
+</h1>
+<p class="lead">
+<span data-en="I'm Sofia Alves, combining a background in business and administrative management with data analytics, business intelligence and process improvement." data-pt="Sou Sofia Alves e concilio a formação em gestão empresarial e administrativa com a análise de dados, Business Intelligence e melhoria de processos.">
+       I'm Sofia Alves, combining a background in business and administrative management with data analytics, business intelligence and process improvement.
+      </span>
+</p>
+<div class="actions">
+<a class="btn primary" href="#projects">
+<span data-en="Explore my work ↗" data-pt="Explorar os meus projetos ↗">
+        Explore my work ↗
+       </span>
+</a>
+<a class="btn" href="#about">
+<span data-en="Discover my profile" data-pt="Conhecer o meu perfil">
+        Discover my profile
+       </span>
+</a>
+<a class="btn" href="https://www.linkedin.com/in/sofia-alves-32172a298/" rel="noopener noreferrer" target="_blank">
+       LinkedIn ↗
+      </a>
+</div>
+</div>
+<aside class="hero-panel">
+<div class="eyebrow">
+<span data-en="ANALYTICAL FOCUS" data-pt="ABORDAGEM ANALÍTICA">
+       ANALYTICAL FOCUS
+      </span>
+</div>
+<div class="focus">
+<span>
+       01
+      </span>
+<strong>
+<span data-en="Understand the business" data-pt="Compreender o negócio">
+        Understand the business
+       </span>
+</strong>
+</div>
+<div class="focus">
+<span>
+       02
+      </span>
+<strong>
+<span data-en="Transform the data" data-pt="Transformar os dados">
+        Transform the data
+       </span>
+</strong>
+</div>
+<div class="focus">
+<span>
+       03
+      </span>
+<strong>
+<span data-en="Communicate the insight" data-pt="Comunicar os resultados">
+        Communicate the insight
+       </span>
+</strong>
+</div>
+<div aria-hidden="true" class="mini-chart">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</div>
+<small>
+<span data-en="Illustrative design · not project data" data-pt="Ilustração · não representa dados do projeto">
+       Illustrative design · not project data
+      </span>
+</small>
+</aside>
+</section>
+<section id="projects">
+<div class="sectionhead"><div><span class="eyebrow"><span data-en="01 / SELECTED WORK" data-pt="01 / PROJETOS SELECIONADOS">01 / SELECTED WORK</span></span><h2><span data-en="Data analytics projects" data-pt="Projetos de análise de dados">Data analytics projects</span><span class="dot">.</span></h2></div><p><span data-en="Projects demonstrating the application of data analytics and business intelligence tools to explore information, identify patterns and support decision-making." data-pt="Projetos que demonstram a aplicação de ferramentas de análise de dados e Business Intelligence na exploração de informação, identificação de padrões e apoio à tomada de decisão.">Projects demonstrating the application of data analytics and business intelligence tools to explore information, identify patterns and support decision-making.</span></p></div>
+<div class="projectgrid" style="grid-template-columns: minmax(0, 1fr); max-width:500px">
+<article class="project" data-tech="powerbi">
+<div class="visual health" style="padding:0;background:#103b43;min-height:0">
+<a href="diabetes.html" style="display:block">
+<svg aria-label="Diabetes project cover" role="img" style="display:block;width:100%;height:auto;margin:0" viewbox="0 0 400 225">
+<defs>
+<lineargradient id="cover" x2="1" y2="1">
+<stop stop-color="#0f172a">
+</stop>
+<stop offset="1" stop-color="#115e59">
+</stop>
+</lineargradient>
+</defs>
+<rect fill="url(#cover)" height="225" width="400">
+</rect>
+<text data-en="HEALTHCARE ANALYTICS" data-pt="ANÁLISE DE DADOS NA SAÚDE" fill="#99f6e4" font-size="10" letter-spacing="1" x="20" y="28">
+          HEALTHCARE ANALYTICS
+         </text>
+<text fill="white" font-size="26" font-weight="700" x="20" y="80">
+          Diabetes
+         </text>
+<text data-en="Risk &amp; Patient Analytics" data-pt="Risco e perfil dos utentes" fill="#ccfbf1" font-size="12" x="20" y="104">
+          Risk &amp; Patient Analytics
+         </text>
+<circle cx="315" cy="110" fill="none" opacity=".4" r="58" stroke="#5eead4">
+</circle>
+<circle cx="315" cy="110" fill="none" r="43" stroke="#5eead4" stroke-dasharray="4 5">
+</circle>
+<path d="M305 80H325V100H345V120H325V140H305V120H285V100H305Z" fill="#5eead4">
+</path>
+<path d="M20 155H55L70 135L85 175L105 115L125 155H155L170 140L185 155H235" fill="none" stroke="#5eead4" stroke-width="2.5">
+</path>
+<text data-en="POWER BI · DATA ANALYSIS" data-pt="POWER BI · ANÁLISE DE DADOS" fill="#99f6e4" font-size="10" x="20" y="205">
+          POWER BI · DATA ANALYSIS
+         </text>
+</svg>
+</a>
+</div>
+<div class="projectbody">
+<div class="tags">
+<span>
+         Power BI
+        </span>
+<span>
+         DAX
+        </span>
+<span>
+<span data-en="Healthcare" data-pt="Saúde">
+          Healthcare
+         </span>
+</span>
+<span>
+<span data-en="Data Quality" data-pt="Qualidade dos dados">
+          Data Quality
+         </span>
+</span>
+</div>
+<h3>
+<span data-en="Diabetes Risk &amp; Patient Profile Analysis" data-pt="Análise do Risco de Diabetes e do Perfil dos Utentes">
+         Diabetes Risk &amp; Patient Profile Analysis
+        </span>
+</h3>
+<p>
+<span data-en="An exploratory analysis of diabetes prevalence, patient characteristics, associated health indicators and data quality." data-pt="Análise exploratória da prevalência da diabetes, das características dos utentes, dos indicadores de saúde associados e da qualidade dos dados.">
+         An exploratory analysis of diabetes prevalence, patient characteristics, associated health indicators and data quality.
+        </span>
+</p>
+<a class="open" href="diabetes.html">
+<span data-en="View full case study ↗" data-pt="Consultar projeto completo ↗">
+         View full case study ↗
+        </span>
+</a>
+</div>
+</article>
+</div>
+</section>
+<section id="about"><div class="sectionhead"><div><span class="eyebrow"><span data-en="02 / PROFESSIONAL PROFILE" data-pt="02 / PERFIL PROFISSIONAL">02 / PROFESSIONAL PROFILE</span></span><h2><span data-en="About me" data-pt="Sobre mim">About me</span><span class="dot">.</span></h2></div></div><div class="aboutgrid"><article class="panel profile-copy"><p><span data-en="A professional with an academic background in Administrative Assistance and Commerce and Marketing, with experience in administrative, financial and commercial activities and an integrated understanding of how organisations operate." data-pt="Profissional com formação em Assessoria de Administração e Comércio e Marketing, com experiência nas áreas administrativa, financeira e comercial e uma visão integrada do funcionamento das organizações.">A professional with an academic background in Administrative Assistance and Commerce and Marketing, with experience in administrative, financial and commercial activities and an integrated understanding of how organisations operate.</span></p><p><span data-en="Working with invoicing, document management, financial processes, customers and suppliers strengthened my attention to detail, organisation and ability to manage priorities. My experience in marketing and purchasing developed my market analysis, strategic thinking and commercial management skills." data-pt="O desempenho de funções relacionadas com faturação, gestão documental, acompanhamento de processos financeiros e relacionamento com clientes e fornecedores reforçou o meu rigor, capacidade de organização e gestão de prioridades. A experiência em marketing e compras permitiu-me desenvolver competências de análise de mercados, pensamento estratégico e gestão comercial.">Working with invoicing, document management, financial processes, customers and suppliers strengthened my attention to detail, organisation and ability to manage priorities. My experience in marketing and purchasing developed my market analysis, strategic thinking and commercial management skills.</span></p><p><span data-en="My interest in data analytics and business intelligence stems from a desire to understand organisational performance, identify improvement opportunities and turn information into meaningful insights for decision-making." data-pt="O meu interesse pela análise de dados e Business Intelligence resulta da motivação para compreender o desempenho das organizações, identificar oportunidades de melhoria e transformar informação em conhecimento relevante para a tomada de decisão.">My interest in data analytics and business intelligence stems from a desire to understand organisational performance, identify improvement opportunities and turn information into meaningful insights for decision-making.</span></p><p><span data-en="I aim to combine professional experience and business knowledge with technical skills in Power BI, Excel and SQL, contributing to process efficiency and continuous improvement." data-pt="Procuro aliar a experiência profissional e os conhecimentos de gestão às competências técnicas em Power BI, Excel e SQL, contribuindo para a eficiência dos processos e a melhoria contínua das organizações.">I aim to combine professional experience and business knowledge with technical skills in Power BI, Excel and SQL, contributing to process efficiency and continuous improvement.</span></p></article><article class="panel accent"><h3><span data-en="Core competencies" data-pt="Competências profissionais">Core competencies</span></h3><div class="tags"><span data-en="Administrative and process management" data-pt="Gestão administrativa e de processos">Administrative and process management</span><span data-en="Document and information management" data-pt="Gestão documental e da informação">Document and information management</span><span data-en="Financial support and invoicing" data-pt="Apoio financeiro e faturação">Financial support and invoicing</span><span data-en="Customer and commercial management" data-pt="Gestão comercial e de clientes">Customer and commercial management</span><span data-en="Market research and analysis" data-pt="Pesquisa e análise de mercados">Market research and analysis</span><span data-en="Data analysis and visualisation" data-pt="Análise e visualização de dados">Data analysis and visualisation</span><span data-en="Digital communication" data-pt="Comunicação digital">Digital communication</span></div><h3><span data-en="Languages" data-pt="Idiomas">Languages</span></h3><dl class="languages"><div><dt><span data-en="Portuguese" data-pt="Português">Portuguese</span></dt><dd><span data-en="Native" data-pt="Nativo">Native</span></dd></div><div><dt><span data-en="Spanish" data-pt="Espanhol">Spanish</span></dt><dd><span data-en="Native" data-pt="Nativo">Native</span></dd></div><div><dt><span data-en="English" data-pt="Inglês">English</span></dt><dd><span data-en="Advanced (C1)" data-pt="Avançado (C1)">Advanced (C1)</span></dd></div></dl></article></div></section>
+<section id="experience"><div class="sectionhead"><div><span class="eyebrow"><span data-en="03 / CAREER JOURNEY" data-pt="03 / PERCURSO PROFISSIONAL">03 / CAREER JOURNEY</span></span><h2><span data-en="Professional experience" data-pt="Experiência profissional">Professional experience</span><span class="dot">.</span></h2></div><p><span data-en="Experience across administrative, financial and commercial functions, with a focus on information management and operational efficiency." data-pt="Experiência nas áreas administrativa, financeira e comercial, com foco na gestão da informação e na eficiência operacional.">Experience across administrative, financial and commercial functions, with a focus on information management and operational efficiency.</span></p></div><div class="careergrid"><article class="panel accent"><span class="eyebrow"><span data-en="OCT 2025 – OCT 2026" data-pt="OUT 2025 – OUT 2026">OCT 2025 – OCT 2026</span></span><h3><span data-en="Administrative Assistant" data-pt="Assistente Administrativa">Administrative Assistant</span></h3><p class="institution">CHILLTEK – Cold Engineering Lda.</p><ul class="responsibilities"><li><span data-en="Managed customer and supplier records in Cegid Primavera, digital documentation and internal controls in Excel." data-pt="Gestão de registos de clientes e fornecedores no Cegid Primavera, documentação digital e controlo interno em Excel.">Managed customer and supplier records in Cegid Primavera, digital documentation and internal controls in Excel.</span></li><li><span data-en="Issued, checked and monitored invoices for technical assistance, preventive maintenance, contracts and works." data-pt="Emissão, conferência e acompanhamento de faturas de assistências técnicas, manutenções preventivas, contratos e obras.">Issued, checked and monitored invoices for technical assistance, preventive maintenance, contracts and works.</span></li><li><span data-en="Monitored payments, receipts and collections, and issued debit and credit notes." data-pt="Controlo de pagamentos, recebimentos e cobranças, e emissão de notas de débito e crédito.">Monitored payments, receipts and collections, and issued debit and credit notes.</span></li><li><span data-en="Organised banking and financial documentation, including bank reconciliations, supplier invoices, employee expenses and operational reports." data-pt="Organização de documentação bancária e financeira, incluindo conciliações bancárias, faturas de fornecedores, despesas de colaboradores e relatórios operacionais.">Organised banking and financial documentation, including bank reconciliations, supplier invoices, employee expenses and operational reports.</span></li></ul><div class="tags"><span>Cegid Primavera</span><span>Excel</span></div></article><article class="panel accent"><span class="eyebrow"><span data-en="OCT 2023 – MAR 2024" data-pt="OUT 2023 – MAR 2024">OCT 2023 – MAR 2024</span></span><h3><span data-en="Marketing and Purchasing Assistant" data-pt="Assistente de Marketing e Compras">Marketing and Purchasing Assistant</span></h3><p class="institution">Sacema S.L.</p><ul class="responsibilities"><li><span data-en="Researched domestic and international markets, identified potential customers and organised information in Excel and Odoo." data-pt="Pesquisa de mercados nacionais e internacionais, prospeção de clientes e organização de informação em Excel e Odoo.">Researched domestic and international markets, identified potential customers and organised information in Excel and Odoo.</span></li><li><span data-en="Supported purchasing and export activities, including quotations, order registration and international commercial operations." data-pt="Apoio aos departamentos de Compras e Exportações, incluindo orçamentos, registo de pedidos e acompanhamento de operações comerciais internacionais.">Supported purchasing and export activities, including quotations, order registration and international commercial operations.</span></li><li><span data-en="Monitored inventory levels and updated product records and quantities in Odoo." data-pt="Monitorização de existências em armazém e atualização de produtos e quantidades no Odoo.">Monitored inventory levels and updated product records and quantities in Odoo.</span></li><li><span data-en="Supported digital marketing campaigns, created visual content in Canva and promoted content through social media." data-pt="Apoio a campanhas de marketing digital, criação de conteúdos visuais no Canva e promoção em redes sociais.">Supported digital marketing campaigns, created visual content in Canva and promoted content through social media.</span></li></ul><div class="tags"><span>Odoo</span><span>Excel</span><span>Canva</span></div></article></div></section>
+<section id="skills"><div class="sectionhead"><div><span class="eyebrow"><span data-en="04 / TECHNICAL TOOLKIT" data-pt="04 / COMPETÊNCIAS TÉCNICAS">04 / TECHNICAL TOOLKIT</span></span><h2><span data-en="Tools and technologies" data-pt="Ferramentas e tecnologias">Tools and technologies</span><span class="dot">.</span></h2></div><p><span data-en="Tools applied to data analysis, business processes and digital communication." data-pt="Ferramentas aplicadas à análise de dados, aos processos empresariais e à comunicação digital.">Tools applied to data analysis, business processes and digital communication.</span></p></div><div class="toolgrid revised-tools"><article class="panel"><span class="toolicon">BI</span><h3><span data-en="Business intelligence" data-pt="Business Intelligence">Business intelligence</span></h3><p><span data-en="Interactive reporting and performance analysis." data-pt="Relatórios interativos e análise do desempenho.">Interactive reporting and performance analysis.</span></p><div class="tags"><span>Power BI</span><span>DAX</span><span data-en="Data modelling" data-pt="Modelação de dados">Data modelling</span><span data-en="Dashboards and KPIs" data-pt="Dashboards e indicadores">Dashboards and KPIs</span></div></article><article class="panel"><span class="toolicon">DATA</span><h3><span data-en="Data analysis" data-pt="Análise de dados">Data analysis</span></h3><p><span data-en="Data preparation, validation, exploration and reporting." data-pt="Preparação, validação, exploração de dados e elaboração de relatórios.">Data preparation, validation, exploration and reporting.</span></p><div class="tags"><span>Excel</span><span>SQL</span><span>Power Query</span><span data-en="Pivot tables" data-pt="Tabelas dinâmicas">Pivot tables</span></div></article><article class="panel"><span class="toolicon">ERP</span><h3><span data-en="Business systems and CRM" data-pt="Sistemas empresariais e CRM">Business systems and CRM</span></h3><p><span data-en="Administrative, financial and customer management support." data-pt="Apoio à gestão administrativa, financeira e de clientes.">Administrative, financial and customer management support.</span></p><div class="tags"><span>Cegid Primavera</span><span>Odoo</span><span>HubSpot CRM</span></div></article><article class="panel"><span class="toolicon">WEB</span><h3><span data-en="Digital content and web" data-pt="Conteúdos digitais e web">Digital content and web</span></h3><p><span data-en="Web content management and visual communication." data-pt="Gestão de conteúdos web e comunicação visual.">Web content management and visual communication.</span></p><div class="tags"><span>WordPress</span><span>HTML</span><span>Canva</span><span>Adobe Photoshop</span><span>Adobe Premiere Pro</span></div></article></div><div class="method panel">
+<span class="eyebrow">
+<span data-en="ANALYTICAL APPROACH" data-pt="METODOLOGIA ANALÍTICA">
+       ANALYTICAL APPROACH
+      </span>
+</span>
+<h3>
+<span data-en="From data to decision" data-pt="Dos dados à decisão">
+       From data to decision
+      </span>
+</h3>
+<div class="steps">
+<div>
+<b>
+        01
+       </b>
+<span data-en="Define objectives" data-pt="Definir objetivos">
+        Define objectives
+       </span>
+</div>
+<div>
+<b>
+        02
+       </b>
+<span data-en="Prepare data" data-pt="Preparar dados">
+        Prepare data
+       </span>
+</div>
+<div>
+<b>
+        03
+       </b>
+<span data-en="Analyse &amp; model" data-pt="Analisar e modelar">
+        Analyse &amp; model
+       </span>
+</div>
+<div>
+<b>
+        04
+       </b>
+<span data-en="Visualise" data-pt="Visualizar">
+        Visualise
+       </span>
+</div>
+<div>
+<b>
+        05
+       </b>
+<span data-en="Communicate" data-pt="Comunicar">
+        Communicate
+       </span>
+</div>
+</div>
+</div></section>
+<section id="education"><div class="sectionhead"><div><span class="eyebrow"><span data-en="05 / EDUCATION &amp; LEARNING" data-pt="05 / FORMAÇÃO E APRENDIZAGEM">05 / EDUCATION &amp; LEARNING</span></span><h2><span data-en="Academic background" data-pt="Formação académica">Academic background</span><span class="dot">.</span></h2></div><p><span data-en="An academic background focused on understanding how organisations operate, developing business strategies, optimising processes and using information to support management and decision-making." data-pt="Percurso académico orientado para a compreensão do funcionamento das organizações, o desenvolvimento de estratégias empresariais, a otimização de processos e a utilização da informação como suporte à gestão e à tomada de decisão.">An academic background focused on understanding how organisations operate, developing business strategies, optimising processes and using information to support management and decision-making.</span></p></div><div class="educationgrid"><article class="panel academic"><span class="eyebrow"><span data-en="SEP 2024 – JUL 2026" data-pt="SET 2024 – JUL 2026">SEP 2024 – JUL 2026</span></span><h3><span data-en="Master’s Degree in Administrative Assistance" data-pt="Mestrado em Assessoria de Administração">Master’s Degree in Administrative Assistance</span></h3><p class="institution">Instituto Superior de Contabilidade e Administração do Porto (ISCAP)</p><p><span data-en="Academic training focused on organisational management, executive support and decision-making, with particular emphasis on information analysis and management, administrative process optimisation, commercial management, management accounting and auditing." data-pt="Formação orientada para a gestão organizacional, assessoria de administração e apoio à tomada de decisão, com especial enfoque na análise e gestão da informação, otimização de processos administrativos, gestão comercial, contabilidade de gestão e auditoria.">Academic training focused on organisational management, executive support and decision-making, with particular emphasis on information analysis and management, administrative process optimisation, commercial management, management accounting and auditing.</span></p><p><span data-en="Development of competencies in organisational behaviour, international economic relations, customer relationship management and business communication, complemented by the practical application of data analytics tools, information systems, customer management and digital content management." data-pt="Desenvolvimento de competências nas áreas do comportamento organizacional, relações económicas internacionais, relacionamento com clientes e comunicação empresarial, complementado pela aplicação prática de ferramentas de análise de dados, sistemas de informação, gestão de clientes e conteúdos digitais.">Development of competencies in organisational behaviour, international economic relations, customer relationship management and business communication, complemented by the practical application of data analytics tools, information systems, customer management and digital content management.</span></p><div class="tags"><span data-en="Executive assistance" data-pt="Assessoria de administração">Executive assistance</span><span data-en="Management support" data-pt="Apoio à gestão">Management support</span><span data-en="Management accounting" data-pt="Contabilidade de gestão">Management accounting</span><span data-en="Auditing" data-pt="Auditoria">Auditing</span><span data-en="Process management" data-pt="Gestão de processos">Process management</span><span data-en="Data analysis" data-pt="Análise de dados">Data analysis</span><span data-en="Information systems" data-pt="Sistemas de informação">Information systems</span><span data-en="Commercial management" data-pt="Gestão comercial">Commercial management</span><span data-en="Decision support" data-pt="Apoio à decisão">Decision support</span></div><div class="award thesis"><span class="eyebrow"><span data-en="MASTER’S FINAL PROJECT" data-pt="TRABALHO FINAL DE MESTRADO">MASTER’S FINAL PROJECT</span></span><strong><span data-en="Executive Assistance as a Management Support Function in an Industrial Company" data-pt="A Assessoria da Administração como Função de Apoio à Gestão numa Empresa do Setor Industrial">Executive Assistance as a Management Support Function in an Industrial Company</span></strong><p><span data-en="A study focused on the strategic and operational contribution of executive assistance to the functioning of an industrial company, with particular emphasis on information management, interdepartmental coordination, process monitoring, organisational efficiency and decision support." data-pt="Trabalho centrado na análise do contributo estratégico e operacional da assessoria de administração para o funcionamento de uma empresa industrial, com particular incidência na organização e gestão da informação, articulação entre departamentos, acompanhamento de processos e apoio à eficiência organizacional e à tomada de decisão.">A study focused on the strategic and operational contribution of executive assistance to the functioning of an industrial company, with particular emphasis on information management, interdepartmental coordination, process monitoring, organisational efficiency and decision support.</span></p><div class="grade"><strong>19/20</strong><span data-en="Final project grade" data-pt="Classificação do trabalho final">Final project grade</span></div></div></article><article class="panel academic"><span class="eyebrow"><span data-en="SEP 2020 – JUL 2024" data-pt="SET 2020 – JUL 2024">SEP 2020 – JUL 2024</span></span><h3><span data-en="Bachelor’s Degree in Commerce and Marketing" data-pt="Licenciatura em Comércio e Marketing">Bachelor’s Degree in Commerce and Marketing</span></h3><p class="institution">Universidad de Oviedo</p><p><span data-en="Jovellanos Faculty of Commerce, Tourism and Social Sciences" data-pt="Faculdade de Comércio, Turismo e Ciências Sociais Jovellanos">Jovellanos Faculty of Commerce, Tourism and Social Sciences</span></p><p><span data-en="Multidisciplinary academic training focused on understanding markets and business dynamics, integrating knowledge of business management, economics, accounting, finance, commercial law and business strategy development." data-pt="Formação multidisciplinar orientada para a compreensão dos mercados e da dinâmica empresarial, integrando conhecimentos de gestão, economia, contabilidade, finanças, direito comercial e desenvolvimento de estratégias de negócio.">Multidisciplinary academic training focused on understanding markets and business dynamics, integrating knowledge of business management, economics, accounting, finance, commercial law and business strategy development.</span></p><p><span data-en="Particular emphasis on strategic marketing planning, commercial management, consumer behaviour, product and brand management, pricing strategies, international trade, logistics and market expansion." data-pt="Especial enfoque no planeamento estratégico de marketing, gestão comercial, comportamento do consumidor, gestão de produtos e marcas, definição de preços, comércio internacional, logística e expansão para novos mercados.">Particular emphasis on strategic marketing planning, commercial management, consumer behaviour, product and brand management, pricing strategies, international trade, logistics and market expansion.</span></p><p><span data-en="Development of quantitative and digital competencies to support decision-making through statistical data analysis, market research, e-commerce and the application of information technologies in business contexts." data-pt="Desenvolvimento de competências quantitativas e digitais de apoio à tomada de decisão, através da análise estatística de dados, investigação de mercados, comércio eletrónico e aplicação de tecnologias de informação ao contexto empresarial.">Development of quantitative and digital competencies to support decision-making through statistical data analysis, market research, e-commerce and the application of information technologies in business contexts.</span></p><div class="tags"><span data-en="Business management" data-pt="Gestão empresarial">Business management</span><span data-en="Strategic marketing" data-pt="Marketing estratégico">Strategic marketing</span><span data-en="Commercial management" data-pt="Gestão comercial">Commercial management</span><span data-en="Economics and finance" data-pt="Economia e finanças">Economics and finance</span><span data-en="International trade" data-pt="Comércio internacional">International trade</span><span data-en="Market research" data-pt="Investigação de mercados">Market research</span><span data-en="Statistical analysis" data-pt="Análise estatística">Statistical analysis</span><span data-en="Logistics" data-pt="Logística">Logistics</span><span data-en="E-commerce" data-pt="Comércio eletrónico">E-commerce</span><span data-en="Consumer behaviour" data-pt="Comportamento do consumidor">Consumer behaviour</span></div><div class="award"><span class="eyebrow"><span data-en="ACADEMIC DISTINCTION" data-pt="DISTINÇÃO ACADÉMICA">ACADEMIC DISTINCTION</span></span><strong><span data-en="Honours in Logistics" data-pt="Matrícula de Honra em Logística">Honours in Logistics</span></strong></div></article></div></section>
+<section class="contact" id="contact">
+<span class="eyebrow">
+<span data-en="06 / CONNECT" data-pt="06 / CONTACTOS">
+      06 / CONNECT
+     </span>
+</span>
+<h2>
+<span data-en="Let's turn data into value." data-pt="Transformar dados em valor.">
+      Let's turn data into value.
+     </span>
+</h2>
+<p>
+<span data-en="Open to opportunities in business intelligence, data analytics and business management." data-pt="Disponível para oportunidades em Business Intelligence, análise de dados e gestão empresarial.">
+      Open to opportunities in business intelligence, data analytics and business management.
+     </span>
+</p>
+<a class="btn" href="https://www.linkedin.com/in/sofia-alves-32172a298/" rel="noopener noreferrer" target="_blank">
+<span data-en="Connect on LinkedIn ↗" data-pt="Contactar no LinkedIn ↗">
+      Connect on LinkedIn ↗
+     </span>
+</a>
+<a class="btn" href="#projects">
+<span data-en="Explore selected work ↗" data-pt="Explorar os projetos ↗">
+      Explore selected work ↗
+     </span>
+</a>
+
+</section>
+</main>
+<footer class="shell">
+<span>
+    ©
+    <span id="year">
+     2026
+    </span>
+    Sofia Alves
+   </span>
+<span>
+<span data-en="Business · Analytics · Intelligence" data-pt="Gestão · Análise · Business Intelligence">
+     Business · Analytics · Intelligence
+    </span>
+</span>
+<a href="#home">
+<span data-en="Back to top ↑" data-pt="Voltar ao início ↑">
+     Back to top ↑
+    </span>
+</a>
+</footer>
+<script>
+(()=>{
+const read=(key,fallback)=>{try{return localStorage.getItem(key)||fallback}catch{return fallback}};
+const save=(key,value)=>{try{localStorage.setItem(key,value)}catch{}};
+let lang=read('portfolio-language','en')==='pt'?'pt':'en';
+let theme=read('portfolio-theme','light')==='dark'?'dark':'light';
+let current=0;
+const pages=[
+['diabetes-overview','Diabetes Overview','Visão geral da diabetes','Overview of diabetes prevalence and patient characteristics.','Visão geral da prevalência da diabetes e das características dos utentes.'],
+['risk-factors','Risk Factors Analysis','Análise de fatores de risco','Comparison of key characteristics between diabetes and non-diabetes cases.','Comparação das principais características entre casos com e sem diabetes.'],
+['glucose-bmi','Glucose & BMI Analysis','Análise da glicose e do IMC','Explore how glucose and BMI relate to diabetes outcomes.','Exploração da associação entre glicose, IMC e resultados da diabetes.'],
+['patient-profile','Patient Profile','Perfil dos utentes','Age and pregnancy characteristics across diabetes outcomes.','Características de idade e número de gravidezes por estado de diabetes.'],
+['data-quality','Data Quality Assessment','Avaliação da qualidade dos dados','Completeness, duplicates and potentially imputed insulin values.','Completude, duplicados e valores de insulina potencialmente imputados.'],
+['outcome-drivers','Diabetes Outcome Drivers','Fatores associados à diabetes','Explore factors associated with diabetes outcomes.','Exploração dos fatores associados aos resultados da diabetes.']];
+const tabs=document.querySelector('#tabs');
+function renderReport(){if(!tabs)return;tabs.replaceChildren();pages.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.textContent=p[lang==='pt'?2:1];b.setAttribute('aria-pressed',String(i===current));b.onclick=()=>{current=i;renderReport();tabs.children[i].focus()};tabs.append(b)});const p=pages[current],src='assets/diabetes/'+p[0]+'.png';const img=document.querySelector('#dashboard');img.src=src;img.alt=p[lang==='pt'?2:1];document.querySelector('#full').href=src;document.querySelector('#caption').textContent=p[lang==='pt'?4:3]+(lang==='pt'?' Seleciona a imagem para a ampliar.':' Select the image to enlarge it.');tabs.setAttribute('aria-label',lang==='pt'?'Páginas do relatório':'Report pages')}
+const themeButton=document.querySelector('#theme');
+function applyTheme(){document.body.classList.toggle('dark',theme==='dark');document.documentElement.dataset.theme=theme;if(themeButton){themeButton.textContent=theme==='dark'?'☀':'☾';themeButton.setAttribute('aria-label',lang==='pt'?(theme==='dark'?'Ativar tema claro':'Ativar tema escuro'):(theme==='dark'?'Switch to light mode':'Switch to dark mode'))}}
+function setLanguage(value){lang=value;save('portfolio-language',lang);document.documentElement.lang=lang==='pt'?'pt-PT':'en';document.querySelectorAll('[data-en][data-pt]').forEach(el=>{el.textContent=el.dataset[lang]});document.querySelectorAll('[data-lang]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.lang===lang)));document.querySelectorAll('.language-controls').forEach(el=>el.setAttribute('aria-label',lang==='pt'?'Idioma':'Language'));const cover=document.querySelector('.visual svg');if(cover)cover.setAttribute('aria-label',lang==='pt'?'Capa do projeto Diabetes':'Diabetes project cover');applyTheme();renderReport()}
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLanguage(b.dataset.lang));if(themeButton)themeButton.onclick=()=>{theme=theme==='dark'?'light':'dark';save('portfolio-theme',theme);applyTheme()};const menu=document.querySelector('#menu'),nav=document.querySelector('#navlinks');if(menu&&nav){menu.onclick=()=>menu.setAttribute('aria-expanded',String(nav.classList.toggle('open')));nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')});const sections=[...document.querySelectorAll('main section[id]')];function active(){let id='home';for(const section of sections)if(section.getBoundingClientRect().top<=120)id=section.id;nav.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}window.addEventListener('scroll',active,{passive:true});active()}
+const year=document.querySelector('#year');if(year)year.textContent=new Date().getFullYear();setLanguage(lang);
+})();
+
+</script>
+</body>
+</html>
