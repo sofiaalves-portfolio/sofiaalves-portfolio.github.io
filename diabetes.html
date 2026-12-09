@@ -11,8 +11,7 @@
    :root{color-scheme:light;--bg:#f1f5f9;--paper:#fff;--ink:#0f172a;--muted:#52647a;--line:#dce4ee;--accent:#2563eb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Segoe UI',Arial,sans-serif}a{color:var(--accent)}header,main,footer{max-width:1180px;margin:auto;padding:20px 24px}header{display:flex;justify-content:space-between;align-items:center;gap:12px}header a{text-decoration:none;font-weight:650}.hero{background:#142744;color:white;border-radius:22px;padding:clamp(24px,5vw,55px)}.hero p{color:#dbeafe;max-width:760px}h1{font-size:clamp(32px,5vw,52px);line-height:1.12;margin:12px 0}h2{font-size:27px;line-height:1.25}h3{line-height:1.3}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:700;color:#93c5fd}.tags{display:flex;gap:8px;flex-wrap:wrap}.tags span{background:#ffffff20;padding:5px 12px;border-radius:6px;font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:20px 0}.card,section{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;margin:20px 0}.grid .card{margin:0}.metric{display:block;color:var(--accent);font-size:34px;font-weight:750;line-height:1.2}.muted,figcaption{color:var(--muted);font-size:14px}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}button,.button{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);padding:9px 14px;text-decoration:none;display:inline-block}button[aria-pressed=true],.button.primary{background:var(--accent);color:white;border-color:var(--accent)}button:focus-visible,a:focus-visible{outline:3px solid #0d9488;outline-offset:3px}figure{margin:0}figure img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:10px}figcaption{margin-top:12px}.finding{border-left:4px solid #0d9488;padding-left:16px}.bar{height:12px;background:#dbeafe;border-radius:10px;overflow:hidden}.bar span{display:block;height:100%;background:#2563eb}.row{display:flex;justify-content:space-between;gap:12px;margin:12px 0 4px}.actions{display:flex;flex-wrap:wrap;gap:10px}footer{color:var(--muted);font-size:13px} @media(max-width:600px){header,main,footer{padding:14px}section,.card{padding:16px}}
   
 body.dark{color-scheme:dark;--bg:#0b1220;--paper:#131e30;--ink:#e7edf7;--muted:#a9b8cb;--line:#2b3b51;--accent:#8bb4ff}body.dark button,body.dark .button{background:var(--paper);color:var(--ink)}body.dark button[aria-pressed=true],body.dark .button.primary{background:#2563eb;color:#fff}.language-controls{display:flex;gap:4px}.language-controls button{padding:5px 10px;font-size:12px}header{flex-wrap:wrap}body.dark .bar{background:#283c56}</style>
-<script defer="" src="script.js">
-</script>
+
 </head>
 <body>
 <header>
@@ -367,5 +366,29 @@ body.dark{color-scheme:dark;--bg:#0b1220;--paper:#131e30;--ink:#e7edf7;--muted:#
     </span>
 </a>
 </footer>
+<script>
+(()=>{
+const read=(key,fallback)=>{try{return localStorage.getItem(key)||fallback}catch{return fallback}};
+const save=(key,value)=>{try{localStorage.setItem(key,value)}catch{}};
+let lang=read('portfolio-language','en')==='pt'?'pt':'en';
+let theme=read('portfolio-theme','light')==='dark'?'dark':'light';
+let current=0;
+const pages=[
+['diabetes-overview','Diabetes Overview','Visão geral da diabetes','Overview of diabetes prevalence and patient characteristics.','Visão geral da prevalência da diabetes e das características dos utentes.'],
+['risk-factors','Risk Factors Analysis','Análise de fatores de risco','Comparison of key characteristics between diabetes and non-diabetes cases.','Comparação das principais características entre casos com e sem diabetes.'],
+['glucose-bmi','Glucose & BMI Analysis','Análise da glicose e do IMC','Explore how glucose and BMI relate to diabetes outcomes.','Exploração da associação entre glicose, IMC e resultados da diabetes.'],
+['patient-profile','Patient Profile','Perfil dos utentes','Age and pregnancy characteristics across diabetes outcomes.','Características de idade e número de gravidezes por estado de diabetes.'],
+['data-quality','Data Quality Assessment','Avaliação da qualidade dos dados','Completeness, duplicates and potentially imputed insulin values.','Completude, duplicados e valores de insulina potencialmente imputados.'],
+['outcome-drivers','Diabetes Outcome Drivers','Fatores associados à diabetes','Explore factors associated with diabetes outcomes.','Exploração dos fatores associados aos resultados da diabetes.']];
+const tabs=document.querySelector('#tabs');
+function renderReport(){if(!tabs)return;tabs.replaceChildren();pages.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.textContent=p[lang==='pt'?2:1];b.setAttribute('aria-pressed',String(i===current));b.onclick=()=>{current=i;renderReport();tabs.children[i].focus()};tabs.append(b)});const p=pages[current],src='assets/diabetes/'+p[0]+'.png';const img=document.querySelector('#dashboard');img.src=src;img.alt=p[lang==='pt'?2:1];document.querySelector('#full').href=src;document.querySelector('#caption').textContent=p[lang==='pt'?4:3]+(lang==='pt'?' Seleciona a imagem para a ampliar.':' Select the image to enlarge it.');tabs.setAttribute('aria-label',lang==='pt'?'Páginas do relatório':'Report pages')}
+const themeButton=document.querySelector('#theme');
+function applyTheme(){document.body.classList.toggle('dark',theme==='dark');document.documentElement.dataset.theme=theme;if(themeButton){themeButton.textContent=theme==='dark'?'☀':'☾';themeButton.setAttribute('aria-label',lang==='pt'?(theme==='dark'?'Ativar tema claro':'Ativar tema escuro'):(theme==='dark'?'Switch to light mode':'Switch to dark mode'))}}
+function setLanguage(value){lang=value;save('portfolio-language',lang);document.documentElement.lang=lang==='pt'?'pt-PT':'en';document.querySelectorAll('[data-en][data-pt]').forEach(el=>{el.textContent=el.dataset[lang]});document.querySelectorAll('[data-lang]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.lang===lang)));document.querySelectorAll('.language-controls').forEach(el=>el.setAttribute('aria-label',lang==='pt'?'Idioma':'Language'));const cover=document.querySelector('.visual svg');if(cover)cover.setAttribute('aria-label',lang==='pt'?'Capa do projeto Diabetes':'Diabetes project cover');applyTheme();renderReport()}
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLanguage(b.dataset.lang));if(themeButton)themeButton.onclick=()=>{theme=theme==='dark'?'light':'dark';save('portfolio-theme',theme);applyTheme()};const menu=document.querySelector('#menu'),nav=document.querySelector('#navlinks');if(menu&&nav){menu.onclick=()=>menu.setAttribute('aria-expanded',String(nav.classList.toggle('open')));nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')});const sections=[...document.querySelectorAll('main section[id]')];function active(){let id='home';for(const section of sections)if(section.getBoundingClientRect().top<=120)id=section.id;nav.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}window.addEventListener('scroll',active,{passive:true});active()}
+const year=document.querySelector('#year');if(year)year.textContent=new Date().getFullYear();setLanguage(lang);
+})();
+
+</script>
 </body>
 </html>
