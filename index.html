@@ -201,45 +201,6 @@
         </section>
 
 
-        <!-- PORTFOLIO OVERVIEW -->
-
-        <div class="stats">
-
-            <div>
-
-                <strong>03</strong>
-
-                <span>Featured projects</span>
-
-            </div>
-
-            <div>
-
-                <strong>02</strong>
-
-                <span>Dashboard platforms</span>
-
-            </div>
-
-            <div>
-
-                <strong>03</strong>
-
-                <span>Analysis domains</span>
-
-            </div>
-
-            <div>
-
-                <strong>BI</strong>
-
-                <span>Business-oriented approach</span>
-
-            </div>
-
-        </div>
-
-
         <!-- ========================================
              02. FEATURED PROJECTS
         ========================================= -->
@@ -266,43 +227,23 @@
 
                 <p>
 
-                    From business questions to analytical outputs,
-                    across healthcare, procurement and operations.
+                    A growing collection of analytical projects
+                    demonstrating the application of data analytics
+                    and business intelligence to real-world questions.
 
                 </p>
 
             </div>
 
 
-            <!-- PROJECT FILTERS -->
+            <!-- PROJECT GALLERY -->
 
-            <div class="filters" aria-label="Filter projects">
-
-                <button data-filter="all"
-                        aria-pressed="true">
-
-                    All projects
-
-                </button>
-
-                <button data-filter="powerbi"
-                        aria-pressed="false">
-
-                    Power BI
-
-                </button>
-
-                <button data-filter="excel"
-                        aria-pressed="false">
-
-                    Excel
-
-                </button>
-
-            </div>
-
-
-            <div class="projectgrid">
+            <div class="projectgrid"
+                 style="
+                    grid-template-columns:
+                    repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+                    max-width: 500px;
+                 ">
 
 
                 <!-- ========================================
@@ -311,21 +252,178 @@
 
                 <article class="project" data-tech="powerbi">
 
+
+                    <!-- HEALTHCARE PROJECT COVER -->
+
                     <div class="visual health"
-                         style="padding: 0; min-height: 0;">
+                         style="
+                            padding: 0;
+                            min-height: 0;
+                            background: #0F172A;
+                         ">
 
                         <a href="diabetes.html"
-                           aria-label="Explore Diabetes project">
+                           aria-label="Explore Diabetes project"
+                           style="display: block;">
 
-                            <img
-                                src="assets/diabetes/diabetes-overview.png"
-                                alt="Diabetes Overview Power BI Dashboard"
-                                style="width: 100%; aspect-ratio: 4/3; object-fit: contain; display: block;"
-                                loading="lazy">
+                            <svg
+                                viewBox="0 0 400 225"
+                                role="img"
+                                aria-label="Diabetes Risk and Patient Analytics project cover"
+                                style="
+                                    width: 100%;
+                                    height: auto;
+                                    display: block;
+                                    margin: 0;
+                                ">
+
+                                <defs>
+
+                                    <linearGradient
+                                        id="diabetesGradient"
+                                        x1="0%"
+                                        y1="0%"
+                                        x2="100%"
+                                        y2="100%">
+
+                                        <stop
+                                            offset="0%"
+                                            stop-color="#0F172A"/>
+
+                                        <stop
+                                            offset="100%"
+                                            stop-color="#115E59"/>
+
+                                    </linearGradient>
+
+                                    <pattern
+                                        id="healthGrid"
+                                        width="40"
+                                        height="40"
+                                        patternUnits="userSpaceOnUse">
+
+                                        <path
+                                            d="M40 0H0V40"
+                                            fill="none"
+                                            stroke="#5EEAD4"
+                                            stroke-width="1"
+                                            opacity=".08"/>
+
+                                    </pattern>
+
+                                </defs>
+
+
+                                <!-- COVER BACKGROUND -->
+
+                                <rect
+                                    width="400"
+                                    height="225"
+                                    fill="url(#diabetesGradient)"/>
+
+                                <rect
+                                    width="400"
+                                    height="225"
+                                    fill="url(#healthGrid)"/>
+
+
+                                <!-- CATEGORY -->
+
+                                <text
+                                    x="20"
+                                    y="28"
+                                    fill="#99F6E4"
+                                    font-size="10"
+                                    font-weight="600"
+                                    letter-spacing="1.8">
+
+                                    01 / HEALTHCARE ANALYTICS
+
+                                </text>
+
+
+                                <!-- MEDICAL SYMBOL -->
+
+                                <circle
+                                    cx="306"
+                                    cy="111"
+                                    r="63"
+                                    fill="none"
+                                    stroke="#5EEAD4"
+                                    stroke-width="1"
+                                    opacity=".4"/>
+
+                                <circle
+                                    cx="306"
+                                    cy="111"
+                                    r="48"
+                                    fill="none"
+                                    stroke="#5EEAD4"
+                                    stroke-dasharray="4 5"
+                                    opacity=".6"/>
+
+                                <path
+                                    d="M293 78H319V98H339V124H319V144H293V124H273V98H293Z"
+                                    fill="#5EEAD4"
+                                    opacity=".9"/>
+
+
+                                <!-- DECORATIVE PULSE LINE -->
+
+                                <path
+                                    d="M20 152H57L72 130L89 172L109 105L129 152H157L169 137L181 152H217"
+                                    fill="none"
+                                    stroke="#5EEAD4"
+                                    stroke-width="2.5"
+                                    stroke-linejoin="round"
+                                    stroke-linecap="round"/>
+
+
+                                <!-- COVER TITLE -->
+
+                                <text
+                                    x="20"
+                                    y="78"
+                                    fill="#FFFFFF"
+                                    font-size="25"
+                                    font-weight="700">
+
+                                    Diabetes
+
+                                </text>
+
+                                <text
+                                    x="20"
+                                    y="102"
+                                    fill="#CCFBF1"
+                                    font-size="14">
+
+                                    Risk &amp; Patient Analytics
+
+                                </text>
+
+
+                                <!-- TECHNOLOGIES -->
+
+                                <text
+                                    x="20"
+                                    y="205"
+                                    fill="#99F6E4"
+                                    font-size="10"
+                                    letter-spacing="1.5">
+
+                                    POWER BI · DATA ANALYSIS
+
+                                </text>
+
+                            </svg>
 
                         </a>
 
                     </div>
+
+
+                    <!-- PROJECT DESCRIPTION -->
 
                     <div class="projectbody">
 
@@ -343,108 +441,35 @@
 
                         <h3>
 
-                            Diabetes Risk & Patient Profile Analysis
+                            Diabetes Risk &amp; Patient Profile Analysis
 
                         </h3>
 
                         <p>
 
-                            A comprehensive healthcare analytics
-                            project exploring diabetes prevalence,
+                            An exploratory healthcare analytics
+                            project examining diabetes prevalence,
                             patient characteristics, associated
                             health indicators and data quality.
 
                         </p>
 
-
-                        <!-- REAL PROJECT INDICATORS -->
-
                         <div style="
-                            display: grid;
-                            grid-template-columns: repeat(2, 1fr);
-                            gap: 10px;
+                            display: flex;
+                            flex-wrap: wrap;
+                            gap: 8px;
                             margin: 0 0 20px;
                         ">
 
-                            <div style="
-                                background: var(--surface-alt);
-                                padding: 12px;
-                                border-radius: 8px;
+                            <span style="
+                                color: var(--teal);
+                                font-size: 11px;
+                                font-weight: 600;
                             ">
 
-                                <strong style="
-                                    display: block;
-                                    font-size: 23px;
-                                    color: var(--blue);
-                                ">
+                                ● Full case study available
 
-                                    768
-
-                                </strong>
-
-                                <small>Patients analysed</small>
-
-                            </div>
-
-                            <div style="
-                                background: var(--surface-alt);
-                                padding: 12px;
-                                border-radius: 8px;
-                            ">
-
-                                <strong style="
-                                    display: block;
-                                    font-size: 23px;
-                                    color: var(--blue);
-                                ">
-
-                                    34.90%
-
-                                </strong>
-
-                                <small>Diabetes rate</small>
-
-                            </div>
-
-                            <div style="
-                                background: var(--surface-alt);
-                                padding: 12px;
-                                border-radius: 8px;
-                            ">
-
-                                <strong style="
-                                    display: block;
-                                    font-size: 23px;
-                                    color: var(--blue);
-                                ">
-
-                                    06
-
-                                </strong>
-
-                                <small>Report pages</small>
-
-                            </div>
-
-                            <div style="
-                                background: var(--surface-alt);
-                                padding: 12px;
-                                border-radius: 8px;
-                            ">
-
-                                <strong style="
-                                    display: block;
-                                    font-size: 23px;
-                                    color: var(--blue);
-                                ">
-
-                                    48.70%
-
-                                </strong>
-
-                                <small>Potential insulin imputation</small>
-
-                            </div>
+                            </span>
 
                         </div>
 
@@ -459,178 +484,8 @@
                 </article>
 
 
-                <!-- ========================================
-                     PROJECT 2 — PROCUREMENT
-                ========================================= -->
+                <!-- FUTURE PROJECTS WILL BE ADDED HERE -->
 
-                <article class="project" data-tech="powerbi">
-
-                    <div class="visual procurement">
-
-                        <span>02 / PROCUREMENT</span>
-
-                        <svg viewBox="0 0 300 110"
-                             aria-hidden="true">
-
-                            <path
-                                d="M0 100H300 M0 65H300 M0 30H300"
-                                stroke="currentColor"
-                                opacity=".15"/>
-
-                            <g fill="currentColor">
-
-                                <rect x="20" y="50"
-                                      width="28" height="50" rx="4"/>
-
-                                <rect x="68" y="32"
-                                      width="28" height="68" rx="4"/>
-
-                                <rect x="116" y="61"
-                                      width="28" height="39" rx="4"/>
-
-                                <rect x="164" y="19"
-                                      width="28" height="81" rx="4"/>
-
-                                <rect x="212" y="39"
-                                      width="28" height="61" rx="4"/>
-
-                                <rect x="260" y="10"
-                                      width="28" height="90" rx="4"/>
-
-                            </g>
-
-                        </svg>
-
-                        <small>
-
-                            Illustration · dashboard preview pending
-
-                        </small>
-
-                    </div>
-
-                    <div class="projectbody">
-
-                        <div class="tags">
-
-                            <span>Power BI</span>
-
-                            <span>DAX</span>
-
-                            <span>Power Query</span>
-
-                            <span>Procurement</span>
-
-                        </div>
-
-                        <h3>
-
-                            Procurement Performance Analysis
-
-                        </h3>
-
-                        <p>
-
-                            Analysis of purchasing expenditure,
-                            supplier performance, procurement trends
-                            and operational efficiency to support
-                            business decision-making.
-
-                        </p>
-
-                        <button class="open"
-                                data-project="procurement">
-
-                            View case study ↗
-
-                        </button>
-
-                    </div>
-
-                </article>
-
-
-                <!-- ========================================
-                     PROJECT 3 — TECHNICAL SERVICE
-                ========================================= -->
-
-                <article class="project" data-tech="excel">
-
-                    <div class="visual operations">
-
-                        <span>03 / OPERATIONS</span>
-
-                        <svg viewBox="0 0 300 110"
-                             aria-hidden="true">
-
-                            <g fill="currentColor">
-
-                                <rect x="0" y="8"
-                                      width="270" height="16" rx="4"/>
-
-                                <rect x="0" y="34"
-                                      width="205" height="16" rx="4"
-                                      opacity=".8"/>
-
-                                <rect x="0" y="60"
-                                      width="150" height="16" rx="4"
-                                      opacity=".6"/>
-
-                                <rect x="0" y="86"
-                                      width="95" height="16" rx="4"
-                                      opacity=".4"/>
-
-                            </g>
-
-                        </svg>
-
-                        <small>
-
-                            Illustration · dashboard preview pending
-
-                        </small>
-
-                    </div>
-
-                    <div class="projectbody">
-
-                        <div class="tags">
-
-                            <span>Excel</span>
-
-                            <span>Pivot Tables</span>
-
-                            <span>Dashboards</span>
-
-                            <span>Operations</span>
-
-                        </div>
-
-                        <h3>
-
-                            Technical Service Performance Analysis
-
-                        </h3>
-
-                        <p>
-
-                            Operational analysis of technical
-                            assistance requests, customer demand
-                            and service distribution across
-                            organisational branches.
-
-                        </p>
-
-                        <button class="open"
-                                data-project="service">
-
-                            View case study ↗
-
-                        </button>
-
-                    </div>
-
-                </article>
 
             </div>
 
@@ -714,6 +569,8 @@
 
                 </article>
 
+
+                <!-- BUSINESS CAPABILITIES -->
 
                 <article class="panel accent">
 
@@ -961,7 +818,7 @@
 
                     <h2>
 
-                        Tools & capabilities<span class="dot">.</span>
+                        Tools &amp; capabilities<span class="dot">.</span>
 
                     </h2>
 
@@ -1116,7 +973,7 @@
 
                         <b>02</b>
 
-                        Prepare & validate data
+                        Prepare &amp; validate data
 
                     </div>
 
@@ -1124,7 +981,7 @@
 
                         <b>03</b>
 
-                        Analyse & model
+                        Analyse &amp; model
 
                     </div>
 
@@ -1163,7 +1020,7 @@
 
                     <span class="eyebrow">
 
-                        05 / EDUCATION & LEARNING
+                        05 / EDUCATION &amp; LEARNING
 
                     </span>
 
@@ -1454,8 +1311,8 @@
 
 
     <!-- ========================================
-         PROJECT CASE STUDY WINDOW
-         For Procurement and Technical Service
+         CASE STUDY WINDOW
+         Preserved for JavaScript compatibility
     ========================================= -->
 
     <dialog id="case">
