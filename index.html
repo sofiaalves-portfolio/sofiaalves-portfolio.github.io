@@ -154,6 +154,28 @@
 
 /* Minimal contact section */
 .contact.contact-final{background:#111827;color:#fff;text-align:left;padding:clamp(24px,5vw,56px);border-radius:24px}.contact-final .eyebrow{color:#93c5fd}.contact-final h2{color:#fff;margin:12px 0 26px}.contact-final-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.contact-channel{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0;padding:24px;border:1px solid #475569;border-radius:16px;background:#ffffff05}.contact-channel>svg{width:26px;height:26px;color:#93c5fd}.contact-channel h3{margin:4px 0 0;color:#fff;font-size:21px}.contact-channel p{margin:0 0 12px;color:#cbd5e1;font-size:15px;overflow-wrap:anywhere}.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}.contact-action,.contact-copy{display:inline-flex;align-items:center;justify-content:center;border:1px solid #64748b;border-radius:9px;padding:10px 14px;font-size:14px;font-weight:650;line-height:1.4;background:transparent;color:#fff;text-decoration:none;transition:background .18s}.contact-action:hover,.contact-copy:hover{background:#334155}.contact-channel>a.contact-action{margin-top:auto}.contact-feedback{font-size:12px;color:#99f6e4}.contact-feedback:empty{display:none}@media(max-width:650px){.contact-final-grid{grid-template-columns:1fr}.contact-channel{padding:18px}}
+
+/* Header refresh — existing language, theme and mobile controls preserved */
+header{z-index:30;background:var(--paper)}
+header nav.shell{max-width:1540px;min-height:88px;padding:14px 32px;gap:16px;flex-wrap:nowrap}
+header .brand{gap:12px;flex-shrink:0;text-decoration:none}
+header .brand-logo{width:50px;height:50px;flex:none;display:block}
+header .brand-text{display:flex;flex-direction:column;gap:4px}
+header .brand-name{font-size:27px;font-weight:780;line-height:1.08;letter-spacing:-.04em;color:var(--ink)}
+header .brand-subtitle{font-size:10px;font-weight:650;line-height:1.35;color:var(--muted);letter-spacing:.025em}
+header #navlinks{gap:clamp(10px,1.15vw,19px);font-size:15px;font-weight:550;align-items:center;white-space:nowrap}
+header #navlinks a{position:relative;padding:8px 0}
+header #navlinks a[aria-current]{font-weight:700}
+header #navlinks a[aria-current]:after{content:"";position:absolute;bottom:1px;left:0;right:0;height:2px;background:var(--blue);border-radius:2px}
+header .language-controls{border-radius:11px;padding:3px;gap:3px}
+header .language-controls button{font-size:14px;padding:7px 10px;border-radius:7px}
+header #theme,header #menu{min-height:42px;border-radius:10px;padding:5px 11px}
+header #theme{font-size:20px;min-width:42px;flex-shrink:0}
+html{scroll-padding-top:110px}
+@media(min-width:1201px){header #menu{display:none}header #navlinks{display:flex;position:static;padding:0;border:0;background:transparent;flex-wrap:nowrap}}
+@media(max-width:1200px){header #menu{display:block;margin-left:auto}header #navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:16px 32px;flex-wrap:wrap;border-bottom:1px solid var(--line);gap:14px 24px}header #navlinks.open{display:flex}}
+@media(max-width:600px){header nav.shell{min-height:68px;padding:10px 12px;gap:7px}header .brand-logo{width:36px;height:36px}header .brand{gap:7px}header .brand-name{font-size:19px}header .brand-subtitle{display:none}header .language-controls button{font-size:12px;padding:5px 6px}header #theme,header #menu{min-height:34px;padding:4px 7px;font-size:13px}header #theme{min-width:32px;font-size:18px}html{scroll-padding-top:85px}}
+@media(max-width:350px){header nav.shell{flex-wrap:wrap}header .brand-name{font-size:17px}}
 </style>
 </head>
 <body>
@@ -164,15 +186,9 @@
 </a>
 <header>
 <nav class="shell">
-<a class="brand" href="#home">
-<span class="monogram">
-      SA
-     </span>
-     Sofia Alves
-     <span class="dot">
-      .
-     </span>
-</a>
+<a class="brand" href="#home" aria-label="Sofia Alves">
+<svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="saGrad" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#153b92"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#saGrad)"/><g fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M29 22c-3-5-15-5-15 3 0 8 15 5 15 13 0 8-12 9-16 3"/><path d="M31 45 42 18 53 45M35 35h14"/></g><path d="M14 53h38" stroke="#5eead4" stroke-width="2" stroke-linecap="round"/></svg>
+<span class="brand-text"><span class="brand-name">Sofia Alves</span><span class="brand-subtitle" data-pt="Gestão Empresarial &amp; Análise de Dados" data-en="Business Management &amp; Data Analytics">Business Management &amp; Data Analytics</span></span></a>
 <button aria-controls="navlinks" aria-expanded="false" id="menu">
 <span data-en="Menu" data-pt="Menu">
       Menu
