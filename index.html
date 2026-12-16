@@ -252,6 +252,30 @@ html{scroll-padding-top:110px}
 /* Contact section refinement */
 .contact.contact-final{background:linear-gradient(135deg,#0f172a 0%,#152b3e 100%);border:1px solid #33475b;box-shadow:0 16px 38px #0f172a16}.contact-final .eyebrow{color:#80ded5}.contact-final h2{margin-bottom:12px}.contact-final .contact-intro{max-width:760px;color:#cbd5e1;line-height:1.75;margin:0 0 28px;font-size:16px}.contact-final-grid{gap:20px}.contact-channel{position:relative;background:linear-gradient(145deg,#ffffff0c,#ffffff03);border:1px solid #42576a;border-top:3px solid #76d9d2;gap:12px;padding:26px;transition:transform .2s,border-color .2s}.contact-channel:hover{transform:translateY(-3px);border-color:#76d9d2}.contact-channel>svg{box-sizing:content-box;width:25px;height:25px;padding:12px;border-radius:12px;background:#76d9d21a;color:#8ce5dc}.contact-channel h3{font-size:23px}.contact-channel p{line-height:1.65}.contact-channel .contact-email{color:#a5e8df;font-weight:650;margin-top:0;font-size:14px}.contact-channel .contact-action{background:#80ded5;color:#102b38;border-color:#80ded5;font-weight:750}.contact-channel .contact-action:hover{background:#a5eee7;color:#102b38}.contact-channel .contact-copy{color:#dce8f1;border-color:#64748b}.contact-channel .contact-action:focus-visible,.contact-channel .contact-copy:focus-visible{outline:2px solid #fff;outline-offset:3px}@media(max-width:650px){.contact-channel{padding:20px}.contact-final .contact-intro{font-size:15px}}
 </style>
+
+<!-- Portfolio analytics: optional consent, shared across pages -->
+<style>
+#sa-privacy{position:fixed;bottom:16px;left:16px;z-index:2147483640;font:13px/1.5 system-ui,sans-serif;color:#e5edf7;max-width:calc(100vw - 32px)}
+#sa-privacy button{font:inherit;cursor:pointer;border:1px solid #8295aa;border-radius:8px;padding:8px 12px;background:#172b43;color:#fff;white-space:normal}
+#sa-privacy button:focus-visible{outline:3px solid #65dfd0;outline-offset:3px}
+#sa-privacy-panel{background:#132438;color:#fff;border:1px solid #52677e;border-radius:14px;padding:16px;width:380px;max-width:100%;box-sizing:border-box;box-shadow:0 6px 24px #0004;margin-bottom:8px}
+#sa-privacy-panel p{margin:8px 0;color:#e5edf7;font-size:13px}#sa-privacy-panel a{color:#8ce5dc;text-decoration:underline}#sa-privacy-panel .sa-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}#sa-privacy-panel .sa-actions button{flex:1;background:#173650}#sa-privacy [hidden]{display:none!important}
+</style>
+<script>
+(function(){
+ const id='G-D8FX9S2TB9', key='sa-analytics-consent-v1';
+ let choice=null, loaded=false;
+ try{choice=localStorage.getItem(key)}catch(e){}
+ function start(){if(loaded)return;loaded=true;window['ga-disable-'+id]=false;window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false});const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s)}
+ function clearCookies(){for(const part of document.cookie.split(';')){const name=part.split('=')[0].trim();if(/^_ga($|_)/.test(name)){for(const domain of ['', ';domain='+location.hostname])document.cookie=name+'=;Max-Age=0;path=/'+domain}}}
+ function save(v){choice=v;try{localStorage.setItem(key,v)}catch(e){}if(v==='yes'){start()}else{window['ga-disable-'+id]=true;clearCookies();if(loaded){location.reload();return}}render(false)}
+ let root,panel,toggle;
+ const words={pt:{title:'Privacidade e cookies',body:'Este portfólio utiliza o Google Analytics (Google) apenas se aceitares, para medir visitas, páginas consultadas e interações. São utilizados cookies analíticos e identificadores; podes recusar sem perder acesso ao site ou retirar o consentimento a qualquer momento. A tua escolha é guardada neste navegador.',more:'Informação sobre o tratamento de dados pela Google',yes:'Aceitar análise',no:'Recusar análise',toggle:'Privacidade e cookies'},en:{title:'Privacy and cookies',body:'This portfolio uses Google Analytics (Google) only if you accept, to measure visits, page views and interactions. Analytics cookies and identifiers are used; you can decline without losing access or withdraw consent at any time. Your choice is saved in this browser.',more:'Information about Google data processing',yes:'Accept analytics',no:'Decline analytics',toggle:'Privacy and cookies'}};
+ function render(open){if(!root)return;const t=words[document.documentElement.lang.toLowerCase().startsWith('pt')?'pt':'en'];root.querySelector('strong').textContent=t.title;root.querySelector('p').textContent=t.body;root.querySelector('a').textContent=t.more;root.querySelector('[data-sa-yes]').textContent=t.yes;root.querySelector('[data-sa-no]').textContent=t.no;toggle.textContent=t.toggle;if(open!==undefined)panel.hidden=!open;toggle.setAttribute('aria-expanded',String(!panel.hidden))}
+ function init(){root=document.createElement('aside');root.id='sa-privacy';root.innerHTML='<div id="sa-privacy-panel" role="region" aria-label="Privacy and cookies"><strong></strong><p></p><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer"></a><div class="sa-actions"><button type="button" data-sa-yes></button><button type="button" data-sa-no></button></div></div><button type="button" aria-controls="sa-privacy-panel" data-sa-toggle></button>';document.body.appendChild(root);panel=root.querySelector('#sa-privacy-panel');toggle=root.querySelector('[data-sa-toggle]');root.querySelector('[data-sa-yes]').onclick=()=>save('yes');root.querySelector('[data-sa-no]').onclick=()=>save('no');toggle.onclick=()=>render(panel.hidden);render(choice!=='yes'&&choice!=='no');new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});if(choice==='yes')start();else window['ga-disable-'+id]=true;window.addEventListener('storage',e=>{if(e.key===key)location.reload()})}
+ document.addEventListener('DOMContentLoaded',init);
+})();
+</script>
 </head>
 <body>
 <a class="skip" href="#main">
