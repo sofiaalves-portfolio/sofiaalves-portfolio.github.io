@@ -1,0 +1,27 @@
+INSTALAÇÃO NO GITHUB PAGES
+
+1. Substitui o index.html da raiz do repositório pelo index.html deste pacote.
+   Esta versão é baseada no último index partilhado em 16/12/2026.
+   Se tiveres feito alterações posteriores no GitHub, mantém uma cópia antes de substituir.
+2. Carrega sales-performance-profitability.html na raiz.
+3. Copia a pasta assets/adventureworks para dentro da pasta assets existente.
+   Não elimines os ficheiros ou pastas dos projetos anteriores.
+4. Confirma que a ligação para a página nova abre a partir da secção Projetos.
+5. O PBIX e os três scripts SQL são cópias dos ficheiros enviados, com nomes simplificados.
+   Confirma, antes de publicar, que o PBIX não contém ligações ou metadados que não pretendes divulgar.
+
+IMAGENS DOS DASHBOARDS
+As capturas de ecrã não estão incluídas no PBIX como imagens prontas a publicar.
+Exporta os quatro dashboards com os slicers visíveis e carrega as imagens PNG na pasta assets/adventureworks:
+- sales-overview.png
+- sales-trends.png
+- product-performance.png
+- profitability.png
+
+A página apresenta automaticamente cada imagem quando estiver disponível.
+
+MEDIDAS DAX E RESULTADOS
+O HTML explica as medidas referenciadas nos visuais do PBIX, mas não recria as fórmulas DAX.
+Para incluir o código DAX exato, exporta as expressões do modelo.
+Para apresentar resultados numéricos e conclusões específicas, fornece o PDF ou as imagens dos quatro dashboards.
+O site não foi publicado nem o SQL executado neste ambiente.
