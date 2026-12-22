@@ -1,0 +1,1006 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vendas e Rentabilidade | Sofia Alves</title><style>
+:root{color-scheme:light;--bg:#f4f7f8;--paper:#fff;--ink:#172c38;--muted:#506471;--line:#dbe5e8;--accent:#17694f;--soft:#e6f4ec;--nav:#102d32;--shadow:0 12px 30px #102e3810}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0e1920;--paper:#162730;--ink:#e7f2ef;--muted:#b4c8ca;--line:#344b53;--accent:#83d9b2;--soft:#1d3b35;--nav:#0d252a;--shadow:none}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}header{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:12px max(5%,calc((100vw - 1200px)/2));gap:15px}header>a{font-weight:750;color:var(--accent)}header button{background:var(--paper);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 12px}header button[aria-pressed=true]{background:var(--accent);color:var(--paper)}main{max-width:1220px;margin:auto;padding:28px 24px 70px}.hero{background:linear-gradient(120deg,#102d32 8%,#16483e 75%,#1b634b);color:white;padding:clamp(30px,5vw,68px);border-radius:24px;box-shadow:var(--shadow)}.eyebrow{font-weight:750;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:#a7f3d0}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.1;max-width:950px;letter-spacing:-.04em;margin:15px 0 20px}.hero p{font-size:18px;color:#e3f2eb;max-width:850px;margin:0}.tags{display:flex;flex-wrap:wrap;gap:9px;margin:23px 0 0}.tags span{border:1px solid #ffffff3b;background:#ffffff10;border-radius:100px;padding:6px 13px;font-size:13px;color:#f0fff6}.nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 40px}.nav a{border:1px solid var(--line);background:var(--paper);padding:9px 14px;border-radius:10px;font-size:14px;font-weight:650;color:var(--accent)}.nav a:hover,.download:hover{outline:2px solid var(--accent)}section{margin:44px 0}.section-head{margin-bottom:20px}.section-head h2{color:var(--accent);font-size:clamp(26px,3vw,34px);line-height:1.2;letter-spacing:-.025em;margin:0 0 10px}.section-head p{margin:0;max-width:880px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card,.note,.script,.dashboard,.files,.model{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:23px;box-shadow:var(--shadow);min-width:0}.card{border-top:4px solid var(--accent)}h3{font-size:20px;line-height:1.3;margin:0 0 9px;color:var(--accent)}ul{padding-left:20px;margin:8px 0 0;display:grid;gap:9px}li::marker{color:var(--accent)}.note{background:var(--soft);border-left:4px solid var(--accent);margin-top:16px}.note h3{margin:0}.pipeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}.pipeline div{padding:18px;background:var(--soft);border-radius:12px;border:1px solid var(--line);display:grid;gap:4px}.pipeline b{color:var(--accent);font-size:18px}.pipeline span{font-size:14px;color:var(--muted)}.script{margin:18px 0;padding:0;overflow:hidden}.script-body{padding:24px}.script-head{background:#183c3a;color:#fff;padding:19px 24px}.script-head h3{color:#fff;margin:0 0 4px}.script-head small{color:#bce4d0;overflow-wrap:anywhere}.script h4{margin:20px 0 8px;color:var(--accent)}.download{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:9px;background:var(--soft);color:var(--accent);padding:9px 13px;font-weight:700;margin:14px 0 0;font-size:14px}.sql-code{margin:12px 0;border-radius:10px;overflow:hidden;border:1px solid #254b49}summary{cursor:pointer;font-weight:700;color:var(--accent);padding:13px;background:var(--soft)}pre{margin:0;background:#12292d;color:#ddf0e5;padding:18px;overflow:auto;max-height:520px;line-height:1.58;font-size:13px;tab-size:4;white-space:pre}code{font-family:ui-monospace,Consolas,monospace}.model{padding:22px}.model-grid{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:12px;align-items:center}.dim,.fact{padding:17px;border-radius:12px;border:1px solid var(--line);text-align:center;min-width:0}.dim{background:var(--soft)}.fact{background:#183c3a;color:#fff;grid-column:2;grid-row:1/3}.dim span,.fact span{display:block;font-size:13px;margin-top:5px}.model-label{margin:0 0 18px;font-size:14px;color:var(--muted)}.dashboard{margin:22px 0;padding:0;overflow:hidden}.dash-head{background:linear-gradient(120deg,#123b35,#1b6950);padding:24px;color:white}.dash-head h3{font-size:26px;color:white;margin:6px 0 4px}.dash-head p{color:#d5eee0;margin:0}.page-number{font-size:12px;letter-spacing:.09em;color:#b9f1d0;font-weight:750}.dash-body{padding:24px}.dash-img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin:0 0 20px}.dash-img[hidden]{display:none}.kpis{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0 23px}.kpis span{font-size:13px;font-weight:650;color:var(--accent);background:var(--soft);border-radius:8px;padding:7px 10px}.sub{font-size:17px;font-weight:750;color:var(--accent);margin:0 0 8px}.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.chart{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--paper)}.chart h4{margin:0;color:var(--ink);font-size:17px}.chart small{display:block;color:var(--accent);font-weight:700;margin:5px 0 9px}.chart ul{font-size:15px}.measure-group{margin:15px 0}.measure-group h3{margin-bottom:15px}.measure-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.measure{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:15px 18px}.measure b{color:var(--accent);display:block;overflow-wrap:anywhere;margin-bottom:6px}.measure p{margin:0;font-size:15px;color:var(--ink)}.files{display:grid;grid-template-columns:1fr 1fr;gap:18px}.files p{color:var(--muted);margin:6px 0}.footer{text-align:center;color:var(--muted);font-size:14px;margin-top:45px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #32ae82;outline-offset:3px}@media(max-width:720px){main{padding:16px 14px 48px}.grid,.chart-grid,.measure-list,.files{grid-template-columns:1fr}.pipeline{grid-template-columns:1fr 1fr}.model-grid{grid-template-columns:1fr 1fr}.fact{grid-column:1/3;grid-row:1}.dash-body,.card,.note,.script-body{padding:17px}.hero{border-radius:16px}.dash-head{padding:19px}.dash-head h3{font-size:22px}header{padding:9px 14px}header button{padding:5px 8px}}
+
+/* DAX definitions */
+.dax-group{margin:28px 0 34px}
+.dax-group-title{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:11px;padding:13px 17px;margin:0 0 14px;color:var(--accent);font-size:20px}
+.dax-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:stretch}
+.dax-card{border:1px solid var(--line);background:var(--paper);border-radius:15px;overflow:hidden;min-width:0;box-shadow:var(--shadow)}
+.dax-name{background:#184c40;color:#fff;padding:13px 18px;font-weight:750;font-size:17px;overflow-wrap:anywhere}
+.dax-content{padding:18px}
+.dax-purpose{font-weight:680;line-height:1.55;color:var(--ink);margin:0 0 13px}
+.dax-code{background:#f1f7f3;color:#18382d;border:1px solid #d0e4d7;border-radius:9px;font-size:12.5px;line-height:1.6;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:13px;max-height:none}
+.dax-code code{color:inherit;background:transparent}
+.dax-content ul{font-size:14px;line-height:1.6;margin:13px 0 0;padding-left:19px}
+
+@media(max-width:720px){.dax-grid{grid-template-columns:1fr}.dax-content{padding:15px}}
+/* Layout das expressões longas */
+.dax-wide{grid-column:1/-1}
+.dax-detail-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:start}
+.dax-detail-layout .dax-code{margin:0}
+.dax-detail-layout ul{margin:0}
+.dax-detail-layout li+li{margin-top:10px}
+@media(max-width:850px){.dax-detail-layout{grid-template-columns:1fr;gap:12px}.dax-detail-layout ul{margin-top:0}}
+</style><!-- Portfolio analytics: optional consent, shared across pages -->
+<style>
+#sa-privacy{position:fixed;bottom:16px;left:16px;z-index:2147483640;font:13px/1.5 system-ui,sans-serif;color:#e5edf7;max-width:calc(100vw - 32px)}
+#sa-privacy button{font:inherit;cursor:pointer;border:1px solid #8295aa;border-radius:8px;padding:8px 12px;background:#172b43;color:#fff;white-space:normal}
+#sa-privacy button:focus-visible{outline:3px solid #65dfd0;outline-offset:3px}
+#sa-privacy-panel{background:#132438;color:#fff;border:1px solid #52677e;border-radius:14px;padding:16px;width:380px;max-width:100%;box-sizing:border-box;box-shadow:0 6px 24px #0004;margin-bottom:8px}
+#sa-privacy-panel p{margin:8px 0;color:#e5edf7;font-size:13px}#sa-privacy-panel a{color:#8ce5dc;text-decoration:underline}#sa-privacy-panel .sa-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}#sa-privacy-panel .sa-actions button{flex:1;background:#173650}#sa-privacy [hidden]{display:none!important}
+</style>
+<script>
+(function(){
+ const id='G-D8FX9S2TB9', key='sa-analytics-consent-v1';
+ let choice=null, loaded=false;
+ try{choice=localStorage.getItem(key)}catch(e){}
+ function start(){if(loaded)return;loaded=true;window['ga-disable-'+id]=false;window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false});const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s)}
+ function clearCookies(){for(const part of document.cookie.split(';')){const name=part.split('=')[0].trim();if(/^_ga($|_)/.test(name)){for(const domain of ['', ';domain='+location.hostname])document.cookie=name+'=;Max-Age=0;path=/'+domain}}}
+ function save(v){choice=v;try{localStorage.setItem(key,v)}catch(e){}if(v==='yes'){start()}else{window['ga-disable-'+id]=true;clearCookies();if(loaded){location.reload();return}}render(false)}
+ let root,panel,toggle;
+ const words={pt:{title:'Privacidade e cookies',body:'Este portfólio utiliza o Google Analytics (Google) apenas se aceitares, para medir visitas, páginas consultadas e interações. São utilizados cookies analíticos e identificadores; podes recusar sem perder acesso ao site ou retirar o consentimento a qualquer momento. A tua escolha é guardada neste navegador.',more:'Informação sobre o tratamento de dados pela Google',yes:'Aceitar análise',no:'Recusar análise',toggle:'Privacidade e cookies'},en:{title:'Privacy and cookies',body:'This portfolio uses Google Analytics (Google) only if you accept, to measure visits, page views and interactions. Analytics cookies and identifiers are used; you can decline without losing access or withdraw consent at any time. Your choice is saved in this browser.',more:'Information about Google data processing',yes:'Accept analytics',no:'Decline analytics',toggle:'Privacy and cookies'}};
+ function render(open){if(!root)return;const t=words[document.documentElement.lang.toLowerCase().startsWith('pt')?'pt':'en'];root.querySelector('strong').textContent=t.title;root.querySelector('p').textContent=t.body;root.querySelector('a').textContent=t.more;root.querySelector('[data-sa-yes]').textContent=t.yes;root.querySelector('[data-sa-no]').textContent=t.no;toggle.textContent=t.toggle;if(open!==undefined)panel.hidden=!open;toggle.setAttribute('aria-expanded',String(!panel.hidden))}
+ function init(){root=document.createElement('aside');root.id='sa-privacy';root.innerHTML='<div id="sa-privacy-panel" role="region" aria-label="Privacy and cookies"><strong></strong><p></p><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer"></a><div class="sa-actions"><button type="button" data-sa-yes></button><button type="button" data-sa-no></button></div></div><button type="button" aria-controls="sa-privacy-panel" data-sa-toggle></button>';document.body.appendChild(root);panel=root.querySelector('#sa-privacy-panel');toggle=root.querySelector('[data-sa-toggle]');root.querySelector('[data-sa-yes]').onclick=()=>save('yes');root.querySelector('[data-sa-no]').onclick=()=>save('no');toggle.onclick=()=>render(panel.hidden);render(choice!=='yes'&&choice!=='no');new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});if(choice==='yes')start();else window['ga-disable-'+id]=true;window.addEventListener('storage',e=>{if(e.key===key)location.reload()})}
+ document.addEventListener('DOMContentLoaded',init);
+})();
+</script></head><body><header><a href="index.html#projects"><span data-pt="← Portfólio" data-en="← Portfolio">← Portfólio</span></a><div><button data-lang="pt" aria-label="Português">PT</button> <button data-lang="en" aria-label="English">EN</button> <button id="theme" aria-label="Theme / Tema">☾</button></div></header><main><div class="hero"><div class="eyebrow"><span data-pt="Estudo de caso / Business Intelligence" data-en="Case study / Business Intelligence">Estudo de caso / Business Intelligence</span></div><h1 data-pt="Análise do Desempenho de Vendas e da Rentabilidade" data-en="Sales Performance &amp; Profitability Analysis">Análise do Desempenho de Vendas e da Rentabilidade</h1><p data-pt="Projeto de análise de dados comerciais desenvolvido com a base de dados AdventureWorks2025. O trabalho integra a exploração e validação em SQL Server com a modelação de dados e a criação de quatro dashboards em Power BI, permitindo analisar as vendas, a evolução das receitas, o desempenho dos produtos e a rentabilidade estimada." data-en="A business analytics project using the AdventureWorks2025 sample database. It combines SQL Server exploration and validation with data modelling and four Power BI dashboards to analyse sales, revenue trends, product performance and estimated profitability.">Projeto de análise de dados comerciais desenvolvido com a base de dados AdventureWorks2025. O trabalho integra a exploração e validação em SQL Server com a modelação de dados e a criação de quatro dashboards em Power BI, permitindo analisar as vendas, a evolução das receitas, o desempenho dos produtos e a rentabilidade estimada.</p><div class="tags"><span>AdventureWorks2025</span><span>SQL Server</span><span>T-SQL</span><span>Power BI</span><span>DAX</span></div></div><nav class="nav" aria-label="Project"><a href="#overview"><span data-pt="Objetivos" data-en="Objectives">Objetivos</span></a><a href="#sql"><span data-pt="Análise SQL" data-en="SQL analysis">Análise SQL</span></a><a href="#model"><span data-pt="Modelo de dados" data-en="Data model">Modelo de dados</span></a><a href="#dashboards"><span data-pt="Dashboards" data-en="Dashboards">Dashboards</span></a><a href="#measures"><span data-pt="Medidas" data-en="Measures">Medidas</span></a><a href="#conclusion"><span data-pt="Conclusões" data-en="Conclusions">Conclusões</span></a><a href="#limitations"><span data-pt="Limitações" data-en="Limitations">Limitações</span></a><a href="#downloads"><span data-pt="Ficheiros" data-en="Files">Ficheiros</span></a></nav><section id="overview"><div class="section-head"><h2 data-pt="Objetivos do projeto" data-en="Project objectives">Objetivos do projeto</h2></div><div class="grid"><article class="card"><h3 data-pt="Desempenho comercial" data-en="Commercial performance">Desempenho comercial</h3><ul><li><span data-pt="Quantificar as receitas, as encomendas e as unidades vendidas, considerando as encomendas com estado 5." data-en="Quantify revenue, orders and units sold for orders with status 5.">Quantificar as receitas, as encomendas e as unidades vendidas, considerando as encomendas com estado 5.</span></li><li><span data-pt="Comparar períodos, categorias, produtos e territórios de venda para distinguir volume de vendas e contributo financeiro." data-en="Compare periods, categories, products and sales territories to distinguish sales volume from financial contribution.">Comparar períodos, categorias, produtos e territórios de venda para distinguir volume de vendas e contributo financeiro.</span></li></ul></article><article class="card"><h3 data-pt="Rentabilidade e apoio à decisão" data-en="Profitability and decision support">Rentabilidade e apoio à decisão</h3><ul><li><span data-pt="Relacionar as vendas com o custo padrão histórico de cada produto, tendo em conta a data da encomenda." data-en="Match sales to historical product standard costs at the order date.">Relacionar as vendas com o custo padrão histórico de cada produto, tendo em conta a data da encomenda.</span></li><li><span data-pt="Avaliar o lucro e a margem bruta estimados sem tratar custos em falta como custos nulos." data-en="Assess estimated gross profit and margin without treating missing costs as zero.">Avaliar o lucro e a margem bruta estimados sem tratar custos em falta como custos nulos.</span></li></ul></article></div><div class="pipeline"><div><b><span data-pt="Exploração" data-en="Exploration">Exploração</span></b><span data-pt="Tabelas e granularidade" data-en="Tables and granularity">Tabelas e granularidade</span></div><div><b><span data-pt="Validação" data-en="Validation">Validação</span></b><span data-pt="Receitas e custos" data-en="Revenue and costs">Receitas e custos</span></div><div><b><span data-pt="Modelação" data-en="Modelling">Modelação</span></b><span data-pt="FactSales e dimensões" data-en="FactSales and dimensions">FactSales e dimensões</span></div><div><b><span data-pt="Visualização" data-en="Visualisation">Visualização</span></b><span data-pt="Quatro dashboards" data-en="Four dashboards">Quatro dashboards</span></div></div></section><section id="sql"><div class="section-head"><h2 data-pt="SQL Server · Exploração, cálculo e validação" data-en="SQL Server · Exploration, calculation and validation">SQL Server · Exploração, cálculo e validação</h2><p data-pt="A análise começa na base relacional. Cada script desempenha um papel específico na preparação de informação para os dashboards." data-en="The analysis begins in the relational database. Each script serves a specific purpose in preparing information for the dashboards.">A análise começa na base relacional. Cada script desempenha um papel específico na preparação de informação para os dashboards.</p></div><article class="script"><div class="script-head"><h3 data-pt="Exploração e desempenho das vendas" data-en="Sales exploration and performance">Exploração e desempenho das vendas</h3><small>01_Sales_Performance_Analysis.sql</small></div><div class="script-body"><ul><li><span data-pt="A consulta inicial confirma a base de dados ativa e identifica os estados existentes nas encomendas. As restantes consultas filtram o estado 5 para manter um âmbito consistente." data-en="The initial query confirms the active database and identifies order statuses. Subsequent queries filter status 5 to keep a consistent scope.">A consulta inicial confirma a base de dados ativa e identifica os estados existentes nas encomendas. As restantes consultas filtram o estado 5 para manter um âmbito consistente.</span></li><li><span data-pt="SalesOrderHeader permite contar encomendas e calcular o valor médio por encomenda. SalesOrderDetail permite somar as receitas e unidades ao nível da linha de venda." data-en="SalesOrderHeader supports order counts and average order value. SalesOrderDetail supports revenue and quantity aggregation at sales-line level.">SalesOrderHeader permite contar encomendas e calcular o valor médio por encomenda. SalesOrderDetail permite somar as receitas e unidades ao nível da linha de venda.</span></li><li><span data-pt="As ligações a Product, ProductSubcategory, ProductCategory e SalesTerritory permitem segmentar as vendas. YEAR e MONTH permitem consolidar a evolução mensal." data-en="Joins to Product, ProductSubcategory, ProductCategory and SalesTerritory enable sales segmentation. YEAR and MONTH support monthly aggregation.">As ligações a Product, ProductSubcategory, ProductCategory e SalesTerritory permitem segmentar as vendas. YEAR e MONTH permitem consolidar a evolução mensal.</span></li><li><span data-pt="A última consulta compara a soma de SubTotal com a soma de LineTotal para verificar se os dois níveis de granularidade produzem receitas coerentes." data-en="The last query compares the sum of SubTotal with the sum of LineTotal to check consistency across the two data grains.">A última consulta compara a soma de SubTotal com a soma de LineTotal para verificar se os dois níveis de granularidade produzem receitas coerentes.</span></li></ul><details class="sql-code"><summary><span data-pt="Consultar código SQL completo" data-en="View complete SQL code">Consultar código SQL completo</span></summary><pre><code>USE AdventureWorks2025;
+GO
+
+SELECT DB_NAME() AS CurrentDatabase;
+
+
+SELECT
+    Status,
+    COUNT(*) AS TotalOrders
+FROM Sales.SalesOrderHeader
+GROUP BY Status
+ORDER BY Status;
+
+
+SELECT
+    ROUND(SUM(sod.LineTotal), 2)
+        AS TotalSalesRevenue
+FROM Sales.SalesOrderDetail AS sod
+INNER JOIN Sales.SalesOrderHeader AS soh
+    ON sod.SalesOrderID = soh.SalesOrderID
+WHERE soh.Status = 5;
+
+
+SELECT
+    COUNT(*) AS TotalOrders,
+
+    ROUND(
+        SUM(SubTotal), 2
+    ) AS TotalSalesRevenue,
+
+    ROUND(
+        AVG(SubTotal), 2
+    ) AS AverageOrderValue
+
+FROM Sales.SalesOrderHeader
+WHERE Status = 5;
+
+
+
+SELECT
+    YEAR(OrderDate) AS SalesYear,
+    MONTH(OrderDate) AS SalesMonth,
+
+    COUNT(*) AS TotalOrders,
+
+    ROUND(
+        SUM(SubTotal), 2
+    ) AS SalesRevenue
+
+FROM Sales.SalesOrderHeader
+WHERE Status = 5
+
+GROUP BY
+    YEAR(OrderDate),
+    MONTH(OrderDate)
+
+ORDER BY
+    SalesYear,
+    SalesMonth;
+
+    
+SELECT TOP (10)
+    p.ProductID,
+    p.Name AS ProductName,
+
+    SUM(sod.OrderQty) AS UnitsSold,
+
+    ROUND(
+        SUM(sod.LineTotal), 2
+    ) AS SalesRevenue
+
+FROM Sales.SalesOrderDetail AS sod
+
+INNER JOIN Sales.SalesOrderHeader AS soh
+    ON sod.SalesOrderID = soh.SalesOrderID
+
+INNER JOIN Production.Product AS p
+    ON sod.ProductID = p.ProductID
+
+WHERE soh.Status = 5
+
+GROUP BY
+    p.ProductID,
+    p.Name
+
+ORDER BY UnitsSold DESC;
+
+
+SELECT
+    pc.Name AS ProductCategory,
+
+    SUM(sod.OrderQty) AS UnitsSold,
+
+    ROUND(
+        SUM(sod.LineTotal), 2
+    ) AS SalesRevenue
+
+FROM Sales.SalesOrderDetail AS sod
+
+INNER JOIN Sales.SalesOrderHeader AS soh
+    ON sod.SalesOrderID = soh.SalesOrderID
+
+INNER JOIN Production.Product AS p
+    ON sod.ProductID = p.ProductID
+
+INNER JOIN Production.ProductSubcategory AS ps
+    ON p.ProductSubcategoryID =
+       ps.ProductSubcategoryID
+
+INNER JOIN Production.ProductCategory AS pc
+    ON ps.ProductCategoryID =
+       pc.ProductCategoryID
+
+WHERE soh.Status = 5
+
+GROUP BY pc.Name
+
+ORDER BY SalesRevenue DESC;
+
+
+
+SELECT
+    st.[Group] AS TerritoryGroup,
+    st.CountryRegionCode,
+    st.Name AS TerritoryName,
+
+    COUNT(*) AS TotalOrders,
+
+    ROUND(
+        SUM(soh.SubTotal), 2
+    ) AS SalesRevenue
+
+FROM Sales.SalesOrderHeader AS soh
+
+INNER JOIN Sales.SalesTerritory AS st
+    ON soh.TerritoryID = st.TerritoryID
+
+WHERE soh.Status = 5
+
+GROUP BY
+    st.[Group],
+    st.CountryRegionCode,
+    st.Name
+
+ORDER BY SalesRevenue DESC;
+
+
+
+SELECT
+    (
+        SELECT SUM(SubTotal)
+        FROM Sales.SalesOrderHeader
+        WHERE Status = 5
+    ) AS HeaderRevenue,
+
+    (
+        SELECT SUM(sod.LineTotal)
+        FROM Sales.SalesOrderDetail AS sod
+
+        INNER JOIN Sales.SalesOrderHeader AS soh
+            ON sod.SalesOrderID = soh.SalesOrderID
+
+        WHERE soh.Status = 5
+    ) AS DetailRevenue;</code></pre></details><a class="download" href="assets/adventureworks/sql/01_Sales_Performance_Analysis.sql" download><span data-pt="Descarregar script SQL" data-en="Download SQL script">Descarregar script SQL</span></a></div></article><article class="script"><div class="script-head"><h3 data-pt="Análise dos custos históricos" data-en="Historical cost analysis">Análise dos custos históricos</h3><small>01_Profitability_Analysis.sql</small></div><div class="script-body"><ul><li><span data-pt="O custo padrão atual do produto não representa necessariamente o custo na data da venda. ProductCostHistory contém intervalos de vigência que permitem selecionar o custo histórico aplicável." data-en="The current standard cost may not represent the cost at the sale date. ProductCostHistory contains validity periods used to select the applicable historical cost.">O custo padrão atual do produto não representa necessariamente o custo na data da venda. ProductCostHistory contém intervalos de vigência que permitem selecionar o custo histórico aplicável.</span></li><li><span data-pt="O LEFT JOIN mantém as linhas de venda mesmo quando não existe um custo correspondente. A condição de datas verifica se a encomenda se encontra entre StartDate e EndDate, incluindo intervalos ainda abertos." data-en="The LEFT JOIN retains sales lines even when there is no matching cost. Date conditions check whether orders fall between StartDate and EndDate, including open-ended intervals.">O LEFT JOIN mantém as linhas de venda mesmo quando não existe um custo correspondente. A condição de datas verifica se a encomenda se encontra entre StartDate e EndDate, incluindo intervalos ainda abertos.</span></li><li><span data-pt="A CTE CostMatches identifica linhas sem correspondência, com uma única correspondência ou com várias correspondências, evitando contabilizar custos duplicados." data-en="The CostMatches CTE identifies lines with zero, one or multiple matches to prevent duplicated costs.">A CTE CostMatches identifica linhas sem correspondência, com uma única correspondência ou com várias correspondências, evitando contabilizar custos duplicados.</span></li><li><span data-pt="As consultas de rentabilidade utilizam apenas linhas com uma única correspondência de custo e calculam custo estimado, lucro bruto e margem bruta. A classificação por produto usa o lucro bruto estimado." data-en="Profitability queries use only lines with a single cost match and calculate estimated cost, gross profit and gross margin. Product rankings use estimated gross profit.">As consultas de rentabilidade utilizam apenas linhas com uma única correspondência de custo e calculam custo estimado, lucro bruto e margem bruta. A classificação por produto usa o lucro bruto estimado.</span></li></ul><details class="sql-code"><summary><span data-pt="Consultar código SQL completo" data-en="View complete SQL code">Consultar código SQL completo</span></summary><pre><code>USE AdventureWorks2025;
+GO
+
+
+SELECT TOP (20)
+    ProductID,
+    StartDate,
+    EndDate,
+    StandardCost
+FROM Production.ProductCostHistory
+ORDER BY ProductID, StartDate;
+
+
+
+SELECT TOP (20)
+    p.ProductID,
+    p.Name AS ProductName,
+    p.StandardCost AS CurrentStandardCost,
+    pch.StartDate,
+    pch.EndDate,
+    pch.StandardCost AS HistoricalStandardCost
+FROM Production.Product AS p
+INNER JOIN Production.ProductCostHistory AS pch
+    ON p.ProductID = pch.ProductID
+ORDER BY p.ProductID, pch.StartDate;
+
+
+
+SELECT TOP (20)
+    soh.SalesOrderID,
+    soh.OrderDate,
+    sod.ProductID,
+    sod.OrderQty,
+    sod.LineTotal,
+    pch.StandardCost AS UnitCost
+
+FROM Sales.SalesOrderDetail AS sod
+
+INNER JOIN Sales.SalesOrderHeader AS soh
+    ON sod.SalesOrderID = soh.SalesOrderID
+
+LEFT JOIN Production.ProductCostHistory AS pch
+    ON sod.ProductID = pch.ProductID
+    AND soh.OrderDate &gt;= pch.StartDate
+    AND (
+        soh.OrderDate &lt;= pch.EndDate
+        OR pch.EndDate IS NULL
+    )
+
+WHERE soh.Status = 5
+
+ORDER BY
+    soh.OrderDate,
+    soh.SalesOrderID,
+    sod.SalesOrderDetailID;
+
+    
+WITH CostMatches AS (
+    SELECT
+        sod.SalesOrderID,
+        sod.SalesOrderDetailID,
+        COUNT(pch.ProductID) AS MatchingCosts
+
+    FROM Sales.SalesOrderDetail AS sod
+
+    INNER JOIN Sales.SalesOrderHeader AS soh
+        ON sod.SalesOrderID = soh.SalesOrderID
+
+    LEFT JOIN Production.ProductCostHistory AS pch
+        ON sod.ProductID = pch.ProductID
+        AND soh.OrderDate &gt;= pch.StartDate
+        AND (
+            soh.OrderDate &lt;= pch.EndDate
+            OR pch.EndDate IS NULL
+        )
+
+    WHERE soh.Status = 5
+
+    GROUP BY
+        sod.SalesOrderID,
+        sod.SalesOrderDetailID
+)
+
+SELECT
+    COUNT(*) AS TotalSalesLines,
+
+    SUM(CASE
+        WHEN MatchingCosts = 1 THEN 1
+        ELSE 0
+    END) AS LinesWithOneCost,
+
+    SUM(CASE
+        WHEN MatchingCosts = 0 THEN 1
+        ELSE 0
+    END) AS LinesWithoutCost,
+
+    SUM(CASE
+        WHEN MatchingCosts &gt; 1 THEN 1
+        ELSE 0
+    END) AS LinesWithMultipleCosts
+
+FROM CostMatches;
+
+
+
+WITH SalesCosts AS (
+    SELECT
+        sod.SalesOrderID,
+        sod.SalesOrderDetailID,
+        sod.ProductID,
+        sod.OrderQty,
+        sod.LineTotal,
+
+        COUNT(pch.ProductID) AS MatchingCosts,
+        MAX(pch.StandardCost) AS UnitCost
+
+    FROM Sales.SalesOrderDetail AS sod
+
+    INNER JOIN Sales.SalesOrderHeader AS soh
+        ON sod.SalesOrderID = soh.SalesOrderID
+
+    LEFT JOIN Production.ProductCostHistory AS pch
+        ON sod.ProductID = pch.ProductID
+        AND soh.OrderDate &gt;= pch.StartDate
+        AND (
+            soh.OrderDate &lt;= pch.EndDate
+            OR pch.EndDate IS NULL
+        )
+
+    WHERE soh.Status = 5
+
+    GROUP BY
+        sod.SalesOrderID,
+        sod.SalesOrderDetailID,
+        sod.ProductID,
+        sod.OrderQty,
+        sod.LineTotal
+)
+
+SELECT
+    COUNT(*) AS AnalyzedSalesLines,
+
+    ROUND(
+        SUM(LineTotal), 2
+    ) AS SalesRevenue,
+
+    ROUND(
+        SUM(OrderQty * UnitCost), 2
+    ) AS EstimatedCost,
+
+    ROUND(
+        SUM(LineTotal - OrderQty * UnitCost), 2
+    ) AS EstimatedGrossProfit,
+
+    ROUND(
+        100.0 *
+        SUM(LineTotal - OrderQty * UnitCost)
+        / NULLIF(SUM(LineTotal), 0),
+        2
+    ) AS EstimatedGrossMarginPct
+
+FROM SalesCosts
+WHERE MatchingCosts = 1;
+
+
+WITH ProductProfit AS (
+    SELECT
+        sod.SalesOrderID,
+        sod.SalesOrderDetailID,
+        p.ProductID,
+        p.Name AS ProductName,
+        sod.OrderQty,
+        sod.LineTotal,
+
+        COUNT(pch.ProductID) AS MatchingCosts,
+        MAX(pch.StandardCost) AS UnitCost
+
+    FROM Sales.SalesOrderDetail AS sod
+
+    INNER JOIN Sales.SalesOrderHeader AS soh
+        ON sod.SalesOrderID = soh.SalesOrderID
+
+    INNER JOIN Production.Product AS p
+        ON sod.ProductID = p.ProductID
+
+    LEFT JOIN Production.ProductCostHistory AS pch
+        ON sod.ProductID = pch.ProductID
+        AND soh.OrderDate &gt;= pch.StartDate
+        AND (
+            soh.OrderDate &lt;= pch.EndDate
+            OR pch.EndDate IS NULL
+        )
+
+    WHERE soh.Status = 5
+
+    GROUP BY
+        sod.SalesOrderID,
+        sod.SalesOrderDetailID,
+        p.ProductID,
+        p.Name,
+        sod.OrderQty,
+        sod.LineTotal
+)
+
+SELECT TOP (10)
+    ProductID,
+    ProductName,
+
+    SUM(OrderQty) AS UnitsSold,
+
+    ROUND(
+        SUM(LineTotal), 2
+    ) AS SalesRevenue,
+
+    ROUND(
+        SUM(OrderQty * UnitCost), 2
+    ) AS EstimatedCost,
+
+    ROUND(
+        SUM(LineTotal - OrderQty * UnitCost), 2
+    ) AS EstimatedGrossProfit,
+
+    ROUND(
+        100.0 *
+        SUM(LineTotal - OrderQty * UnitCost)
+        / NULLIF(SUM(LineTotal), 0),
+        2
+    ) AS EstimatedGrossMarginPct
+
+FROM ProductProfit
+WHERE MatchingCosts = 1
+
+GROUP BY
+    ProductID,
+    ProductName
+
+ORDER BY EstimatedGrossProfit DESC;</code></pre></details><a class="download" href="assets/adventureworks/sql/01_Profitability_Analysis.sql" download><span data-pt="Descarregar script SQL" data-en="Download SQL script">Descarregar script SQL</span></a></div></article><article class="script"><div class="script-head"><h3 data-pt="Criação da vista e validação" data-en="View creation and validation">Criação da vista e validação</h3><small>02_Profitability_Views_And_Validation.sql</small></div><div class="script-body"><ul><li><span data-pt="A vista analytics.vw_SalesProfitability reúne os dados comerciais, as informações do produto e território e os custos históricos ao nível da linha de encomenda." data-en="The analytics.vw_SalesProfitability view combines sales, product and territory information with historical costs at order-line level.">A vista analytics.vw_SalesProfitability reúne os dados comerciais, as informações do produto e território e os custos históricos ao nível da linha de encomenda.</span></li><li><span data-pt="OUTER APPLY agrega as possíveis correspondências de custo para cada linha e devolve CostMatchCount e UnitCost, sem multiplicar as linhas de venda." data-en="OUTER APPLY aggregates possible cost matches per line and returns CostMatchCount and UnitCost without multiplying sales lines.">OUTER APPLY agrega as possíveis correspondências de custo para cada linha e devolve CostMatchCount e UnitCost, sem multiplicar as linhas de venda.</span></li><li><span data-pt="CASE distingue Valid Cost, Missing Cost e Review Cost. Quando o custo não possui uma única correspondência, o custo estimado e o lucro ficam a NULL." data-en="CASE distinguishes Valid Cost, Missing Cost and Review Cost. When a cost does not have a unique match, estimated cost and profit are left NULL.">CASE distingue Valid Cost, Missing Cost e Review Cost. Quando o custo não possui uma única correspondência, o custo estimado e o lucro ficam a NULL.</span></li><li><span data-pt="As validações comparam a contagem de linhas original com a vista, reconciliam a receita, calculam a cobertura de custos por linhas e receita e identificam vendas sem território." data-en="Validation compares source and view row counts, reconciles revenue, calculates line and revenue cost coverage and identifies sales without a territory.">As validações comparam a contagem de linhas original com a vista, reconciliam a receita, calculam a cobertura de custos por linhas e receita e identificam vendas sem território.</span></li><li><span data-pt="Os resultados por categoria e território utilizam apenas receita com custo válido no denominador da margem, permitindo comparar valores de forma consistente." data-en="Category and territory results use only revenue with valid costs as the margin denominator, supporting consistent comparisons.">Os resultados por categoria e território utilizam apenas receita com custo válido no denominador da margem, permitindo comparar valores de forma consistente.</span></li></ul><details class="sql-code"><summary><span data-pt="Consultar código SQL completo" data-en="View complete SQL code">Consultar código SQL completo</span></summary><pre><code>USE AdventureWorks2025;
+GO
+
+-- 1. Criar o schema para a análise de dados
+
+IF SCHEMA_ID(&#x27;analytics&#x27;) IS NULL
+    EXEC(&#x27;CREATE SCHEMA analytics&#x27;);
+GO
+
+
+-- 2. Criar a vista analítica de rentabilidade
+
+CREATE OR ALTER VIEW analytics.vw_SalesProfitability
+AS
+
+SELECT
+    -- Informações da encomenda
+    soh.SalesOrderID,
+    sod.SalesOrderDetailID,
+    soh.OrderDate,
+    YEAR(soh.OrderDate) AS SalesYear,
+    MONTH(soh.OrderDate) AS SalesMonth,
+    soh.CustomerID,
+    soh.TerritoryID,
+
+    -- Informações do produto
+    p.ProductID,
+    p.Name AS ProductName,
+    ps.Name AS ProductSubcategory,
+    pc.Name AS ProductCategory,
+
+    -- Informações do território
+    st.Name AS TerritoryName,
+    st.CountryRegionCode,
+    st.[Group] AS TerritoryGroup,
+
+    -- Informações de vendas
+    sod.OrderQty,
+    sod.UnitPrice,
+    sod.UnitPriceDiscount,
+    sod.LineTotal AS SalesRevenue,
+
+    -- Custo histórico
+    cost.UnitCost,
+    cost.CostMatchCount,
+
+    -- Custo total estimado
+    CASE
+        WHEN cost.CostMatchCount = 1
+        THEN sod.OrderQty * cost.UnitCost
+        ELSE NULL
+    END AS EstimatedCost,
+
+    -- Lucro bruto estimado
+    CASE
+        WHEN cost.CostMatchCount = 1
+        THEN sod.LineTotal
+             - sod.OrderQty * cost.UnitCost
+        ELSE NULL
+    END AS EstimatedGrossProfit,
+
+    -- Estado da correspondência do custo
+    CASE
+        WHEN cost.CostMatchCount = 0
+            THEN &#x27;Missing Cost&#x27;
+        WHEN cost.CostMatchCount = 1
+             AND cost.UnitCost IS NOT NULL
+            THEN &#x27;Valid Cost&#x27;
+        ELSE &#x27;Review Cost&#x27;
+    END AS CostStatus
+
+FROM Sales.SalesOrderDetail AS sod
+
+INNER JOIN Sales.SalesOrderHeader AS soh
+    ON sod.SalesOrderID = soh.SalesOrderID
+
+INNER JOIN Production.Product AS p
+    ON sod.ProductID = p.ProductID
+
+LEFT JOIN Production.ProductSubcategory AS ps
+    ON p.ProductSubcategoryID =
+       ps.ProductSubcategoryID
+
+LEFT JOIN Production.ProductCategory AS pc
+    ON ps.ProductCategoryID =
+       pc.ProductCategoryID
+
+LEFT JOIN Sales.SalesTerritory AS st
+    ON soh.TerritoryID = st.TerritoryID
+
+OUTER APPLY (
+    SELECT
+        COUNT(*) AS CostMatchCount,
+        MAX(pch.StandardCost) AS UnitCost
+    FROM Production.ProductCostHistory AS pch
+    WHERE pch.ProductID = sod.ProductID
+      AND soh.OrderDate &gt;= pch.StartDate
+      AND (
+          soh.OrderDate &lt;= pch.EndDate
+          OR pch.EndDate IS NULL
+      )
+) AS cost
+
+WHERE soh.Status = 5;
+GO
+
+
+SELECT TOP (20)
+    SalesOrderID,
+    OrderDate,
+    ProductName,
+    ProductCategory,
+    SalesRevenue,
+    UnitCost,
+    EstimatedCost,
+    EstimatedGrossProfit,
+    CostStatus
+FROM analytics.vw_SalesProfitability
+ORDER BY OrderDate, SalesOrderID;
+
+
+
+SELECT
+    COUNT(*) AS TotalSalesLines,
+
+    SUM(CASE
+        WHEN CostStatus = &#x27;Valid Cost&#x27; THEN 1
+        ELSE 0
+    END) AS ValidCostLines,
+
+    SUM(CASE
+        WHEN CostStatus = &#x27;Missing Cost&#x27; THEN 1
+        ELSE 0
+    END) AS MissingCostLines,
+
+    SUM(CASE
+        WHEN CostStatus = &#x27;Review Cost&#x27; THEN 1
+        ELSE 0
+    END) AS ReviewCostLines,
+
+    ROUND(
+        100.0 * SUM(CASE
+            WHEN CostStatus = &#x27;Valid Cost&#x27; THEN 1
+            ELSE 0
+        END) / NULLIF(COUNT(*), 0),
+        2
+    ) AS CostCoveragePct
+
+FROM analytics.vw_SalesProfitability;
+
+
+
+SELECT
+    ROUND(
+        SUM(SalesRevenue), 2
+    ) AS TotalSalesRevenue,
+
+    ROUND(
+        SUM(CASE
+            WHEN CostStatus = &#x27;Valid Cost&#x27;
+            THEN SalesRevenue
+            ELSE 0
+        END), 2
+    ) AS RevenueWithValidCost,
+
+    ROUND(
+        100.0 *
+        SUM(CASE
+            WHEN CostStatus = &#x27;Valid Cost&#x27;
+            THEN SalesRevenue
+            ELSE 0
+        END)
+        / NULLIF(SUM(SalesRevenue), 0),
+        2
+    ) AS RevenueCoveragePct
+
+FROM analytics.vw_SalesProfitability;
+
+
+SELECT
+    (
+        SELECT COUNT(*)
+        FROM Sales.SalesOrderDetail AS sod
+        INNER JOIN Sales.SalesOrderHeader AS soh
+            ON sod.SalesOrderID = soh.SalesOrderID
+        WHERE soh.Status = 5
+    ) AS OriginalSalesLines,
+
+    (
+        SELECT COUNT(*)
+        FROM analytics.vw_SalesProfitability
+    ) AS ViewSalesLines;
+
+
+    
+SELECT
+    COALESCE(
+        ProductCategory,
+        &#x27;Unclassified&#x27;
+    ) AS ProductCategory,
+
+    ROUND(
+        SUM(SalesRevenue), 2
+    ) AS TotalSalesRevenue,
+
+    ROUND(
+        SUM(CASE
+            WHEN CostStatus = &#x27;Valid Cost&#x27;
+            THEN SalesRevenue
+            ELSE 0
+        END), 2
+    ) AS AnalyzedRevenue,
+
+    ROUND(
+        SUM(EstimatedCost), 2
+    ) AS EstimatedCost,
+
+    ROUND(
+        SUM(EstimatedGrossProfit), 2
+    ) AS EstimatedGrossProfit,
+
+    ROUND(
+        100.0 * SUM(EstimatedGrossProfit)
+        / NULLIF(
+            SUM(CASE
+                WHEN CostStatus = &#x27;Valid Cost&#x27;
+                THEN SalesRevenue
+                ELSE 0
+            END), 0
+        ), 2
+    ) AS EstimatedGrossMarginPct
+
+FROM analytics.vw_SalesProfitability
+
+GROUP BY
+    COALESCE(ProductCategory, &#x27;Unclassified&#x27;)
+
+ORDER BY EstimatedGrossProfit DESC;
+
+
+
+SELECT
+    COALESCE(
+        TerritoryName,
+        &#x27;Unassigned&#x27;
+    ) AS TerritoryName,
+
+    TerritoryGroup,
+
+    ROUND(
+        SUM(SalesRevenue), 2
+    ) AS TotalSalesRevenue,
+
+    ROUND(
+        SUM(CASE
+            WHEN CostStatus = &#x27;Valid Cost&#x27;
+            THEN SalesRevenue
+            ELSE 0
+        END), 2
+    ) AS AnalyzedRevenue,
+
+    ROUND(
+        SUM(EstimatedCost), 2
+    ) AS EstimatedCost,
+
+    ROUND(
+        SUM(EstimatedGrossProfit), 2
+    ) AS EstimatedGrossProfit,
+
+    ROUND(
+        100.0 * SUM(EstimatedGrossProfit)
+        / NULLIF(
+            SUM(CASE
+                WHEN CostStatus = &#x27;Valid Cost&#x27;
+                THEN SalesRevenue
+                ELSE 0
+            END), 0
+        ), 2
+    ) AS EstimatedGrossMarginPct
+
+FROM analytics.vw_SalesProfitability
+
+GROUP BY
+    TerritoryName,
+    TerritoryGroup
+
+ORDER BY EstimatedGrossProfit DESC;
+
+
+
+WITH RevenueCheck AS (
+    SELECT
+        (
+            SELECT SUM(SubTotal)
+            FROM Sales.SalesOrderHeader
+            WHERE Status = 5
+        ) AS OriginalRevenue,
+
+        (
+            SELECT SUM(SalesRevenue)
+            FROM analytics.vw_SalesProfitability
+        ) AS ViewRevenue
+)
+
+SELECT
+    ROUND(OriginalRevenue, 2)
+        AS OriginalRevenue,
+
+    ROUND(ViewRevenue, 2)
+        AS ViewRevenue,
+
+    ROUND(
+        OriginalRevenue - ViewRevenue, 2
+    ) AS RevenueDifference
+
+FROM RevenueCheck;
+
+SELECT
+    COUNT(*) AS TotalSalesLines,
+
+    SUM(
+        CASE
+            WHEN TerritoryID IS NULL THEN 1
+            ELSE 0
+        END
+    ) AS SalesWithoutTerritory
+
+FROM analytics.vw_SalesProfitability;</code></pre></details><a class="download" href="assets/adventureworks/sql/02_Profitability_Views_And_Validation.sql" download><span data-pt="Descarregar script SQL" data-en="Download SQL script">Descarregar script SQL</span></a></div></article><aside class="note"><h3 data-pt="Cálculo da rentabilidade" data-en="Profitability calculation">Cálculo da rentabilidade</h3><ul><li><span data-pt="Custo estimado = Quantidade vendida × Custo padrão histórico aplicável." data-en="Estimated cost = Quantity sold × Applicable historical standard cost.">Custo estimado = Quantidade vendida × Custo padrão histórico aplicável.</span></li><li><span data-pt="Lucro bruto estimado = Receita da linha de venda − Custo estimado." data-en="Estimated gross profit = Sales-line revenue − Estimated cost.">Lucro bruto estimado = Receita da linha de venda − Custo estimado.</span></li><li><span data-pt="Margem bruta estimada = Lucro bruto estimado ÷ Receita com custo válido × 100. O cálculo é ponderado pela receita, não uma média simples das margens individuais." data-en="Estimated gross margin = Estimated gross profit ÷ Revenue with valid costs × 100. This is revenue-weighted, not a simple average of individual margins.">Margem bruta estimada = Lucro bruto estimado ÷ Receita com custo válido × 100. O cálculo é ponderado pela receita, não uma média simples das margens individuais.</span></li></ul></aside></section><section id="model"><div class="section-head"><h2 data-pt="Power BI · Modelo de dados" data-en="Power BI · Data model">Power BI · Modelo de dados</h2><p data-pt="A informação preparada em SQL foi organizada em cinco tabelas, separando os factos comerciais das dimensões de análise." data-en="Information prepared in SQL was organised into five tables, separating business facts from analytical dimensions.">A informação preparada em SQL foi organizada em cinco tabelas, separando os factos comerciais das dimensões de análise.</p></div><div class="model"><p class="model-label"><span data-pt="Estrutura lógica do modelo analítico" data-en="Logical structure of the analytical model">Estrutura lógica do modelo analítico</span></p><div class="model-grid"><div class="dim"><b>DimDate</b><span data-pt="Calendário e análise temporal" data-en="Calendar and time analysis">Calendário e análise temporal</span></div><div class="fact"><b>FactSales</b><span data-pt="Linhas de venda, receitas e custos estimados" data-en="Sales lines, revenue and estimated costs">Linhas de venda, receitas e custos estimados</span></div><div class="dim"><b>DimProduct</b><span data-pt="Produtos, categorias e subcategorias" data-en="Products, categories and subcategories">Produtos, categorias e subcategorias</span></div><div class="dim"><b>DimCustomer</b><span data-pt="Identificação de clientes" data-en="Customer identification">Identificação de clientes</span></div><div class="dim"><b>DimTerritory</b><span data-pt="Territórios de venda" data-en="Sales territories">Territórios de venda</span></div></div></div><div class="grid"><article class="card"><h3 data-pt="Tabela de factos" data-en="Fact table">Tabela de factos</h3><ul><li><span data-pt="FactSales concentra os indicadores numéricos e os identificadores necessários para relacionar cada venda com o seu contexto." data-en="FactSales stores numeric indicators and identifiers used to relate each sale to its context.">FactSales concentra os indicadores numéricos e os identificadores necessários para relacionar cada venda com o seu contexto.</span></li><li><span data-pt="A granularidade por linha de encomenda permite agregar receitas e custos sem confundir a quantidade de linhas com o número de encomendas." data-en="Order-line granularity supports aggregation of revenue and costs without confusing line counts with order counts.">A granularidade por linha de encomenda permite agregar receitas e custos sem confundir a quantidade de linhas com o número de encomendas.</span></li></ul></article><article class="card"><h3 data-pt="Dimensões de análise" data-en="Analytical dimensions">Dimensões de análise</h3><ul><li><span data-pt="DimDate suporta a comparação de meses e anos. DimProduct permite explorar categorias, subcategorias e produtos." data-en="DimDate supports month and year comparisons. DimProduct enables category, subcategory and product exploration.">DimDate suporta a comparação de meses e anos. DimProduct permite explorar categorias, subcategorias e produtos.</span></li><li><span data-pt="DimCustomer e DimTerritory organizam a análise por cliente e território. Os registos sem território devem ser preservados na análise global." data-en="DimCustomer and DimTerritory organise analysis by customer and territory. Records without territories should be retained in overall analysis.">DimCustomer e DimTerritory organizam a análise por cliente e território. Os registos sem território devem ser preservados na análise global.</span></li></ul></article></div></section><section id="dashboards"><div class="section-head"><h2 data-pt="Dashboards em Power BI" data-en="Power BI dashboards">Dashboards em Power BI</h2><p data-pt="Quatro perspetivas complementares, com os indicadores e a explicação de cada visual." data-en="Four complementary perspectives, including the indicators and explanation of each visual.">Quatro perspetivas complementares, com os indicadores e a explicação de cada visual.</p></div><article class="dashboard"><div class="dash-head"><div class="page-number"><span data-pt="Dashboard 1" data-en="Dashboard 1">Dashboard 1</span></div><h3 data-pt="Visão global do desempenho de vendas" data-en="Sales Performance Overview">Visão global do desempenho de vendas</h3><p data-pt="Compreender a dimensão das vendas e identificar os principais produtos, categorias e territórios em termos de receita." data-en="Understand the scale of sales and identify key products, categories and territories by revenue.">Compreender a dimensão das vendas e identificar os principais produtos, categorias e territórios em termos de receita.</p></div><div class="dash-body"><img class="dash-img" src="assets/adventureworks/sales-overview.png" alt="Sales Performance Overview" data-alt-pt="Visão global do desempenho de vendas" data-alt-en="Sales Performance Overview" loading="lazy" hidden onload="this.hidden=false" onerror="this.hidden=true"><h4 class="sub" data-pt="Indicadores principais" data-en="Key performance indicators">Indicadores principais</h4><div class="kpis"><span>Total Sales Revenue</span><span>Total Orders</span><span>Total Units Sold</span><span>Avg. Order Value</span></div><div class="chart-grid"><article class="chart"><h4 data-pt="Receita mensal de vendas" data-en="Monthly Sales Revenue">Receita mensal de vendas</h4><small data-pt="Gráfico de linhas" data-en="Line chart">Gráfico de linhas</small><ul><li><span data-pt="Apresenta a evolução cronológica da receita total por mês, permitindo identificar períodos de maior atividade e quedas nas vendas." data-en="Shows total revenue over time by month, helping identify periods of higher activity and sales declines.">Apresenta a evolução cronológica da receita total por mês, permitindo identificar períodos de maior atividade e quedas nas vendas.</span></li><li><span data-pt="A receita é analisada em conjunto com o número de encomendas e as unidades vendidas, disponíveis no gráfico, para distinguir alterações de volume de alterações no valor das vendas." data-en="Revenue is considered alongside order count and units sold, available in the chart, to distinguish volume changes from changes in sales value.">A receita é analisada em conjunto com o número de encomendas e as unidades vendidas, disponíveis no gráfico, para distinguir alterações de volume de alterações no valor das vendas.</span></li></ul></article><article class="chart"><h4 data-pt="Receita por território" data-en="Sales Revenue by Territory">Receita por território</h4><small data-pt="Gráfico de colunas" data-en="Column chart">Gráfico de colunas</small><ul><li><span data-pt="Compara a receita gerada nos diferentes territórios comerciais. As colunas mais altas representam maior contribuição para o total de vendas." data-en="Compares revenue generated across sales territories. Taller columns represent a greater contribution to total sales.">Compara a receita gerada nos diferentes territórios comerciais. As colunas mais altas representam maior contribuição para o total de vendas.</span></li><li><span data-pt="O detalhe de encomendas e unidades permite verificar se a dimensão da receita está associada a um maior volume de transações." data-en="Order and unit details help assess whether high revenue is associated with a larger transaction volume.">O detalhe de encomendas e unidades permite verificar se a dimensão da receita está associada a um maior volume de transações.</span></li></ul></article><article class="chart"><h4 data-pt="Top 10 produtos por receita" data-en="Top 10 Products by Sales Revenue">Top 10 produtos por receita</h4><small data-pt="Gráfico de barras" data-en="Bar chart">Gráfico de barras</small><ul><li><span data-pt="Ordena os dez produtos com maior receita, destacando os itens que mais contribuem financeiramente para as vendas." data-en="Ranks the ten products with highest revenue, highlighting the items that contribute most financially to sales.">Ordena os dez produtos com maior receita, destacando os itens que mais contribuem financeiramente para as vendas.</span></li><li><span data-pt="A comparação com as unidades vendidas ajuda a distinguir produtos de elevada procura daqueles que geram mais receita por unidade." data-en="Comparison with units sold helps distinguish high-demand products from those generating more revenue per unit.">A comparação com as unidades vendidas ajuda a distinguir produtos de elevada procura daqueles que geram mais receita por unidade.</span></li></ul></article><article class="chart"><h4 data-pt="Receita por categoria de produto" data-en="Sales Revenue by Product Category">Receita por categoria de produto</h4><small data-pt="Gráfico de barras" data-en="Bar chart">Gráfico de barras</small><ul><li><span data-pt="Agrupa as vendas por categoria para identificar a importância comercial de cada família de produtos." data-en="Groups sales by category to identify the commercial importance of each product family.">Agrupa as vendas por categoria para identificar a importância comercial de cada família de produtos.</span></li><li><span data-pt="Permite comparar a distribuição da receita com as encomendas e quantidades, sem assumir que a categoria com mais vendas é também a mais rentável." data-en="Compares revenue distribution with orders and quantities without assuming the highest-selling category is also the most profitable.">Permite comparar a distribuição da receita com as encomendas e quantidades, sem assumir que a categoria com mais vendas é também a mais rentável.</span></li></ul></article></div><aside class="note"><h3 data-pt="Síntese da análise" data-en="Analytical summary">Síntese da análise</h3><ul><li><span data-pt="A página estabelece a dimensão e composição das vendas, proporcionando uma base de comparação para as análises de crescimento e rentabilidade." data-en="The page establishes the scale and composition of sales, providing a baseline for growth and profitability analysis.">A página estabelece a dimensão e composição das vendas, proporcionando uma base de comparação para as análises de crescimento e rentabilidade.</span></li></ul></aside></div></article><article class="dashboard"><div class="dash-head"><div class="page-number"><span data-pt="Dashboard 2" data-en="Dashboard 2">Dashboard 2</span></div><h3 data-pt="Tendências e crescimento das vendas" data-en="Sales Trends &amp; Growth Analysis">Tendências e crescimento das vendas</h3><p data-pt="Analisar a evolução das receitas em diferentes períodos e separar a tendência anual das variações mensais." data-en="Analyse revenue over different periods and distinguish annual trends from monthly variations.">Analisar a evolução das receitas em diferentes períodos e separar a tendência anual das variações mensais.</p></div><div class="dash-body"><img class="dash-img" src="assets/adventureworks/sales-trends.png" alt="Sales Trends &amp; Growth Analysis" data-alt-pt="Tendências e crescimento das vendas" data-alt-en="Sales Trends &amp; Growth Analysis" loading="lazy" hidden onload="this.hidden=false" onerror="this.hidden=true"><h4 class="sub" data-pt="Indicadores principais" data-en="Key performance indicators">Indicadores principais</h4><div class="kpis"><span>Total Sales Revenue</span><span>Sales Revenue PY</span><span>YoY Growth %</span><span>MoM Growth KPI %</span></div><div class="chart-grid"><article class="chart"><h4 data-pt="Receita anual de vendas" data-en="Annual Sales Revenue">Receita anual de vendas</h4><small data-pt="Gráfico de colunas" data-en="Column chart">Gráfico de colunas</small><ul><li><span data-pt="Compara a receita acumulada por ano, permitindo observar diferenças no desempenho entre exercícios." data-en="Compares annual accumulated revenue to reveal differences in performance between years.">Compara a receita acumulada por ano, permitindo observar diferenças no desempenho entre exercícios.</span></li><li><span data-pt="A comparação deve considerar se todos os anos abrangem o mesmo número de meses, pois períodos incompletos podem reduzir o total anual." data-en="Comparisons should consider whether all years include the same number of months, since incomplete periods can reduce annual totals.">A comparação deve considerar se todos os anos abrangem o mesmo número de meses, pois períodos incompletos podem reduzir o total anual.</span></li></ul></article><article class="chart"><h4 data-pt="Receita mensal do ano atual e anterior" data-en="Monthly Revenue — Current vs Previous Year">Receita mensal do ano atual e anterior</h4><small data-pt="Gráfico de linhas" data-en="Line chart">Gráfico de linhas</small><ul><li><span data-pt="Apresenta a receita mensal e a receita do período homólogo do ano anterior, permitindo comparar o mesmo mês em anos diferentes." data-en="Shows monthly revenue and prior-year revenue, allowing the same month to be compared across years.">Apresenta a receita mensal e a receita do período homólogo do ano anterior, permitindo comparar o mesmo mês em anos diferentes.</span></li><li><span data-pt="A diferença entre as séries ajuda a identificar alterações de desempenho sem confundir a sazonalidade com o crescimento anual." data-en="The difference between series helps identify performance changes without confusing seasonality with year-over-year growth.">A diferença entre as séries ajuda a identificar alterações de desempenho sem confundir a sazonalidade com o crescimento anual.</span></li></ul></article><article class="chart"><h4 data-pt="Crescimento mensal da receita" data-en="Monthly Revenue Growth (%)">Crescimento mensal da receita</h4><small data-pt="Gráfico de colunas" data-en="Column chart">Gráfico de colunas</small><ul><li><span data-pt="Representa a variação percentual da receita face ao mês imediatamente anterior. Valores positivos indicam crescimento e valores negativos indicam redução." data-en="Represents the percentage change in revenue compared with the immediately preceding month. Positive values represent growth and negative values a decline.">Representa a variação percentual da receita face ao mês imediatamente anterior. Valores positivos indicam crescimento e valores negativos indicam redução.</span></li><li><span data-pt="Uma percentagem elevada pode resultar de uma base de comparação reduzida. A receita atual e a do mês anterior devem ser verificadas em conjunto." data-en="A large percentage may result from a small comparison base. Current and previous-month revenue should be checked together.">Uma percentagem elevada pode resultar de uma base de comparação reduzida. A receita atual e a do mês anterior devem ser verificadas em conjunto.</span></li></ul></article><article class="chart"><h4 data-pt="Padrão mensal de receitas por ano" data-en="Monthly Revenue Pattern by Year">Padrão mensal de receitas por ano</h4><small data-pt="Matriz" data-en="Matrix">Matriz</small><ul><li><span data-pt="Organiza os anos nas linhas e os meses nas colunas, facilitando a comparação entre períodos equivalentes." data-en="Organises years in rows and months in columns, supporting comparison across equivalent periods.">Organiza os anos nas linhas e os meses nas colunas, facilitando a comparação entre períodos equivalentes.</span></li><li><span data-pt="Permite identificar meses recorrentes de maior ou menor atividade e distinguir ausência de dados de uma efetiva redução das vendas." data-en="Helps identify recurring months of higher or lower activity and distinguish missing data from an actual sales decline.">Permite identificar meses recorrentes de maior ou menor atividade e distinguir ausência de dados de uma efetiva redução das vendas.</span></li></ul></article></div><aside class="note"><h3 data-pt="Síntese da análise" data-en="Analytical summary">Síntese da análise</h3><ul><li><span data-pt="A análise temporal complementa os totais de receita com a evolução relativa, permitindo identificar os períodos que merecem investigação adicional." data-en="Time analysis supplements total revenue with relative changes and highlights periods that warrant further investigation.">A análise temporal complementa os totais de receita com a evolução relativa, permitindo identificar os períodos que merecem investigação adicional.</span></li></ul></aside></div></article><article class="dashboard"><div class="dash-head"><div class="page-number"><span data-pt="Dashboard 3" data-en="Dashboard 3">Dashboard 3</span></div><h3 data-pt="Desempenho dos produtos" data-en="Product Performance Analysis">Desempenho dos produtos</h3><p data-pt="Avaliar o contributo dos produtos para a receita e a concentração comercial através da análise de Pareto." data-en="Evaluate product contribution to revenue and sales concentration through Pareto analysis.">Avaliar o contributo dos produtos para a receita e a concentração comercial através da análise de Pareto.</p></div><div class="dash-body"><img class="dash-img" src="assets/adventureworks/product-performance.png" alt="Product Performance Analysis" data-alt-pt="Desempenho dos produtos" data-alt-en="Product Performance Analysis" loading="lazy" hidden onload="this.hidden=false" onerror="this.hidden=true"><h4 class="sub" data-pt="Indicadores principais" data-en="Key performance indicators">Indicadores principais</h4><div class="kpis"><span>Total Products Sold</span><span>Total Units Sold</span><span>Top 10 Revenue Share %</span><span>Products for 80% Revenue</span></div><div class="chart-grid"><article class="chart"><h4 data-pt="Distribuição da receita por subcategoria" data-en="Revenue Distribution by Subcategory">Distribuição da receita por subcategoria</h4><small data-pt="Treemap" data-en="Treemap">Treemap</small><ul><li><span data-pt="A área de cada retângulo é proporcional à receita da respetiva subcategoria. O agrupamento por categoria permite compreender a composição das vendas." data-en="Each rectangle is proportional to the corresponding subcategory revenue. Grouping by category reveals the composition of sales.">A área de cada retângulo é proporcional à receita da respetiva subcategoria. O agrupamento por categoria permite compreender a composição das vendas.</span></li><li><span data-pt="Subcategorias pequenas podem ter menor expressão comercial, mas a área não informa diretamente sobre margem ou potencial de crescimento." data-en="Small subcategories may contribute less revenue, but area does not directly indicate margin or growth potential.">Subcategorias pequenas podem ter menor expressão comercial, mas a área não informa diretamente sobre margem ou potencial de crescimento.</span></li></ul></article><article class="chart"><h4 data-pt="Receita e volume de vendas por produto" data-en="Product Sales: Revenue vs Volume">Receita e volume de vendas por produto</h4><small data-pt="Gráfico de dispersão" data-en="Scatter chart">Gráfico de dispersão</small><ul><li><span data-pt="Cada ponto representa um produto. O eixo horizontal apresenta unidades vendidas, o vertical apresenta receitas e a dimensão do ponto representa encomendas." data-en="Each point represents a product. The horizontal axis shows units sold, the vertical axis shows revenue, and point size represents orders.">Cada ponto representa um produto. O eixo horizontal apresenta unidades vendidas, o vertical apresenta receitas e a dimensão do ponto representa encomendas.</span></li><li><span data-pt="Produtos com receita semelhante e volumes diferentes podem refletir diferenças no valor por unidade. Pontos afastados do restante conjunto merecem análise individual." data-en="Products with similar revenue but different volumes may reflect differences in value per unit. Points away from the rest warrant individual analysis.">Produtos com receita semelhante e volumes diferentes podem refletir diferenças no valor por unidade. Pontos afastados do restante conjunto merecem análise individual.</span></li></ul></article><article class="chart"><h4 data-pt="Análise de Pareto da receita" data-en="Product Revenue Pareto Analysis">Análise de Pareto da receita</h4><small data-pt="Gráfico combinado" data-en="Combo chart">Gráfico combinado</small><ul><li><span data-pt="As colunas mostram a receita por produto e a linha apresenta a percentagem acumulada da receita, de acordo com a ordenação dos produtos." data-en="Columns show revenue by product and the line shows cumulative revenue share according to product ranking.">As colunas mostram a receita por produto e a linha apresenta a percentagem acumulada da receita, de acordo com a ordenação dos produtos.</span></li><li><span data-pt="A referência de 80% facilita a identificação do número de produtos necessário para atingir essa proporção. Não pressupõe que exatamente 20% dos produtos geram 80% da receita." data-en="The 80% reference helps identify the number of products required to reach that share. It does not assume that exactly 20% of products generate 80% of revenue.">A referência de 80% facilita a identificação do número de produtos necessário para atingir essa proporção. Não pressupõe que exatamente 20% dos produtos geram 80% da receita.</span></li></ul></article><article class="chart"><h4 data-pt="Desempenho por subcategoria" data-en="Product Subcategory Performance">Desempenho por subcategoria</h4><small data-pt="Matriz" data-en="Matrix">Matriz</small><ul><li><span data-pt="Detalha a receita, as unidades vendidas e a participação na receita por categoria e subcategoria." data-en="Details revenue, units sold and revenue share by category and subcategory.">Detalha a receita, as unidades vendidas e a participação na receita por categoria e subcategoria.</span></li><li><span data-pt="A leitura hierárquica permite relacionar os resultados de cada família de produtos com os grupos que a compõem." data-en="The hierarchical view connects each product family’s results with its underlying groups.">A leitura hierárquica permite relacionar os resultados de cada família de produtos com os grupos que a compõem.</span></li></ul></article></div><aside class="note"><h3 data-pt="Síntese da análise" data-en="Analytical summary">Síntese da análise</h3><ul><li><span data-pt="A concentração da receita não deve ser interpretada isoladamente. A análise por volume e subcategoria permite compreender melhor a dependência comercial de determinados produtos." data-en="Revenue concentration should not be interpreted in isolation. Volume and subcategory analysis helps explain commercial dependence on particular products.">A concentração da receita não deve ser interpretada isoladamente. A análise por volume e subcategoria permite compreender melhor a dependência comercial de determinados produtos.</span></li></ul></aside></div></article><article class="dashboard"><div class="dash-head"><div class="page-number"><span data-pt="Dashboard 4" data-en="Dashboard 4">Dashboard 4</span></div><h3 data-pt="Análise da rentabilidade" data-en="Profitability Analysis">Análise da rentabilidade</h3><p data-pt="Relacionar a receita com o custo histórico estimado para distinguir desempenho comercial de eficiência financeira." data-en="Relate revenue to estimated historical costs to distinguish commercial performance from financial efficiency.">Relacionar a receita com o custo histórico estimado para distinguir desempenho comercial de eficiência financeira.</p></div><div class="dash-body"><img class="dash-img" src="assets/adventureworks/profitability.png" alt="Profitability Analysis" data-alt-pt="Análise da rentabilidade" data-alt-en="Profitability Analysis" loading="lazy" hidden onload="this.hidden=false" onerror="this.hidden=true"><h4 class="sub" data-pt="Indicadores principais" data-en="Key performance indicators">Indicadores principais</h4><div class="kpis"><span>Analyzed Revenue</span><span>Estimated Total Cost</span><span>Estimated Gross Profit</span><span>Estimated Gross Margin %</span></div><div class="chart-grid"><article class="chart"><h4 data-pt="Receita e custo estimado por categoria" data-en="Revenue vs Estimated Cost by Category">Receita e custo estimado por categoria</h4><small data-pt="Gráfico de barras agrupadas" data-en="Clustered bar chart">Gráfico de barras agrupadas</small><ul><li><span data-pt="Compara a receita com custo válido e o custo estimado de cada categoria, utilizando o mesmo conjunto de linhas elegíveis." data-en="Compares revenue with valid costs and estimated cost by category using the same set of eligible lines.">Compara a receita com custo válido e o custo estimado de cada categoria, utilizando o mesmo conjunto de linhas elegíveis.</span></li><li><span data-pt="A diferença entre as duas barras corresponde ao lucro bruto estimado. Uma categoria pode gerar elevada receita e apresentar uma margem relativamente menor." data-en="The difference between the two bars corresponds to estimated gross profit. A category may generate high revenue and a relatively lower margin.">A diferença entre as duas barras corresponde ao lucro bruto estimado. Uma categoria pode gerar elevada receita e apresentar uma margem relativamente menor.</span></li></ul></article><article class="chart"><h4 data-pt="Lucro bruto e margem bruta mensais" data-en="Monthly Estimated Gross Profit &amp; Margin">Lucro bruto e margem bruta mensais</h4><small data-pt="Gráfico combinado" data-en="Combo chart">Gráfico combinado</small><ul><li><span data-pt="As colunas apresentam o lucro bruto estimado em valor monetário e a linha representa a margem bruta estimada em percentagem." data-en="Columns show estimated gross profit as a monetary value and the line represents estimated gross margin as a percentage.">As colunas apresentam o lucro bruto estimado em valor monetário e a linha representa a margem bruta estimada em percentagem.</span></li><li><span data-pt="A leitura conjunta distingue meses com elevado lucro absoluto de meses com elevada margem relativa. Uma margem elevada num mês de vendas reduzidas exige verificação da receita, do custo e da composição das vendas." data-en="Joint reading distinguishes months with high absolute profit from months with high relative margin. A high margin in a low-sales month requires checking revenue, cost and sales mix.">A leitura conjunta distingue meses com elevado lucro absoluto de meses com elevada margem relativa. Uma margem elevada num mês de vendas reduzidas exige verificação da receita, do custo e da composição das vendas.</span></li></ul></article><article class="chart"><h4 data-pt="Margem bruta estimada por território" data-en="Estimated Gross Margin by Territory">Margem bruta estimada por território</h4><small data-pt="Gráfico de barras" data-en="Bar chart">Gráfico de barras</small><ul><li><span data-pt="Compara a percentagem de receita analisada que permanece após deduzir o custo padrão histórico em cada território." data-en="Compares the percentage of analysed revenue remaining after historical standard cost is deducted in each territory.">Compara a percentagem de receita analisada que permanece após deduzir o custo padrão histórico em cada território.</span></li><li><span data-pt="A cobertura de custos e a dimensão da receita devem acompanhar a comparação, uma vez que margens semelhantes podem resultar de volumes de negócio muito diferentes." data-en="Cost coverage and revenue size should accompany the comparison, since similar margins may come from very different business volumes.">A cobertura de custos e a dimensão da receita devem acompanhar a comparação, uma vez que margens semelhantes podem resultar de volumes de negócio muito diferentes.</span></li></ul></article><article class="chart"><h4 data-pt="Rentabilidade por categoria e subcategoria" data-en="Category &amp; Subcategory Profitability">Rentabilidade por categoria e subcategoria</h4><small data-pt="Matriz" data-en="Matrix">Matriz</small><ul><li><span data-pt="Reúne receita analisada, custo estimado, lucro bruto, margem bruta e cobertura das receitas com custo válido." data-en="Combines analysed revenue, estimated cost, gross profit, gross margin and valid-cost revenue coverage.">Reúne receita analisada, custo estimado, lucro bruto, margem bruta e cobertura das receitas com custo válido.</span></li><li><span data-pt="Permite localizar grupos com margens reduzidas ou negativas e verificar se a cobertura de custos limita a representatividade do resultado." data-en="Helps locate groups with low or negative margins and determine whether cost coverage limits the representativeness of results.">Permite localizar grupos com margens reduzidas ou negativas e verificar se a cobertura de custos limita a representatividade do resultado.</span></li></ul></article></div><aside class="note"><h3 data-pt="Síntese da análise" data-en="Analytical summary">Síntese da análise</h3><ul><li><span data-pt="A avaliação da rentabilidade complementa a análise de vendas e realça a importância de comparar receitas, custo e lucro no mesmo âmbito. Uma margem elevada não demonstra, por si só, maior lucro absoluto." data-en="Profitability assessment complements sales analysis and highlights the importance of comparing revenue, cost and profit within the same scope. A high margin alone does not demonstrate higher absolute profit.">A avaliação da rentabilidade complementa a análise de vendas e realça a importância de comparar receitas, custo e lucro no mesmo âmbito. Uma margem elevada não demonstra, por si só, maior lucro absoluto.</span></li></ul></aside></div></article></section><section id="measures"><div class="section-head"><h2 data-pt="Medidas DAX" data-en="DAX measures">Medidas DAX</h2><p data-pt="As medidas do modelo FactSales foram organizadas de acordo com a sua finalidade analítica. Os cálculos complementam a preparação realizada em SQL e permitem analisar os indicadores no contexto dos filtros do relatório." data-en="The FactSales model measures are organised by analytical purpose. The calculations complement SQL data preparation and allow indicators to be analysed in the report filter context.">As medidas do modelo FactSales foram organizadas de acordo com a sua finalidade analítica. Os cálculos complementam a preparação realizada em SQL e permitem analisar os indicadores no contexto dos filtros do relatório.</p></div><div class="dax-group"><h3 class="dax-group-title" data-pt="Vendas e atividade comercial" data-en="Sales and commercial activity">Vendas e atividade comercial</h3><div class="dax-grid"><article class="dax-card"><div class="dax-name">Total Sales Revenue</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a receita total das vendas." data-en="Calculates total sales revenue.">Calcula a receita total das vendas.</p><pre class="dax-code"><code>Total Sales Revenue =
+SUM(FactSales[SalesRevenue])</code></pre><ul><li><span data-pt="SUM agrega os valores da coluna SalesRevenue, ao nível da linha de venda." data-en="SUM aggregates the SalesRevenue column at sales-line level.">SUM agrega os valores da coluna SalesRevenue, ao nível da linha de venda.</span></li><li><span data-pt="O resultado respeita os filtros de período, território e produto." data-en="The result respects period, territory and product filters.">O resultado respeita os filtros de período, território e produto.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Total Orders</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula o número de encomendas distintas." data-en="Calculates the number of distinct orders.">Calcula o número de encomendas distintas.</p><pre class="dax-code"><code>Total Orders =
+DISTINCTCOUNT(FactSales[SalesOrderID])</code></pre><ul><li><span data-pt="DISTINCTCOUNT conta cada identificador de encomenda uma única vez." data-en="DISTINCTCOUNT counts each order identifier once.">DISTINCTCOUNT conta cada identificador de encomenda uma única vez.</span></li><li><span data-pt="Evita contar várias vezes uma encomenda que contém mais do que uma linha de venda." data-en="Prevents counting an order multiple times when it contains several sales lines.">Evita contar várias vezes uma encomenda que contém mais do que uma linha de venda.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Total Units Sold</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a quantidade total vendida." data-en="Calculates total quantity sold.">Calcula a quantidade total vendida.</p><pre class="dax-code"><code>Total Units Sold =
+SUM(FactSales[OrderQty])</code></pre><ul><li><span data-pt="SUM agrega as quantidades registadas em OrderQty." data-en="SUM aggregates quantities stored in OrderQty.">SUM agrega as quantidades registadas em OrderQty.</span></li><li><span data-pt="Distingue volume de unidades de número de encomendas e de produtos distintos." data-en="Distinguishes unit volume from order count and distinct product count.">Distingue volume de unidades de número de encomendas e de produtos distintos.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Avg. Order Value</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a receita média por encomenda." data-en="Calculates average revenue per order.">Calcula a receita média por encomenda.</p><pre class="dax-code"><code>Avg. Order Value =
+DIVIDE(
+    [Total Sales Revenue],
+    [Total Orders]
+)</code></pre><ul><li><span data-pt="Utiliza a receita total e a contagem distinta das encomendas." data-en="Uses total sales revenue and the distinct order count.">Utiliza a receita total e a contagem distinta das encomendas.</span></li><li><span data-pt="DIVIDE devolve um valor em branco quando o denominador é zero ou está em branco." data-en="DIVIDE returns blank when the denominator is zero or blank.">DIVIDE devolve um valor em branco quando o denominador é zero ou está em branco.</span></li></ul></div></article></div></div><div class="dax-group"><h3 class="dax-group-title" data-pt="Evolução temporal e crescimento" data-en="Time analysis and growth">Evolução temporal e crescimento</h3><div class="dax-grid"><article class="dax-card"><div class="dax-name">Sales Revenue PY</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a receita do período homólogo do ano anterior." data-en="Calculates revenue for the equivalent prior-year period.">Calcula a receita do período homólogo do ano anterior.</p><pre class="dax-code"><code>Sales Revenue PY =
+CALCULATE(
+    [Total Sales Revenue],
+    SAMEPERIODLASTYEAR(DimDate[Date])
+)</code></pre><ul><li><span data-pt="SAMEPERIODLASTYEAR desloca o contexto de datas para o ano anterior." data-en="SAMEPERIODLASTYEAR shifts the date context to the prior year.">SAMEPERIODLASTYEAR desloca o contexto de datas para o ano anterior.</span></li><li><span data-pt="CALCULATE reavalia a receita nesse novo contexto, mantendo os restantes filtros aplicáveis." data-en="CALCULATE reevaluates revenue in that context, retaining other applicable filters.">CALCULATE reavalia a receita nesse novo contexto, mantendo os restantes filtros aplicáveis.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Sales Revenue PM</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a receita do mês anterior." data-en="Calculates previous-month revenue.">Calcula a receita do mês anterior.</p><pre class="dax-code"><code>Sales Revenue PM =
+CALCULATE(
+    [Total Sales Revenue],
+    DATEADD(
+        DimDate[Date],
+        -1,
+        MONTH
+    )
+)</code></pre><ul><li><span data-pt="DATEADD desloca o contexto temporal um mês para trás." data-en="DATEADD shifts the time context back by one month.">DATEADD desloca o contexto temporal um mês para trás.</span></li><li><span data-pt="CALCULATE avalia a receita no período deslocado." data-en="CALCULATE evaluates revenue in the shifted period.">CALCULATE avalia a receita no período deslocado.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">YoY Growth %</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a variação percentual da receita face ao ano anterior." data-en="Calculates the percentage change in revenue compared with the prior year.">Calcula a variação percentual da receita face ao ano anterior.</p><pre class="dax-code"><code>YoY Growth % =
+VAR PreviousRevenue = [Sales Revenue PY]
+RETURN
+    IF(
+        ISBLANK(PreviousRevenue)
+            || PreviousRevenue = 0,
+        BLANK(),
+        DIVIDE(
+            [Total Sales Revenue] - PreviousRevenue,
+            PreviousRevenue
+        )
+    )</code></pre><ul><li><span data-pt="A variável PreviousRevenue guarda a receita do período homólogo através da medida Sales Revenue PY." data-en="The PreviousRevenue variable stores prior-year equivalent-period revenue using Sales Revenue PY.">A variável PreviousRevenue guarda a receita do período homólogo através da medida Sales Revenue PY.</span></li><li><span data-pt="IF verifica se a receita anterior está em branco ou é igual a zero. Nesses casos, devolve BLANK(), evitando uma divisão sem base de comparação válida." data-en="IF checks whether prior-year revenue is blank or zero. In either case it returns BLANK(), avoiding division without a valid comparison base.">IF verifica se a receita anterior está em branco ou é igual a zero. Nesses casos, devolve BLANK(), evitando uma divisão sem base de comparação válida.</span></li><li><span data-pt="DIVIDE calcula a diferença entre a receita atual e a receita anterior e divide-a pela receita anterior, obtendo a variação relativa." data-en="DIVIDE calculates the difference between current and prior-year revenue and divides it by prior-year revenue to obtain relative change.">DIVIDE calcula a diferença entre a receita atual e a receita anterior e divide-a pela receita anterior, obtendo a variação relativa.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">MoM Growth %</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a variação percentual da receita face ao mês anterior." data-en="Calculates the percentage change in revenue compared with the previous month.">Calcula a variação percentual da receita face ao mês anterior.</p><pre class="dax-code"><code>MoM Growth % =
+VAR PreviousRevenue = [Sales Revenue PM]
+RETURN
+    IF(
+        ISBLANK(PreviousRevenue)
+            || PreviousRevenue = 0,
+        BLANK(),
+        DIVIDE(
+            [Total Sales Revenue] - PreviousRevenue,
+            PreviousRevenue
+        )
+    )</code></pre><ul><li><span data-pt="PreviousRevenue utiliza Sales Revenue PM para recuperar a receita do período deslocado um mês para trás." data-en="PreviousRevenue uses Sales Revenue PM to retrieve revenue from the period shifted back one month.">PreviousRevenue utiliza Sales Revenue PM para recuperar a receita do período deslocado um mês para trás.</span></li><li><span data-pt="IF devolve BLANK() quando não existe receita anterior ou o valor é zero, evitando comparações sem referência válida." data-en="IF returns BLANK() when prior-period revenue is absent or zero, avoiding comparisons without a valid reference.">IF devolve BLANK() quando não existe receita anterior ou o valor é zero, evitando comparações sem referência válida.</span></li><li><span data-pt="DIVIDE calcula a diferença entre a receita atual e a receita anterior em proporção da receita anterior." data-en="DIVIDE calculates the difference between current and previous-period revenue as a proportion of previous-period revenue.">DIVIDE calcula a diferença entre a receita atual e a receita anterior em proporção da receita anterior.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">MoM Growth KPI %</div><div class="dax-content"><p class="dax-purpose" data-pt="Apresenta a variação mensal apenas quando existe um único mês no contexto." data-en="Displays monthly growth only when a single month is in context.">Apresenta a variação mensal apenas quando existe um único mês no contexto.</p><pre class="dax-code"><code>MoM Growth KPI % =
+IF(
+    HASONEVALUE(DimDate[YearMonth]),
+    [MoM Growth %],
+    BLANK()
+)</code></pre><ul><li><span data-pt="HASONEVALUE verifica se YearMonth contém um único valor distinto no contexto atual." data-en="HASONEVALUE checks for a single distinct YearMonth in the current context.">HASONEVALUE verifica se YearMonth contém um único valor distinto no contexto atual.</span></li><li><span data-pt="IF devolve a medida de crescimento mensal ou BLANK(), evitando um KPI ambíguo para vários meses." data-en="IF returns the monthly growth measure or BLANK(), avoiding an ambiguous KPI across multiple months.">IF devolve a medida de crescimento mensal ou BLANK(), evitando um KPI ambíguo para vários meses.</span></li></ul></div></article></div></div><div class="dax-group"><h3 class="dax-group-title" data-pt="Desempenho dos produtos e Pareto" data-en="Product performance and Pareto">Desempenho dos produtos e Pareto</h3><div class="dax-grid"><article class="dax-card"><div class="dax-name">Total Products Sold</div><div class="dax-content"><p class="dax-purpose" data-pt="Identifica o número de produtos distintos vendidos." data-en="Identifies the number of distinct products sold.">Identifica o número de produtos distintos vendidos.</p><pre class="dax-code"><code>Total Products Sold =
+DISTINCTCOUNT(FactSales[ProductID])</code></pre><ul><li><span data-pt="DISTINCTCOUNT conta os identificadores diferentes de produto em FactSales." data-en="DISTINCTCOUNT counts distinct product identifiers in FactSales.">DISTINCTCOUNT conta os identificadores diferentes de produto em FactSales.</span></li><li><span data-pt="Um produto vendido em várias encomendas é contabilizado uma única vez." data-en="A product sold in multiple orders is counted once.">Um produto vendido em várias encomendas é contabilizado uma única vez.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Product Revenue Share %</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a participação da receita de um produto no total da seleção." data-en="Calculates a product’s share of revenue within the selected total.">Calcula a participação da receita de um produto no total da seleção.</p><pre class="dax-code"><code>Product Revenue Share % =
+DIVIDE(
+    [Total Sales Revenue],
+    CALCULATE(
+        [Total Sales Revenue],
+        ALLSELECTED(DimProduct[ProductID])
+    )
+)</code></pre><ul><li><span data-pt="ALLSELECTED remove o filtro de ProductID introduzido pelas linhas ou colunas do visual, preservando a seleção externa." data-en="ALLSELECTED removes the ProductID filter introduced by visual rows or columns, retaining the external selection.">ALLSELECTED remove o filtro de ProductID introduzido pelas linhas ou colunas do visual, preservando a seleção externa.</span></li><li><span data-pt="DIVIDE compara a receita no contexto atual com a receita do conjunto selecionado." data-en="DIVIDE compares current-context revenue with selected-set revenue.">DIVIDE compara a receita no contexto atual com a receita do conjunto selecionado.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Revenue Share by Category %</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula o contributo da categoria ou subcategoria para a receita dos produtos selecionados." data-en="Calculates the contribution of a category or subcategory to selected product revenue.">Calcula o contributo da categoria ou subcategoria para a receita dos produtos selecionados.</p><pre class="dax-code"><code>Revenue Share by Category % =
+DIVIDE(
+    [Total Sales Revenue],
+    CALCULATE(
+        [Total Sales Revenue],
+        ALLSELECTED(DimProduct)
+    )
+)</code></pre><ul><li><span data-pt="ALLSELECTED(DimProduct) considera a seleção externa da dimensão de produtos." data-en="ALLSELECTED(DimProduct) considers the external selection of the product dimension.">ALLSELECTED(DimProduct) considera a seleção externa da dimensão de produtos.</span></li><li><span data-pt="O denominador corresponde à receita desse universo, em vez de apenas à categoria da linha atual." data-en="The denominator uses revenue for that set rather than only the current row category.">O denominador corresponde à receita desse universo, em vez de apenas à categoria da linha atual.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Product Revenue Rank</div><div class="dax-content"><p class="dax-purpose" data-pt="Classifica os produtos de acordo com a receita gerada." data-en="Ranks products according to revenue generated.">Classifica os produtos de acordo com a receita gerada.</p><pre class="dax-code"><code>Product Revenue Rank =
+IF(
+    ISINSCOPE(DimProduct[ProductID]),
+    RANKX(
+        ALLSELECTED(DimProduct[ProductID]),
+        [Total Sales Revenue],
+        ,
+        DESC,
+        DENSE
+    )
+)</code></pre><ul><li><span data-pt="ISINSCOPE limita o cálculo às linhas onde ProductID está em âmbito." data-en="ISINSCOPE limits the calculation to rows where ProductID is in scope.">ISINSCOPE limita o cálculo às linhas onde ProductID está em âmbito.</span></li><li><span data-pt="RANKX compara os produtos selecionados por receita, em ordem decrescente. DENSE atribui a mesma posição aos empates, sem saltar posições na classificação seguinte." data-en="RANKX compares selected products by revenue in descending order. DENSE assigns the same rank to ties without skipping the next rank.">RANKX compara os produtos selecionados por receita, em ordem decrescente. DENSE atribui a mesma posição aos empates, sem saltar posições na classificação seguinte.</span></li></ul></div></article><article class="dax-card dax-wide"><div class="dax-name">Top 10 Revenue Share %</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a proporção da receita concentrada nos dez produtos com maior receita." data-en="Calculates the share of revenue concentrated in the ten highest-revenue products.">Calcula a proporção da receita concentrada nos dez produtos com maior receita.</p><div class="dax-detail-layout"><pre class="dax-code"><code>Top 10 Revenue Share % =
+VAR ProductRevenues =
+    ADDCOLUMNS(
+        ALLSELECTED(DimProduct[ProductID]),
+        &quot;@Revenue&quot;,
+        CALCULATE([Total Sales Revenue])
+    )
+
+VAR TopProducts =
+    TOPN(
+        10,
+        ProductRevenues,
+        [@Revenue], DESC,
+        DimProduct[ProductID], ASC
+    )
+
+VAR TopRevenue =
+    SUMX(
+        TopProducts,
+        [@Revenue]
+    )
+
+VAR SelectedRevenue =
+    SUMX(
+        ProductRevenues,
+        [@Revenue]
+    )
+
+RETURN
+    DIVIDE(
+        TopRevenue,
+        SelectedRevenue
+    )</code></pre><ul><li><span data-pt="ProductRevenues utiliza ALLSELECTED para reunir os produtos selecionados. ADDCOLUMNS acrescenta a receita de cada produto através de CALCULATE." data-en="ProductRevenues uses ALLSELECTED to collect selected products. ADDCOLUMNS adds the revenue of each product through CALCULATE.">ProductRevenues utiliza ALLSELECTED para reunir os produtos selecionados. ADDCOLUMNS acrescenta a receita de cada produto através de CALCULATE.</span></li><li><span data-pt="TOPN seleciona até dez produtos, ordenados por receita decrescente. Em caso de empate, ProductID em ordem crescente estabelece uma ordenação inequívoca." data-en="TOPN selects up to ten products by descending revenue. In case of ties, ascending ProductID establishes an unambiguous order.">TOPN seleciona até dez produtos, ordenados por receita decrescente. Em caso de empate, ProductID em ordem crescente estabelece uma ordenação inequívoca.</span></li><li><span data-pt="SUMX agrega as receitas dos produtos selecionados no Top 10 e as receitas de todos os produtos do conjunto selecionado em duas variáveis distintas." data-en="SUMX aggregates the revenues of the top ten products and all products in the selected set into two separate variables.">SUMX agrega as receitas dos produtos selecionados no Top 10 e as receitas de todos os produtos do conjunto selecionado em duas variáveis distintas.</span></li><li><span data-pt="DIVIDE calcula a participação da receita do Top 10 na receita total desse conjunto." data-en="DIVIDE calculates the top-ten revenue share within the total revenue of that set.">DIVIDE calcula a participação da receita do Top 10 na receita total desse conjunto.</span></li></ul></div></div></article><article class="dax-card dax-wide"><div class="dax-name">Cumulative Product Revenue %</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a percentagem acumulada da receita dos produtos para a análise de Pareto." data-en="Calculates cumulative product revenue share for Pareto analysis.">Calcula a percentagem acumulada da receita dos produtos para a análise de Pareto.</p><div class="dax-detail-layout"><pre class="dax-code"><code>Cumulative Product Revenue % =
+VAR CurrentProductID =
+    SELECTEDVALUE(DimProduct[ProductID])
+
+VAR CurrentRevenue =
+    [Total Sales Revenue]
+
+VAR ProductTable =
+    FILTER(
+        ADDCOLUMNS(
+            ALLSELECTED(DimProduct),
+            &quot;@Revenue&quot;,
+            CALCULATE([Total Sales Revenue])
+        ),
+        NOT ISBLANK([@Revenue])
+            &amp;&amp; [@Revenue] &gt; 0
+    )
+
+VAR CumulativeRevenue =
+    SUMX(
+        FILTER(
+            ProductTable,
+            [@Revenue] &gt; CurrentRevenue
+                ||
+            (
+                [@Revenue] = CurrentRevenue
+                &amp;&amp; DimProduct[ProductID] &lt;= CurrentProductID
+            )
+        ),
+        [@Revenue]
+    )
+
+VAR TotalRevenue =
+    SUMX(
+        ProductTable,
+        [@Revenue]
+    )
+
+RETURN
+    IF(
+        ISBLANK(CurrentProductID),
+        BLANK(),
+        DIVIDE(
+            CumulativeRevenue,
+            TotalRevenue
+        )
+    )</code></pre><ul><li><span data-pt="SELECTEDVALUE identifica o produto no contexto atual. CurrentRevenue guarda a receita correspondente a esse produto." data-en="SELECTEDVALUE identifies the product in the current context. CurrentRevenue stores the corresponding revenue.">SELECTEDVALUE identifica o produto no contexto atual. CurrentRevenue guarda a receita correspondente a esse produto.</span></li><li><span data-pt="ProductTable reúne os produtos selecionados, acrescentando a receita de cada um com ADDCOLUMNS e CALCULATE. FILTER conserva apenas valores positivos e não vazios." data-en="ProductTable collects selected products and adds individual revenue through ADDCOLUMNS and CALCULATE. FILTER retains positive, non-blank values only.">ProductTable reúne os produtos selecionados, acrescentando a receita de cada um com ADDCOLUMNS e CALCULATE. FILTER conserva apenas valores positivos e não vazios.</span></li><li><span data-pt="CumulativeRevenue soma a receita dos produtos com valor superior à receita do produto atual. Nos empates, inclui os produtos cujo ProductID é menor ou igual ao identificador atual." data-en="CumulativeRevenue sums the revenue of products with greater revenue than the current product. For ties, it includes products whose ProductID is less than or equal to the current identifier.">CumulativeRevenue soma a receita dos produtos com valor superior à receita do produto atual. Nos empates, inclui os produtos cujo ProductID é menor ou igual ao identificador atual.</span></li><li><span data-pt="TotalRevenue agrega a receita dos produtos válidos do conjunto selecionado. DIVIDE calcula a percentagem acumulada em relação a esse total." data-en="TotalRevenue aggregates revenue from valid products in the selected set. DIVIDE calculates cumulative share relative to that total.">TotalRevenue agrega a receita dos produtos válidos do conjunto selecionado. DIVIDE calcula a percentagem acumulada em relação a esse total.</span></li><li><span data-pt="IF devolve BLANK() quando não existe um único ProductID no contexto, evitando apresentar a acumulação como se fosse uma medida individual de produto." data-en="IF returns BLANK() when there is no single ProductID in context, avoiding presentation of the cumulative value as an individual product measure.">IF devolve BLANK() quando não existe um único ProductID no contexto, evitando apresentar a acumulação como se fosse uma medida individual de produto.</span></li></ul></div></div></article><article class="dax-card dax-wide"><div class="dax-name">Products for 80% Revenue</div><div class="dax-content"><p class="dax-purpose" data-pt="Determina quantos produtos são necessários para atingir 80% da receita acumulada." data-en="Determines the number of products required to reach 80% cumulative revenue.">Determina quantos produtos são necessários para atingir 80% da receita acumulada.</p><div class="dax-detail-layout"><pre class="dax-code"><code>Products for 80% Revenue =
+VAR ProductSales =
+    FILTER(
+        ADDCOLUMNS(
+            ALLSELECTED(DimProduct),
+            &quot;@Revenue&quot;,
+            CALCULATE([Total Sales Revenue])
+        ),
+        [@Revenue] &gt; 0
+    )
+
+VAR TotalRevenue =
+    SUMX(
+        ProductSales,
+        [@Revenue]
+    )
+
+VAR ProductsBefore80 =
+    COUNTROWS(
+        FILTER(
+            ProductSales,
+            VAR CurrentRevenue = [@Revenue]
+            VAR CurrentProductID = DimProduct[ProductID]
+
+            VAR CumulativeRevenue =
+                SUMX(
+                    FILTER(
+                        ProductSales,
+                        [@Revenue] &gt; CurrentRevenue
+                            ||
+                        (
+                            [@Revenue] = CurrentRevenue
+                            &amp;&amp; DimProduct[ProductID]
+                                &lt;= CurrentProductID
+                        )
+                    ),
+                    [@Revenue]
+                )
+
+            RETURN
+                CumulativeRevenue &lt; TotalRevenue * 0.8
+        )
+    )
+
+RETURN
+    IF(
+        TotalRevenue &gt; 0,
+        COALESCE(ProductsBefore80, 0) + 1,
+        BLANK()
+    )</code></pre><ul><li><span data-pt="ProductSales cria uma tabela de produtos selecionados com a receita de cada produto e conserva apenas aqueles cuja receita é positiva." data-en="ProductSales creates a table of selected products with individual revenue and retains only products with positive revenue.">ProductSales cria uma tabela de produtos selecionados com a receita de cada produto e conserva apenas aqueles cuja receita é positiva.</span></li><li><span data-pt="TotalRevenue soma as receitas de todos os produtos incluídos nessa tabela." data-en="TotalRevenue sums the revenue of all products included in that table.">TotalRevenue soma as receitas de todos os produtos incluídos nessa tabela.</span></li><li><span data-pt="Para cada produto, CumulativeRevenue soma as receitas superiores à sua receita e, em caso de empate, as dos produtos com ProductID menor ou igual." data-en="For each product, CumulativeRevenue sums revenues greater than its revenue and, for ties, those of products with ProductID less than or equal to its identifier.">Para cada produto, CumulativeRevenue soma as receitas superiores à sua receita e, em caso de empate, as dos produtos com ProductID menor ou igual.</span></li><li><span data-pt="COUNTROWS conta os produtos cuja receita acumulada ainda é inferior a 80% da receita total. O critério de ordenação é igual ao utilizado na medida de receita acumulada." data-en="COUNTROWS counts products whose cumulative revenue remains below 80% of total revenue. The ordering criterion matches the cumulative revenue measure.">COUNTROWS conta os produtos cuja receita acumulada ainda é inferior a 80% da receita total. O critério de ordenação é igual ao utilizado na medida de receita acumulada.</span></li><li><span data-pt="COALESCE transforma uma contagem vazia em zero. É adicionada uma unidade para incluir o produto que permite atingir ou ultrapassar os 80%." data-en="COALESCE converts a blank count to zero. One is added to include the product that reaches or exceeds 80%.">COALESCE transforma uma contagem vazia em zero. É adicionada uma unidade para incluir o produto que permite atingir ou ultrapassar os 80%.</span></li><li><span data-pt="IF devolve BLANK() se não existir receita positiva no conjunto selecionado." data-en="IF returns BLANK() if the selected set has no positive revenue.">IF devolve BLANK() se não existir receita positiva no conjunto selecionado.</span></li></ul></div></div></article><article class="dax-card"><div class="dax-name">Avg. Revenue per Product</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a receita média por produto distinto vendido." data-en="Calculates average revenue per distinct product sold.">Calcula a receita média por produto distinto vendido.</p><pre class="dax-code"><code>Avg. Revenue per Product =
+DIVIDE(
+    [Total Sales Revenue],
+    [Total Products Sold]
+)</code></pre><ul><li><span data-pt="Divide a receita total pelo número de produtos distintos vendidos no contexto atual." data-en="Divides total revenue by the number of distinct products sold in the current context.">Divide a receita total pelo número de produtos distintos vendidos no contexto atual.</span></li><li><span data-pt="Este indicador é diferente do preço médio por unidade e do valor médio por encomenda." data-en="This indicator differs from average unit price and average order value.">Este indicador é diferente do preço médio por unidade e do valor médio por encomenda.</span></li></ul></div></article></div></div><div class="dax-group"><h3 class="dax-group-title" data-pt="Rentabilidade e cobertura de custos" data-en="Profitability and cost coverage">Rentabilidade e cobertura de custos</h3><div class="dax-grid"><article class="dax-card"><div class="dax-name">Analyzed Revenue</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a receita das vendas com custo histórico válido." data-en="Calculates revenue from sales with valid historical costs.">Calcula a receita das vendas com custo histórico válido.</p><pre class="dax-code"><code>Analyzed Revenue =
+CALCULATE(
+    [Total Sales Revenue],
+    FactSales[CostStatus] = &quot;Valid Cost&quot;
+)</code></pre><ul><li><span data-pt="CALCULATE aplica o filtro de CostStatus para considerar apenas os registos classificados como Valid Cost." data-en="CALCULATE applies a CostStatus filter to include only records classified as Valid Cost.">CALCULATE aplica o filtro de CostStatus para considerar apenas os registos classificados como Valid Cost.</span></li><li><span data-pt="Define a base de receita utilizada no cálculo da margem bruta estimada." data-en="Defines the revenue base used for estimated gross margin.">Define a base de receita utilizada no cálculo da margem bruta estimada.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Estimated Total Cost</div><div class="dax-content"><p class="dax-purpose" data-pt="Agrega os custos estimados calculados na vista SQL." data-en="Aggregates estimated costs calculated in the SQL view.">Agrega os custos estimados calculados na vista SQL.</p><pre class="dax-code"><code>Estimated Total Cost =
+SUM(FactSales[EstimatedCost])</code></pre><ul><li><span data-pt="SUM agrega EstimatedCost, calculado a partir da quantidade e do custo padrão histórico aplicável." data-en="SUM aggregates EstimatedCost, calculated from quantity and applicable historical standard cost.">SUM agrega EstimatedCost, calculado a partir da quantidade e do custo padrão histórico aplicável.</span></li><li><span data-pt="Os valores nulos de custos sem correspondência válida não são somados como valores monetários." data-en="Null costs without valid matches are not summed as monetary amounts.">Os valores nulos de custos sem correspondência válida não são somados como valores monetários.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Estimated Gross Profit</div><div class="dax-content"><p class="dax-purpose" data-pt="Agrega o lucro bruto estimado ao nível da linha de venda." data-en="Aggregates estimated gross profit at sales-line level.">Agrega o lucro bruto estimado ao nível da linha de venda.</p><pre class="dax-code"><code>Estimated Gross Profit =
+SUM(FactSales[EstimatedGrossProfit])</code></pre><ul><li><span data-pt="SUM agrega a coluna EstimatedGrossProfit calculada em SQL." data-en="SUM aggregates the EstimatedGrossProfit column calculated in SQL.">SUM agrega a coluna EstimatedGrossProfit calculada em SQL.</span></li><li><span data-pt="A coluna representa a diferença entre a receita da linha e o respetivo custo estimado, quando disponível." data-en="The column represents the difference between line revenue and its estimated cost when available.">A coluna representa a diferença entre a receita da linha e o respetivo custo estimado, quando disponível.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Estimated Gross Margin %</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a margem bruta estimada sobre a receita com custo válido." data-en="Calculates estimated gross margin on revenue with valid costs.">Calcula a margem bruta estimada sobre a receita com custo válido.</p><pre class="dax-code"><code>Estimated Gross Margin % =
+DIVIDE(
+    [Estimated Gross Profit],
+    [Analyzed Revenue]
+)</code></pre><ul><li><span data-pt="A medida divide o lucro bruto estimado pela receita analisada." data-en="The measure divides estimated gross profit by analysed revenue.">A medida divide o lucro bruto estimado pela receita analisada.</span></li><li><span data-pt="O cálculo agrega os valores antes da divisão, em vez de fazer uma média simples das margens individuais." data-en="The calculation aggregates amounts before division instead of taking a simple average of individual margins.">O cálculo agrega os valores antes da divisão, em vez de fazer uma média simples das margens individuais.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Revenue Cost Coverage %</div><div class="dax-content"><p class="dax-purpose" data-pt="Calcula a proporção da receita total abrangida por custos válidos." data-en="Calculates the share of total revenue covered by valid costs.">Calcula a proporção da receita total abrangida por custos válidos.</p><pre class="dax-code"><code>Revenue Cost Coverage % =
+DIVIDE(
+    [Analyzed Revenue],
+    [Total Sales Revenue]
+)</code></pre><ul><li><span data-pt="Compara a receita analisada com a receita total dentro do contexto selecionado." data-en="Compares analysed revenue with total revenue within the selected context.">Compara a receita analisada com a receita total dentro do contexto selecionado.</span></li><li><span data-pt="Permite verificar a representatividade da base de receita utilizada na avaliação de rentabilidade." data-en="Helps assess how representative the revenue base used in profitability analysis is.">Permite verificar a representatividade da base de receita utilizada na avaliação de rentabilidade.</span></li></ul></div></article></div></div><div class="dax-group"><h3 class="dax-group-title" data-pt="Formatação e referências visuais" data-en="Formatting and visual references">Formatação e referências visuais</h3><div class="dax-grid"><article class="dax-card"><div class="dax-name">MoM Growth Color</div><div class="dax-content"><p class="dax-purpose" data-pt="Define a cor das variações mensais." data-en="Determines the colour of monthly growth values.">Define a cor das variações mensais.</p><pre class="dax-code"><code>MoM Growth Color =
+SWITCH(
+    TRUE(),
+    ISBLANK([MoM Growth %]), &quot;#C7D1C4&quot;,
+    [MoM Growth %] &lt; 0, &quot;#E4A044&quot;,
+    &quot;#238B45&quot;
+)</code></pre><ul><li><span data-pt="SWITCH avalia as condições pela ordem indicada. Resultados em branco recebem a cor neutra #C7D1C4." data-en="SWITCH evaluates conditions in order. Blank results receive the neutral colour #C7D1C4.">SWITCH avalia as condições pela ordem indicada. Resultados em branco recebem a cor neutra #C7D1C4.</span></li><li><span data-pt="Variações negativas recebem #E4A044 e os restantes valores recebem #238B45." data-en="Negative changes receive #E4A044 and remaining values receive #238B45.">Variações negativas recebem #E4A044 e os restantes valores recebem #238B45.</span></li></ul></div></article><article class="dax-card"><div class="dax-name">Pareto 80% Reference</div><div class="dax-content"><p class="dax-purpose" data-pt="Estabelece a linha de referência dos 80% no gráfico de Pareto." data-en="Sets the 80% reference line in the Pareto chart.">Estabelece a linha de referência dos 80% no gráfico de Pareto.</p><pre class="dax-code"><code>Pareto 80% Reference =
+0.8</code></pre><ul><li><span data-pt="O valor constante 0.8 corresponde a 80% quando formatado como percentagem." data-en="The constant 0.8 corresponds to 80% when formatted as a percentage.">O valor constante 0.8 corresponde a 80% quando formatado como percentagem.</span></li><li><span data-pt="A linha facilita a leitura da percentagem acumulada dos produtos." data-en="The line makes cumulative product revenue share easier to read.">A linha facilita a leitura da percentagem acumulada dos produtos.</span></li></ul></div></article></div></div></section><section id="conclusion"><div class="section-head"><h2 data-pt="Conclusões" data-en="Conclusions">Conclusões</h2></div><article class="card"><h3 data-pt="Conclusões da análise" data-en="Analytical conclusions">Conclusões da análise</h3><ul><li><span data-pt="A integração de SQL e Power BI permite partir de dados transacionais e construir uma análise comercial estruturada, com indicadores de vendas, crescimento, concentração e rentabilidade." data-en="Combining SQL and Power BI enables a structured commercial analysis of transactional data, covering sales, growth, concentration and profitability.">A integração de SQL e Power BI permite partir de dados transacionais e construir uma análise comercial estruturada, com indicadores de vendas, crescimento, concentração e rentabilidade.</span></li><li><span data-pt="A comparação entre receitas, custos e margens permite distinguir volume de negócios de rentabilidade e fundamentar a investigação de diferenças entre produtos, períodos e territórios." data-en="Comparing revenue, cost and margin distinguishes turnover from profitability and supports investigation of differences across products, periods and territories.">A comparação entre receitas, custos e margens permite distinguir volume de negócios de rentabilidade e fundamentar a investigação de diferenças entre produtos, períodos e territórios.</span></li><li><span data-pt="A análise de Pareto complementa a comparação por categoria e evidencia o contributo acumulado dos produtos para as receitas." data-en="Pareto analysis complements category comparisons and shows cumulative product contribution to revenue.">A análise de Pareto complementa a comparação por categoria e evidencia o contributo acumulado dos produtos para as receitas.</span></li></ul></article></section><section id="limitations"><div class="section-head"><h2 data-pt="Limitações" data-en="Limitations">Limitações</h2></div><article class="card"><h3 data-pt="Limitações da análise" data-en="Analytical limitations">Limitações da análise</h3><ul><li><span data-pt="A AdventureWorks2025 é uma base de dados de demonstração e os resultados não correspondem a uma empresa real." data-en="AdventureWorks2025 is a sample database and results do not represent a real business.">A AdventureWorks2025 é uma base de dados de demonstração e os resultados não correspondem a uma empresa real.</span></li><li><span data-pt="O custo padrão histórico é uma estimativa. Não inclui necessariamente todos os custos reais, despesas operacionais, impostos ou encargos logísticos. A margem calculada não é margem líquida." data-en="Historical standard cost is an estimate. It does not necessarily include all actual costs, operating expenses, taxes or logistics charges. The calculated margin is not net margin.">O custo padrão histórico é uma estimativa. Não inclui necessariamente todos os custos reais, despesas operacionais, impostos ou encargos logísticos. A margem calculada não é margem líquida.</span></li><li><span data-pt="A rentabilidade depende da cobertura dos custos históricos. Linhas sem custo válido não devem ser interpretadas como vendas sem custos." data-en="Profitability depends on historical cost coverage. Lines without valid costs should not be interpreted as cost-free sales.">A rentabilidade depende da cobertura dos custos históricos. Linhas sem custo válido não devem ser interpretadas como vendas sem custos.</span></li><li><span data-pt="A cobertura de custos, períodos incompletos e o efeito da composição das vendas devem ser considerados ao comparar margens e crescimento." data-en="Cost coverage, incomplete periods and sales-mix effects should be considered when comparing margins and growth.">A cobertura de custos, períodos incompletos e o efeito da composição das vendas devem ser considerados ao comparar margens e crescimento.</span></li></ul></article></section><section id="downloads"><div class="section-head"><h2 data-pt="Ficheiros do projeto" data-en="Project files">Ficheiros do projeto</h2></div><div class="files"><div><h3>SQL Server</h3><p data-pt="Scripts de exploração, análise de rentabilidade e criação e validação da vista analítica." data-en="Scripts for exploration, profitability analysis and analytical view creation and validation.">Scripts de exploração, análise de rentabilidade e criação e validação da vista analítica.</p><a class="download" href="assets/adventureworks/sql/01_Sales_Performance_Analysis.sql" download>01_Sales_Performance_Analysis.sql</a><br><a class="download" href="assets/adventureworks/sql/01_Profitability_Analysis.sql" download>01_Profitability_Analysis.sql</a><br><a class="download" href="assets/adventureworks/sql/02_Profitability_Views_And_Validation.sql" download>02_Profitability_Views_And_Validation.sql</a><br></div><div><h3>Power BI</h3><p data-pt="Relatório com o modelo de dados e os quatro dashboards. Para atualizar os dados é necessário configurar a ligação à base AdventureWorks2025 no SQL Server." data-en="Report containing the data model and four dashboards. Refreshing data requires configuring a connection to AdventureWorks2025 in SQL Server.">Relatório com o modelo de dados e os quatro dashboards. Para atualizar os dados é necessário configurar a ligação à base AdventureWorks2025 no SQL Server.</p><a class="download" href="assets/adventureworks/Sales_Performance_Profitability.pbix" download><span data-pt="Descarregar ficheiro Power BI (.pbix)" data-en="Download Power BI file (.pbix)">Descarregar ficheiro Power BI (.pbix)</span></a></div></div></section><footer class="footer">© 2026 Sofia Alves · AdventureWorks2025</footer></main><script>
+(function(){
+function read(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function lang(v){document.documentElement.lang=v==='pt'?'pt-PT':'en';save('portfolio-language',v);document.querySelectorAll('[data-pt][data-en]').forEach(x=>x.textContent=x.dataset[v]);document.querySelectorAll('[data-lang]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.lang===v)));document.querySelectorAll('[data-alt-pt]').forEach(x=>x.alt=x.dataset[v==='pt'?'altPt':'altEn']);document.title=v==='pt'?'Vendas e Rentabilidade | Sofia Alves':'Sales & Profitability | Sofia Alves';}
+function theme(v){document.documentElement.dataset.theme=v;save('portfolio-theme',v);let b=document.querySelector('#theme');b.textContent=v==='dark'?'☀':'☾';b.setAttribute('aria-pressed',String(v==='dark'));}
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>lang(b.dataset.lang));document.querySelector('#theme').onclick=()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+lang(read('portfolio-language','en')==='pt'?'pt':'en');theme(read('portfolio-theme','light')==='dark'?'dark':'light');
+})();
+</script></body></html>
